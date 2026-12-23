@@ -11,6 +11,9 @@ interface GuessControlsProps {
   refCurrency: ReferenceCurrency;
   onRefCurrencyChange: (c: ReferenceCurrency) => void;
   onHintsCountChange: (count: number) => void;
+  canGoPrevious?: boolean;
+  onGoPrevious?: () => void;
+  previousLabel?: string;
 }
 
 const REF_CURRENCIES: Array<{ code: ReferenceCurrency; label: string }> = [
@@ -28,13 +31,21 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
   currencies,
   refCurrency,
   onRefCurrencyChange,
-  onHintsCountChange
+  onHintsCountChange,
+  canGoPrevious = false,
+  onGoPrevious,
+  previousLabel = 'Previous result'
 }) => {
   const [hints, setHints] = useState<[boolean, boolean, boolean]>([false, false, false]);
+  const [inputText, setInputText] = useState<string>(String(guess));
 
   useEffect(() => {
     setHints([false, false, false]);
   }, [listing.id]);
+
+  useEffect(() => {
+    setInputText(String(guess));
+  }, [guess]);
 
   const unlockHint = (idx: 0 | 1 | 2) => {
     setHints((prev) => {
@@ -50,25 +61,24 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Enter' && (e.target as HTMLElement)?.tagName !== 'TEXTAREA') {
         if (document.querySelector('[data-modal-open="true"]')) return;
+        if (guess <= 0) return;
         e.preventDefault();
         onSubmit();
       }
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [onSubmit]);
+  }, [onSubmit, guess]);
 
-  const pct = Math.max(
-    0,
-    Math.min(100, ((guess - listing.sliderMin) / (listing.sliderMax - listing.sliderMin)) * 100)
-  );
+  const sliderMax = listing.sliderMax;
+  const pct = Math.max(0, Math.min(100, (guess / sliderMax) * 100));
 
   const converted = convertCurrency(guess, listing.currency, refCurrency, currencies);
   const showConverted = listing.currency !== refCurrency;
 
   const snapToStep = (raw: number) => {
     const snapped = Math.round(raw / listing.sliderStep) * listing.sliderStep;
-    return Math.max(listing.sliderMin, Math.min(listing.sliderMax, snapped));
+    return Math.max(0, Math.min(sliderMax, snapped));
   };
 
   const nudge = (delta: number) => {
@@ -76,6 +86,7 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
   };
 
   const anyHintOpen = hints.some(Boolean);
+  const canSubmit = guess > 0;
 
   return (
     <section className="h-full flex flex-col justify-between rounded-md border border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface p-5 sm:p-6 gap-6">
@@ -87,7 +98,7 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
               Estimate monthly rent
             </h3>
             <p className="text-xs text-ink-muted dark:text-forest-muted mt-0.5">
-              Drag the slider or type a figure in {listing.currency}.
+              Drag the slider from 0 or type an amount in {listing.currency}.
             </p>
           </div>
 
@@ -122,7 +133,11 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
             <span className="text-sm font-medium text-ink-muted dark:text-forest-muted">/ month</span>
           </div>
 
-          {showConverted ? (
+          {guess <= 0 ? (
+            <p className="text-xs text-ink-muted dark:text-forest-muted">
+              Slide right or type a monthly rent above 0
+            </p>
+          ) : showConverted ? (
             <p className="text-xs font-medium text-pine dark:text-pine-light tabular-nums">
               Approximately {formatMoney(converted, refCurrency, currencies)} per month in {refCurrency}
             </p>
@@ -133,7 +148,7 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
           )}
         </div>
 
-        {/* Flat Slider */}
+        {/* Flat Slider starting at 0 */}
         <div className="space-y-3">
           <div className="relative py-3">
             <div className="w-full h-2 rounded-sm bg-stone-rule dark:bg-forest-rule overflow-hidden pointer-events-none absolute top-1/2 -translate-y-1/2">
@@ -146,18 +161,18 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
               type="range"
               aria-label="Monthly rent slider"
               className="rent-slider relative z-10"
-              min={listing.sliderMin}
-              max={listing.sliderMax}
+              min={0}
+              max={sliderMax}
               step={listing.sliderStep}
-              value={Math.min(listing.sliderMax, Math.max(listing.sliderMin, guess))}
+              value={Math.min(sliderMax, Math.max(0, guess))}
               onChange={(e) => onChange(Number(e.target.value))}
             />
           </div>
 
           <div className="flex items-center justify-between text-xs text-ink-muted dark:text-forest-muted tabular-nums">
-            <span>{formatMoney(listing.sliderMin, listing.currency, currencies, true)}</span>
-            <span>{formatMoney((listing.sliderMin + listing.sliderMax) / 2, listing.currency, currencies, true)}</span>
-            <span>{formatMoney(listing.sliderMax, listing.currency, currencies, true)}</span>
+            <span>{formatMoney(0, listing.currency, currencies)}</span>
+            <span>{formatMoney(sliderMax / 2, listing.currency, currencies, true)}</span>
+            <span>{formatMoney(sliderMax, listing.currency, currencies, true)}</span>
           </div>
 
           {/* Exact Numeric Adjuster */}
@@ -177,16 +192,23 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
               <input
                 id="exact-rent-input"
                 type="number"
-                min={listing.sliderMin}
-                max={listing.sliderMax}
+                min={0}
+                max={sliderMax * 2}
                 step={listing.sliderStep}
-                value={guess}
+                value={inputText}
                 onChange={(e) => {
-                  const v = Number(e.target.value);
+                  const raw = e.target.value;
+                  setInputText(raw);
+                  if (raw === '') {
+                    onChange(0);
+                    return;
+                  }
+                  const v = Number(raw);
                   if (Number.isFinite(v) && v >= 0) {
-                    onChange(Math.min(listing.sliderMax * 2, Math.max(0, v)));
+                    onChange(Math.min(sliderMax * 2, v));
                   }
                 }}
+                onBlur={() => setInputText(String(guess))}
                 className="w-28 h-8 px-2 rounded border border-stone-rule dark:border-forest-rule bg-stone-canvas dark:bg-forest-canvas text-xs font-semibold text-center tabular-nums text-ink-primary dark:text-forest-ink"
               />
               <button
@@ -202,7 +224,7 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
         </div>
       </div>
 
-      {/* Plain-English Context Clues (Zero Sparkle Icons) */}
+      {/* Plain-English Context Clues */}
       <div className="space-y-2.5 border-t border-stone-rule dark:border-forest-rule pt-4">
         <div className="text-xs font-medium text-ink-secondary dark:text-forest-secondary">
           Unfamiliar with {listing.city}? Open optional clues:
@@ -252,14 +274,27 @@ export const GuessControls: React.FC<GuessControlsProps> = ({
         )}
       </div>
 
-      {/* Primary Action Button (Static, Flat Deep Pine, Zero Arrows/Scale/Glow) */}
-      <button
-        type="button"
-        onClick={onSubmit}
-        className="w-full py-3.5 px-5 rounded bg-pine hover:bg-pine-hover dark:bg-pine-darkbtn dark:hover:bg-pine-darkhover text-stone-surface font-semibold text-sm sm:text-base transition-colors"
-      >
-        Submit estimate
-      </button>
+      {/* Action Footer: Optional Previous Result + Submit Estimate */}
+      <div className="space-y-2">
+        <button
+          type="button"
+          onClick={onSubmit}
+          disabled={!canSubmit}
+          className="w-full py-3.5 px-5 rounded bg-pine hover:bg-pine-hover dark:bg-pine-darkbtn dark:hover:bg-pine-darkhover text-stone-surface font-semibold text-sm sm:text-base transition-colors disabled:opacity-45 disabled:cursor-not-allowed"
+        >
+          {canSubmit ? 'Submit estimate' : 'Set an estimate above 0'}
+        </button>
+
+        {canGoPrevious && onGoPrevious && (
+          <button
+            type="button"
+            onClick={onGoPrevious}
+            className="w-full py-2.5 px-4 rounded border border-stone-rule dark:border-forest-rule bg-stone-canvas dark:bg-forest-canvas hover:bg-stone-well dark:hover:bg-forest-well text-xs font-semibold text-ink-secondary dark:text-forest-secondary hover:text-ink-primary dark:hover:text-forest-ink transition-colors"
+          >
+            {previousLabel}
+          </button>
+        )}
+      </div>
     </section>
   );
 };

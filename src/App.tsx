@@ -38,6 +38,11 @@ import { BrandMark, MoonMark, SunMark } from './components/Icons';
 const STORAGE_DAILY = 'rod_daily_progress_v2';
 const STORAGE_STREAK = 'rod_streak_v1';
 
+interface EndlessHistoryEntry {
+  listing: Listing;
+  result: RoundResult;
+}
+
 function readStreak(): { count: number; lastDay: string } {
   try {
     const raw = localStorage.getItem(STORAGE_STREAK);
@@ -96,6 +101,7 @@ export default function App() {
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
 
+  // Daily State
   const dayKey = useMemo(() => getTodayUtcKey(), []);
   const dayNumber = useMemo(
     () => getDailyNumber(dayKey, manifest?.launchDate || '2026-12-23'),
@@ -104,23 +110,25 @@ export default function App() {
   const [dailyResults, setDailyResults] = useState<RoundResult[]>([]);
   const [dailyCompleted, setDailyCompleted] = useState(false);
   const [dailyIndex, setDailyIndex] = useState(0);
+  const [dailyShowCompleteScreen, setDailyShowCompleteScreen] = useState(false);
   const [streak, setStreak] = useState<number>(() => readStreak().count);
 
+  // Endless State (with full browsable session history)
   const [endlessRegion, setEndlessRegion] = useState<string>('ALL');
   const [endlessCountry, setEndlessCountry] = useState<string>('ALL');
   const [endlessSeen, setEndlessSeen] = useState<Set<string>>(() => new Set());
   const [endlessCurrent, setEndlessCurrent] = useState<Listing | null>(null);
   const [endlessReveal, setEndlessReveal] = useState<RoundResult | null>(null);
-  const [endlessScores, setEndlessScores] = useState<number[]>([]);
+  const [endlessHistory, setEndlessHistory] = useState<EndlessHistoryEntry[]>([]);
+  const [endlessReviewIdx, setEndlessReviewIdx] = useState<number | null>(null);
 
-  const [guessValue, setGuessValue] = useState<number>(0);
+  // Draft estimates per listing ID (defaults to 0 on every new property!)
+  const [draftGuesses, setDraftGuesses] = useState<Record<string, number>>({});
   const [hintsOpenedThisRound, setHintsOpenedThisRound] = useState<number>(0);
-  const [dailyReveal, setDailyReveal] = useState<RoundResult | null>(null);
 
   const [communityStats, setCommunityStats] = useState<Record<string, ListingCommunityStats>>({});
   const [dailyAggStats, setDailyAggStats] = useState<DailyAggregateStats | null>(null);
 
-  // Sync hash navigation for Terms and Privacy pages
   useEffect(() => {
     const onHash = () => setView(getInitialView());
     window.addEventListener('hashchange', onHash);
@@ -199,6 +207,7 @@ export default function App() {
               setDailyResults(saved.results);
               setDailyCompleted(Boolean(saved.completed));
               setDailyIndex(Math.min(4, saved.results.length));
+              setDailyShowCompleteScreen(Boolean(saved.completed));
             }
           }
         } catch {
@@ -262,6 +271,7 @@ export default function App() {
     const picked = pickNextEndless(endlessPool, endlessSeen);
     setEndlessCurrent(picked);
     setEndlessReveal(null);
+    setEndlessReviewIdx(null);
     setHintsOpenedThisRound(0);
     if (picked) {
       fetchCommunityStats([picked.id]).then(({ stats }) => {
@@ -270,36 +280,54 @@ export default function App() {
     }
   }, [mode, endlessPool, endlessCurrent, endlessSeen, pickNextEndless]);
 
-  const activeListing: Listing | null =
+  // Derived active display for Daily & Endless (supports reviewing any past round seamlessly)
+  const isReviewingEndless =
+    mode === 'endless' &&
+    endlessReviewIdx !== null &&
+    endlessHistory[endlessReviewIdx] !== undefined;
+
+  const displayedListing: Listing | null =
     mode === 'daily'
       ? dailyListings[Math.min(dailyIndex, Math.max(0, dailyListings.length - 1))] || null
+      : isReviewingEndless
+      ? endlessHistory[endlessReviewIdx!].listing
       : endlessCurrent;
 
+  const displayedResult: RoundResult | null =
+    mode === 'daily'
+      ? dailyResults[dailyIndex] || null
+      : isReviewingEndless
+      ? endlessHistory[endlessReviewIdx!].result
+      : endlessReveal;
+
+  const currentGuess = displayedListing ? draftGuesses[displayedListing.id] ?? 0 : 0;
+
+  const handleGuessChange = useCallback(
+    (val: number) => {
+      if (!displayedListing) return;
+      setDraftGuesses((prev) => ({ ...prev, [displayedListing.id]: val }));
+    },
+    [displayedListing]
+  );
+
   useEffect(() => {
-    if (!activeListing) return;
-    const rawMid = (activeListing.sliderMin + activeListing.sliderMax) * 0.42;
-    const snapped = Math.round(rawMid / activeListing.sliderStep) * activeListing.sliderStep;
-    setGuessValue(
-      Math.max(activeListing.sliderMin, Math.min(activeListing.sliderMax, snapped))
-    );
     setHintsOpenedThisRound(0);
-  }, [activeListing?.id]);
+  }, [displayedListing?.id]);
 
+  // Submit guess for current unanswered round
   const handleSubmitGuess = useCallback(() => {
-    if (!activeListing) return;
-    if (mode === 'daily' && (dailyReveal || dailyCompleted)) return;
-    if (mode === 'endless' && endlessReveal) return;
+    if (!displayedListing || displayedResult || currentGuess <= 0) return;
 
-    const evalData = scoreGuess(guessValue, activeListing.actualRent);
+    const evalData = scoreGuess(currentGuess, displayedListing.actualRent);
     const result: RoundResult = {
-      listingId: activeListing.id,
-      country: activeListing.country,
-      countryCode: activeListing.countryCode,
-      city: activeListing.city,
-      neighborhood: activeListing.neighborhood,
-      currency: activeListing.currency,
-      guess: guessValue,
-      actualRent: activeListing.actualRent,
+      listingId: displayedListing.id,
+      country: displayedListing.country,
+      countryCode: displayedListing.countryCode,
+      city: displayedListing.city,
+      neighborhood: displayedListing.neighborhood,
+      currency: displayedListing.currency,
+      guess: currentGuess,
+      actualRent: displayedListing.actualRent,
       hintsOpened: hintsOpenedThisRound,
       evalData
     };
@@ -308,7 +336,6 @@ export default function App() {
       const nextResults = [...dailyResults, result];
       const finished = nextResults.length >= dailyListings.length;
       setDailyResults(nextResults);
-      setDailyReveal(result);
 
       if (finished) {
         setDailyCompleted(true);
@@ -374,57 +401,222 @@ export default function App() {
       }
     } else {
       setEndlessReveal(result);
-      setEndlessScores((prev) => [...prev, evalData.points]);
-      setEndlessSeen((prev) => new Set(prev).add(activeListing.id));
+      setEndlessHistory((prev) => [...prev, { listing: displayedListing, result }]);
+      setEndlessSeen((prev) => new Set(prev).add(displayedListing.id));
       postEndlessSubmit({
-        listingId: activeListing.id,
-        guess: guessValue,
+        listingId: displayedListing.id,
+        guess: currentGuess,
         pctError: evalData.pctError
       });
     }
   }, [
-    activeListing,
-    mode,
-    dailyReveal,
-    dailyCompleted,
-    endlessReveal,
-    guessValue,
+    displayedListing,
+    displayedResult,
+    currentGuess,
     hintsOpenedThisRound,
+    mode,
     dailyResults,
     dailyListings,
     dayKey
   ]);
 
-  const handleNext = useCallback(() => {
+  // Previous / Next navigation handlers across Daily & Endless
+  const handleGoPrevious = useCallback(() => {
     if (mode === 'daily') {
-      if (dailyCompleted) {
-        setShowSummary(true);
-      } else {
-        setDailyReveal(null);
-        setDailyIndex((i) => Math.min(dailyListings.length - 1, i + 1));
+      if (dailyIndex > 0) {
+        setDailyShowCompleteScreen(false);
+        setDailyIndex((i) => i - 1);
       }
     } else {
-      const next = pickNextEndless(endlessPool, endlessSeen, endlessCurrent?.id);
-      setEndlessReveal(null);
-      setEndlessCurrent(next);
-      if (next) {
-        fetchCommunityStats([next.id]).then(({ stats }) => {
-          setCommunityStats((prev) => ({ ...prev, ...stats }));
-        });
+      if (endlessReviewIdx !== null) {
+        if (endlessReviewIdx > 0) {
+          setEndlessReviewIdx(endlessReviewIdx - 1);
+        }
+      } else if (endlessReveal) {
+        // Just answered the latest round (which sits at endlessHistory.length - 1)
+        if (endlessHistory.length >= 2) {
+          setEndlessReviewIdx(endlessHistory.length - 2);
+        }
+      } else {
+        // Currently on an unanswered Endless property; jump back to most recent finished result
+        if (endlessHistory.length >= 1) {
+          setEndlessReviewIdx(endlessHistory.length - 1);
+        }
       }
     }
-  }, [mode, dailyCompleted, dailyListings.length, pickNextEndless, endlessPool, endlessSeen, endlessCurrent?.id]);
+  }, [mode, dailyIndex, endlessReviewIdx, endlessReveal, endlessHistory.length]);
+
+  const handleNext = useCallback(() => {
+    if (mode === 'daily') {
+      if (dailyIndex < dailyResults.length && dailyIndex < dailyListings.length - 1) {
+        // Move to next answered round OR to the next unanswered round
+        setDailyIndex((i) => i + 1);
+      } else if (dailyCompleted) {
+        setDailyShowCompleteScreen(true);
+        setShowSummary(true);
+      }
+    } else {
+      if (endlessReviewIdx !== null) {
+        const lastIdx = endlessHistory.length - 1;
+        if (endlessReveal) {
+          // If the live round is already revealed, the last history item IS the live round
+          if (endlessReviewIdx < lastIdx - 1) {
+            setEndlessReviewIdx(endlessReviewIdx + 1);
+          } else {
+            setEndlessReviewIdx(null);
+          }
+        } else {
+          if (endlessReviewIdx < lastIdx) {
+            setEndlessReviewIdx(endlessReviewIdx + 1);
+          } else {
+            setEndlessReviewIdx(null);
+          }
+        }
+      } else {
+        // Load a brand-new Endless property starting at 0
+        const next = pickNextEndless(endlessPool, endlessSeen, endlessCurrent?.id);
+        setEndlessReveal(null);
+        setEndlessReviewIdx(null);
+        setEndlessCurrent(next);
+        if (next) {
+          setDraftGuesses((prev) => ({ ...prev, [next.id]: 0 }));
+          fetchCommunityStats([next.id]).then(({ stats }) => {
+            setCommunityStats((prev) => ({ ...prev, ...stats }));
+          });
+        }
+      }
+    }
+  }, [
+    mode,
+    dailyIndex,
+    dailyResults.length,
+    dailyListings.length,
+    dailyCompleted,
+    endlessReviewIdx,
+    endlessHistory.length,
+    endlessReveal,
+    pickNextEndless,
+    endlessPool,
+    endlessSeen,
+    endlessCurrent?.id
+  ]);
+
+  // Compute Back/Next button states and labels cleanly
+  const canGoPrevious =
+    mode === 'daily'
+      ? dailyIndex > 0
+      : endlessReviewIdx !== null
+      ? endlessReviewIdx > 0
+      : endlessReveal
+      ? endlessHistory.length >= 2
+      : endlessHistory.length >= 1;
+
+  const previousLabel =
+    mode === 'daily'
+      ? `Previous (Round ${dailyIndex})`
+      : endlessReviewIdx !== null
+      ? `Previous (Endless #${endlessReviewIdx})`
+      : endlessReveal
+      ? `Previous (Endless #${endlessHistory.length - 1})`
+      : `Previous result (#${endlessHistory.length})`;
+
+  const isReviewingEarlierDaily =
+    mode === 'daily' &&
+    dailyResults[dailyIndex] !== undefined &&
+    (dailyIndex < dailyResults.length - 1 || (!dailyCompleted && dailyIndex < dailyResults.length));
+
+  const dailyNextLabel = (() => {
+    if (dailyIndex < dailyResults.length - 1) {
+      return `Next result (Round ${dailyIndex + 2} of 5)`;
+    }
+    if (!dailyCompleted && dailyIndex < dailyListings.length - 1) {
+      return `Continue to Round ${dailyResults.length + 1} of 5`;
+    }
+    return 'View final summary';
+  })();
+
+  const endlessNextLabel = (() => {
+    if (endlessReviewIdx !== null) {
+      const lastIdx = endlessHistory.length - 1;
+      if (endlessReveal) {
+        return endlessReviewIdx < lastIdx - 1
+          ? `Next result (Endless #${endlessReviewIdx + 2})`
+          : `Back to latest (#${endlessHistory.length})`;
+      }
+      return endlessReviewIdx < lastIdx
+        ? `Next result (Endless #${endlessReviewIdx + 2})`
+        : 'Back to current property';
+    }
+    return 'Next property';
+  })();
+
+  const reviewNotice =
+    mode === 'daily' && isReviewingEarlierDaily
+      ? `Reviewing Round ${dailyIndex + 1} of 5`
+      : isReviewingEndless
+      ? `Reviewing Endless #${endlessReviewIdx! + 1} of ${endlessHistory.length}`
+      : null;
 
   const endlessAvg =
-    endlessScores.length > 0
-      ? Math.round(endlessScores.reduce((a, b) => a + b, 0) / endlessScores.length)
+    endlessHistory.length > 0
+      ? Math.round(
+          endlessHistory.reduce((sum, item) => sum + item.result.evalData.points, 0) /
+            endlessHistory.length
+        )
       : 0;
 
   const dailyScoreSoFar = dailyResults.reduce((s, r) => s + r.evalData.points, 0);
 
+  const renderDailyStepper = () => (
+    <div className="flex items-center gap-1.5">
+      {dailyListings.map((l, idx) => {
+        const res = dailyResults[idx];
+        const isReachable = idx <= dailyResults.length && idx < dailyListings.length;
+        const isCurrentView = !dailyShowCompleteScreen && idx === dailyIndex;
+        const label = res ? String(res.evalData.points) : String(idx + 1);
+
+        if (isReachable) {
+          return (
+            <button
+              key={l.id}
+              type="button"
+              onClick={() => {
+                setDailyShowCompleteScreen(false);
+                setDailyIndex(idx);
+              }}
+              title={
+                res
+                  ? `Review Round ${idx + 1}: ${l.city} (${res.evalData.points} pts)`
+                  : `Go to Round ${idx + 1}`
+              }
+              className={`h-7 min-w-[30px] px-2 rounded-sm border text-xs font-semibold flex items-center justify-center tabular-nums transition-colors ${
+                isCurrentView
+                  ? 'border-pine bg-pine text-stone-surface dark:border-pine-darkbtn dark:bg-pine-darkbtn'
+                  : res
+                  ? 'border-pine/40 bg-pine-tint text-pine hover:border-pine dark:border-pine-light/40 dark:bg-pine-darktint dark:text-forest-ink'
+                  : 'border-stone-strong dark:border-forest-strong bg-stone-surface dark:bg-forest-surface text-ink-primary dark:text-forest-ink'
+              }`}
+            >
+              {label}
+            </button>
+          );
+        }
+
+        return (
+          <span
+            key={l.id}
+            className="h-7 min-w-[30px] px-2 rounded-sm border border-stone-rule dark:border-forest-rule bg-stone-canvas dark:bg-forest-canvas text-ink-muted dark:text-forest-muted text-xs font-semibold flex items-center justify-center tabular-nums"
+          >
+            {idx + 1}
+          </span>
+        );
+      })}
+    </div>
+  );
+
   return (
     <div className="min-h-screen flex flex-col">
-      {/* Solid Masthead Bar (Zero glassmorphism, zero drop shadow) */}
+      {/* Solid Masthead Bar */}
       <header className="sticky top-0 z-30 border-b border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface">
         <div className="w-full max-w-[1440px] mx-auto px-4 lg:px-8 h-16 flex items-center justify-between gap-3">
           {/* Brand */}
@@ -447,7 +639,7 @@ export default function App() {
             </div>
           </button>
 
-          {/* Center Mode Switcher + Inline Daily Stepper */}
+          {/* Center Mode Switcher + Clickable Daily Stepper */}
           <div className="flex items-center gap-4">
             <nav
               aria-label="Game mode"
@@ -487,26 +679,9 @@ export default function App() {
             </nav>
 
             {view === 'game' && mode === 'daily' && dailyListings.length > 0 && (
-              <div className="hidden xl:flex items-center gap-1.5 pl-4 border-l border-stone-rule dark:border-forest-rule">
-                {dailyListings.map((l, idx) => {
-                  const res = dailyResults[idx];
-                  const isActive = idx === dailyIndex && !dailyCompleted;
-                  return (
-                    <span
-                      key={l.id}
-                      className={`h-7 min-w-[30px] px-2 rounded-sm border text-xs font-semibold flex items-center justify-center tabular-nums ${
-                        res
-                          ? 'border-pine/40 bg-pine-tint text-pine dark:border-pine-light/40 dark:bg-pine-darktint dark:text-forest-ink'
-                          : isActive
-                          ? 'border-pine bg-pine text-stone-surface dark:border-pine-darkbtn dark:bg-pine-darkbtn'
-                          : 'border-stone-rule dark:border-forest-rule bg-stone-canvas dark:bg-forest-canvas text-ink-muted dark:text-forest-muted'
-                      }`}
-                    >
-                      {res ? res.evalData.points : idx + 1}
-                    </span>
-                  );
-                })}
-                <span className="ml-2 text-xs font-semibold text-ink-secondary dark:text-forest-secondary tabular-nums">
+              <div className="hidden xl:flex items-center gap-2 pl-4 border-l border-stone-rule dark:border-forest-rule">
+                {renderDailyStepper()}
+                <span className="ml-1 text-xs font-semibold text-ink-secondary dark:text-forest-secondary tabular-nums">
                   {dailyScoreSoFar.toLocaleString()} / 5,000
                 </span>
               </div>
@@ -571,29 +746,10 @@ export default function App() {
           </div>
         ) : (
           <>
-            {/* Compact Daily Stepper for Mobile / Tablet */}
-            {mode === 'daily' && (
+            {/* Compact Clickable Daily Stepper for Mobile / Tablet */}
+            {mode === 'daily' && dailyListings.length > 0 && (
               <div className="flex xl:hidden items-center justify-between gap-2">
-                <div className="flex items-center gap-1.5">
-                  {dailyListings.map((l, idx) => {
-                    const res = dailyResults[idx];
-                    const isActive = idx === dailyIndex && !dailyCompleted;
-                    return (
-                      <span
-                        key={l.id}
-                        className={`h-7 min-w-[28px] px-1.5 rounded-sm border text-xs font-semibold flex items-center justify-center tabular-nums ${
-                          res
-                            ? 'border-pine/40 bg-pine-tint text-pine dark:border-pine-light/40 dark:bg-pine-darktint dark:text-forest-ink'
-                            : isActive
-                            ? 'border-pine bg-pine text-stone-surface dark:border-pine-darkbtn dark:bg-pine-darkbtn'
-                            : 'border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface text-ink-muted dark:text-forest-muted'
-                        }`}
-                      >
-                        {res ? res.evalData.points : idx + 1}
-                      </span>
-                    );
-                  })}
-                </div>
+                {renderDailyStepper()}
                 <div className="flex items-center gap-2 text-xs font-semibold text-ink-secondary dark:text-forest-secondary tabular-nums">
                   <span>{dailyScoreSoFar.toLocaleString()} / 5,000</span>
                   {dailyCompleted && (
@@ -618,19 +774,21 @@ export default function App() {
                 onSelectRegion={(r) => {
                   setEndlessRegion(r);
                   setEndlessCurrent(null);
+                  setEndlessReviewIdx(null);
                 }}
                 onSelectCountry={(c) => {
                   setEndlessCountry(c);
                   setEndlessCurrent(null);
+                  setEndlessReviewIdx(null);
                 }}
-                sessionCount={endlessScores.length}
+                sessionCount={endlessHistory.length}
                 sessionAvg={endlessAvg}
                 poolSize={endlessPool.length}
               />
             )}
 
-            {/* Daily Finished State */}
-            {mode === 'daily' && dailyCompleted && !dailyReveal ? (
+            {/* Daily Finished State (with 1-click Review All 5 Rounds button!) */}
+            {mode === 'daily' && dailyCompleted && dailyShowCompleteScreen ? (
               <div className="flex-1 flex items-center justify-center">
                 <div className="w-full max-w-xl rounded-md border border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface p-8 text-center space-y-5">
                   <span className="text-xs font-semibold uppercase tracking-wide text-pine dark:text-pine-light">
@@ -640,13 +798,23 @@ export default function App() {
                     {dailyScoreSoFar.toLocaleString()} / 5,000
                   </h2>
                   <p className="text-sm text-ink-secondary dark:text-forest-secondary">
-                    Five new global properties unlock at midnight UTC. You can continue exploring all 52 countries right now in Endless mode.
+                    Five new global properties unlock at midnight UTC. You can review your five rounds from today or continue in Endless mode.
                   </p>
                   <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
                     <button
                       type="button"
-                      onClick={() => setShowSummary(true)}
+                      onClick={() => {
+                        setDailyIndex(0);
+                        setDailyShowCompleteScreen(false);
+                      }}
                       className="px-5 py-3 rounded border border-stone-strong dark:border-forest-strong bg-stone-canvas dark:bg-forest-canvas hover:bg-stone-well dark:hover:bg-forest-well text-sm font-semibold text-ink-primary dark:text-forest-ink transition-colors"
+                    >
+                      Review all 5 results
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setShowSummary(true)}
+                      className="px-5 py-3 rounded border border-stone-rule dark:border-forest-rule bg-stone-well dark:bg-forest-well hover:bg-stone-rule/60 dark:hover:bg-forest-rule/60 text-sm font-semibold text-ink-primary dark:text-forest-ink transition-colors"
                     >
                       Open result card
                     </button>
@@ -660,8 +828,7 @@ export default function App() {
                   </div>
                 </div>
               </div>
-            ) : !activeListing ? (
-              /* Explicit Empty State (Point #21) */
+            ) : !displayedListing ? (
               <div className="max-w-md mx-auto my-auto rounded-md border border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface p-6 text-center space-y-3">
                 <h2 className="font-display text-2xl text-ink-primary dark:text-forest-ink">
                   No listings match this filter
@@ -685,66 +852,61 @@ export default function App() {
               <div className="flex-1 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
                 <div className="lg:col-span-7 flex flex-col">
                   <PropertyCard
-                    listing={activeListing}
+                    listing={displayedListing}
                     glossary={glossary}
                     roundBadge={
                       mode === 'daily'
                         ? `Round ${dailyIndex + 1} of 5`
-                        : `Endless #${endlessScores.length + (endlessReveal ? 0 : 1)}`
+                        : isReviewingEndless
+                        ? `Endless #${endlessReviewIdx! + 1}`
+                        : `Endless #${endlessHistory.length + (endlessReveal ? 0 : 1)}`
                     }
                   />
                 </div>
 
                 <div className="lg:col-span-5 flex flex-col">
-                  {mode === 'daily' ? (
-                    dailyReveal ? (
-                      <RoundReveal
-                        listing={activeListing}
-                        allListings={allListings}
-                        result={dailyReveal}
-                        currencies={currencies}
-                        refCurrency={refCurrency}
-                        liveStats={communityStats[activeListing.id]}
-                        onNext={handleNext}
-                        nextLabel={
-                          dailyCompleted
-                            ? 'View final summary'
-                            : `Next property (${dailyIndex + 2} of 5)`
-                        }
-                      />
-                    ) : (
-                      <GuessControls
-                        listing={activeListing}
-                        guess={guessValue}
-                        onChange={setGuessValue}
-                        onSubmit={handleSubmitGuess}
-                        currencies={currencies}
-                        refCurrency={refCurrency}
-                        onRefCurrencyChange={handleRefCurrencyChange}
-                        onHintsCountChange={setHintsOpenedThisRound}
-                      />
-                    )
-                  ) : endlessReveal ? (
+                  {displayedResult ? (
                     <RoundReveal
-                      listing={activeListing}
+                      listing={displayedListing}
                       allListings={allListings}
-                      result={endlessReveal}
+                      result={displayedResult}
                       currencies={currencies}
                       refCurrency={refCurrency}
-                      liveStats={communityStats[activeListing.id]}
+                      liveStats={communityStats[displayedListing.id]}
                       onNext={handleNext}
-                      nextLabel="Next property"
+                      nextLabel={mode === 'daily' ? dailyNextLabel : endlessNextLabel}
+                      canGoPrevious={canGoPrevious}
+                      onGoPrevious={handleGoPrevious}
+                      previousLabel={previousLabel}
+                      reviewNotice={reviewNotice}
+                      onReturnToActive={
+                        mode === 'daily' && !dailyCompleted && dailyIndex < dailyResults.length
+                          ? () => setDailyIndex(dailyResults.length)
+                          : isReviewingEndless
+                          ? () => setEndlessReviewIdx(null)
+                          : undefined
+                      }
+                      returnToActiveLabel={
+                        mode === 'daily' && !dailyCompleted
+                          ? `Jump to Round ${dailyResults.length + 1}`
+                          : isReviewingEndless
+                          ? 'Return to live round'
+                          : undefined
+                      }
                     />
                   ) : (
                     <GuessControls
-                      listing={activeListing}
-                      guess={guessValue}
-                      onChange={setGuessValue}
+                      listing={displayedListing}
+                      guess={currentGuess}
+                      onChange={handleGuessChange}
                       onSubmit={handleSubmitGuess}
                       currencies={currencies}
                       refCurrency={refCurrency}
                       onRefCurrencyChange={handleRefCurrencyChange}
                       onHintsCountChange={setHintsOpenedThisRound}
+                      canGoPrevious={canGoPrevious}
+                      onGoPrevious={handleGoPrevious}
+                      previousLabel={previousLabel}
                     />
                   )}
                 </div>

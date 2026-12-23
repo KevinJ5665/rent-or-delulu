@@ -22,6 +22,12 @@ interface RoundRevealProps {
   liveStats?: ListingCommunityStats;
   onNext: () => void;
   nextLabel: string;
+  canGoPrevious?: boolean;
+  onGoPrevious?: () => void;
+  previousLabel?: string;
+  reviewNotice?: string | null;
+  onReturnToActive?: () => void;
+  returnToActiveLabel?: string;
 }
 
 const TIER_STYLES: Record<string, { box: string; text: string; bar: string }> = {
@@ -55,7 +61,13 @@ export const RoundReveal: React.FC<RoundRevealProps> = ({
   refCurrency,
   liveStats,
   onNext,
-  nextLabel
+  nextLabel,
+  canGoPrevious = false,
+  onGoPrevious,
+  previousLabel = 'Previous result',
+  reviewNotice = null,
+  onReturnToActive,
+  returnToActiveLabel
 }) => {
   const { evalData, guess, actualRent } = result;
   const style = TIER_STYLES[evalData.tier] || TIER_STYLES.mild;
@@ -78,8 +90,8 @@ export const RoundReveal: React.FC<RoundRevealProps> = ({
   }, [onNext]);
 
   const maxVal = Math.max(guess, actualRent, 1);
-  const guessPct = Math.max(10, Math.round((guess / maxVal) * 100));
-  const actualPct = Math.max(10, Math.round((actualRent / maxVal) * 100));
+  const guessPct = Math.max(8, Math.round((guess / maxVal) * 100));
+  const actualPct = Math.max(8, Math.round((actualRent / maxVal) * 100));
 
   const actualConverted = convertCurrency(actualRent, listing.currency, refCurrency, currencies);
   const showConverted = listing.currency !== refCurrency;
@@ -87,6 +99,23 @@ export const RoundReveal: React.FC<RoundRevealProps> = ({
   return (
     <section className="h-full flex flex-col justify-between rounded-md border border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface p-5 sm:p-6 gap-5">
       <div className="space-y-4">
+        {reviewNotice && (
+          <div className="rounded border border-stone-rule dark:border-forest-rule bg-stone-well dark:bg-forest-well px-3 py-2 flex flex-wrap items-center justify-between gap-2 text-xs">
+            <span className="font-semibold text-ink-secondary dark:text-forest-secondary">
+              {reviewNotice}
+            </span>
+            {onReturnToActive && returnToActiveLabel && (
+              <button
+                type="button"
+                onClick={onReturnToActive}
+                className="font-semibold text-pine dark:text-pine-light underline underline-offset-2"
+              >
+                {returnToActiveLabel}
+              </button>
+            )}
+          </div>
+        )}
+
         {/* Verdict Box */}
         <div className={`rounded border px-4 py-3.5 flex items-center justify-between gap-3 ${style.box}`}>
           <div>
@@ -175,7 +204,7 @@ export const RoundReveal: React.FC<RoundRevealProps> = ({
           </div>
         )}
 
-        {/* Strictly Honest Community Metrics (Zero Invented Baseline Numbers) */}
+        {/* Strictly Honest Community Metrics */}
         <div className="border-t border-stone-rule dark:border-forest-rule pt-3 text-xs text-ink-muted dark:text-forest-muted flex flex-wrap items-center justify-between gap-2">
           {realCommunity ? (
             <>
@@ -194,14 +223,25 @@ export const RoundReveal: React.FC<RoundRevealProps> = ({
         </div>
       </div>
 
-      {/* Static Next Action */}
-      <button
-        type="button"
-        onClick={onNext}
-        className="w-full py-3.5 px-5 rounded bg-ink-primary hover:bg-ink-secondary dark:bg-pine-darkbtn dark:hover:bg-pine-darkhover text-stone-surface font-semibold text-sm sm:text-base transition-colors"
-      >
-        {nextLabel}
-      </button>
+      {/* Navigation Footer: Previous Result + Next Action */}
+      <div className={canGoPrevious && onGoPrevious ? 'grid grid-cols-1 sm:grid-cols-2 gap-2.5' : ''}>
+        {canGoPrevious && onGoPrevious && (
+          <button
+            type="button"
+            onClick={onGoPrevious}
+            className="py-3.5 px-4 rounded border border-stone-strong dark:border-forest-strong bg-stone-canvas dark:bg-forest-canvas hover:bg-stone-well dark:hover:bg-forest-well text-ink-primary dark:text-forest-ink font-semibold text-sm transition-colors"
+          >
+            {previousLabel}
+          </button>
+        )}
+        <button
+          type="button"
+          onClick={onNext}
+          className="w-full py-3.5 px-5 rounded bg-ink-primary hover:bg-ink-secondary dark:bg-pine-darkbtn dark:hover:bg-pine-darkhover text-stone-surface font-semibold text-sm sm:text-base transition-colors"
+        >
+          {nextLabel}
+        </button>
+      </div>
     </section>
   );
 };
