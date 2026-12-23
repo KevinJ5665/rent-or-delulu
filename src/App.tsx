@@ -8,7 +8,8 @@ import {
   Infinity as InfinityIcon,
   PlusCircle,
   Trophy,
-  Globe2
+  Globe2,
+  Home
 } from 'lucide-react';
 import {
   CurrencyInfo,
@@ -81,7 +82,6 @@ export default function App() {
     detectDefaultReferenceCurrency()
   );
 
-  // Core data loaded from static edge CDN
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
   const [manifest, setManifest] = useState<Manifest | null>(null);
@@ -89,13 +89,11 @@ export default function App() {
   const [glossary, setGlossary] = useState<Record<string, GlossaryEntry>>({});
   const [allListings, setAllListings] = useState<Listing[]>([]);
 
-  // Mode & Modals
   const [mode, setMode] = useState<GameMode>('daily');
   const [showSummary, setShowSummary] = useState(false);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
   const [showHelp, setShowHelp] = useState(false);
 
-  // Daily State
   const dayKey = useMemo(() => getTodayUtcKey(), []);
   const dayNumber = useMemo(
     () => getDailyNumber(dayKey, manifest?.launchDate || '2026-12-23'),
@@ -106,7 +104,6 @@ export default function App() {
   const [dailyIndex, setDailyIndex] = useState(0);
   const [streak, setStreak] = useState<number>(() => readStreak().count);
 
-  // Endless State
   const [endlessRegion, setEndlessRegion] = useState<string>('ALL');
   const [endlessCountry, setEndlessCountry] = useState<string>('ALL');
   const [endlessSeen, setEndlessSeen] = useState<Set<string>>(() => new Set());
@@ -114,16 +111,13 @@ export default function App() {
   const [endlessReveal, setEndlessReveal] = useState<RoundResult | null>(null);
   const [endlessScores, setEndlessScores] = useState<number[]>([]);
 
-  // Active Round Input State
   const [guessValue, setGuessValue] = useState<number>(0);
   const [hintsOpenedThisRound, setHintsOpenedThisRound] = useState<number>(0);
   const [dailyReveal, setDailyReveal] = useState<RoundResult | null>(null);
 
-  // Community Stats from Cloudflare D1
   const [communityStats, setCommunityStats] = useState<Record<string, ListingCommunityStats>>({});
   const [dailyAggStats, setDailyAggStats] = useState<DailyAggregateStats | null>(null);
 
-  // Theme toggle
   const toggleTheme = () => {
     setIsDark((prev) => {
       const next = !prev;
@@ -146,7 +140,6 @@ export default function App() {
     }
   };
 
-  // Initial Data Fetch (Edge CDN static JSON)
   useEffect(() => {
     let cancelled = false;
     async function boot() {
@@ -157,7 +150,7 @@ export default function App() {
           fetch('/data/glossary.json')
         ]);
         if (!mRes.ok || !cRes.ok || !gRes.ok) {
-          throw new Error('Could not load global housing packs.');
+          throw new Error('Could not load global apartment data.');
         }
         const [mData, cData, gData] = (await Promise.all([
           mRes.json(),
@@ -175,7 +168,6 @@ export default function App() {
         setGlossary(gData);
         setAllListings(merged);
 
-        // Restore today's saved daily progress if present
         try {
           const savedRaw = localStorage.getItem(STORAGE_DAILY);
           if (savedRaw) {
@@ -212,7 +204,6 @@ export default function App() {
     [allListings, dayKey]
   );
 
-  // Fetch live D1 stats for today's 5 daily properties once loaded
   useEffect(() => {
     if (dailyListings.length === 0) return;
     const ids = dailyListings.map((l) => l.id);
@@ -222,7 +213,6 @@ export default function App() {
     });
   }, [dailyListings, dayKey]);
 
-  // Filtered pool for Endless Mode
   const endlessPool = useMemo(() => {
     if (endlessCountry !== 'ALL') {
       return allListings.filter((l) => l.country === endlessCountry);
@@ -246,7 +236,6 @@ export default function App() {
     []
   );
 
-  // When switching to Endless or changing filters, pick a fresh listing
   useEffect(() => {
     if (mode !== 'endless' || endlessPool.length === 0) return;
     if (endlessCurrent && endlessPool.some((l) => l.id === endlessCurrent.id)) return;
@@ -266,7 +255,6 @@ export default function App() {
       ? dailyListings[Math.min(dailyIndex, Math.max(0, dailyListings.length - 1))] || null
       : endlessCurrent;
 
-  // Reset slider midpoint whenever active listing changes
   useEffect(() => {
     if (!activeListing) return;
     const rawMid = (activeListing.sliderMin + activeListing.sliderMax) * 0.42;
@@ -277,7 +265,6 @@ export default function App() {
     setHintsOpenedThisRound(0);
   }, [activeListing?.id]);
 
-  // Submit active round guess
   const handleSubmitGuess = useCallback(() => {
     if (!activeListing) return;
     if (mode === 'daily' && (dailyReveal || dailyCompleted)) return;
@@ -322,7 +309,6 @@ export default function App() {
           // ignore
         }
 
-        // Single batched write to Cloudflare D1
         postDailySubmit({
           dayKey,
           totalScore,
@@ -367,7 +353,6 @@ export default function App() {
         }
       }
     } else {
-      // Endless Mode
       setEndlessReveal(result);
       setEndlessScores((prev) => [...prev, evalData.points]);
       setEndlessSeen((prev) => new Set(prev).add(activeListing.id));
@@ -419,66 +404,96 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      {/* Top Editorial Masthead */}
-      <header className="sticky top-0 z-30 border-b border-paper-border dark:border-studio-border bg-paper-bg/95 dark:bg-studio-bg/95 backdrop-blur-md">
-        <div className="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
-          {/* Brand Title */}
-          <div className="flex items-center gap-2.5 min-w-0">
-            <button
-              type="button"
-              onClick={() => setMode('daily')}
-              className="text-left group"
-            >
-              <div className="flex items-baseline gap-2">
-                <h1 className="font-serif text-2xl sm:text-3xl leading-none tracking-tight text-paper-ink dark:text-studio-ink">
-                  Rent <span className="italic text-accent-day dark:text-accent-night">or</span> Delulu
-                </h1>
-                <span className="hidden md:inline text-[10px] font-mono uppercase tracking-widest text-paper-muted dark:text-studio-muted">
-                  #{String(dayNumber).padStart(3, '0')}
+      {/* Slim Full-Width Consumer Nav Bar */}
+      <header className="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800 bg-white/90 dark:bg-[#0B0F19]/90 backdrop-blur-md">
+        <div className="w-full max-w-[1440px] mx-auto px-4 lg:px-8 h-16 flex items-center justify-between gap-3">
+          {/* Brand */}
+          <button
+            type="button"
+            onClick={() => setMode('daily')}
+            className="flex items-center gap-2.5 text-left shrink-0"
+          >
+            <span className="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-sm shadow-blue-600/30">
+              <Home className="w-5 h-5" />
+            </span>
+            <div>
+              <h1 className="font-display text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">
+                Rent or Delulu
+              </h1>
+              <span className="hidden sm:block text-[11px] font-medium text-slate-500 dark:text-slate-400">
+                Daily #{String(dayNumber).padStart(3, '0')} · 52 Countries
+              </span>
+            </div>
+          </button>
+
+          {/* Center Mode Switcher + Progress Pills */}
+          <div className="flex items-center gap-3">
+            <nav className="inline-flex items-center rounded-xl p-1 bg-slate-100 dark:bg-slate-800/90">
+              <button
+                type="button"
+                onClick={() => setMode('daily')}
+                className={`inline-flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-bold transition-all ${
+                  mode === 'daily'
+                    ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm'
+                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white'
+                }`}
+              >
+                <Calendar className="w-3.5 h-3.5" />
+                <span>Daily 5</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setMode('endless');
+                  if (!endlessCurrent && endlessPool.length > 0) {
+                    setEndlessCurrent(pickNextEndless(endlessPool, endlessSeen));
+                  }
+                }}
+                className={`inline-flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-bold transition-all ${
+                  mode === 'endless'
+                    ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm'
+                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white'
+                }`}
+              >
+                <InfinityIcon className="w-3.5 h-3.5" />
+                <span>Endless</span>
+              </button>
+            </nav>
+
+            {/* Desktop Inline Daily Progress */}
+            {mode === 'daily' && dailyListings.length > 0 && (
+              <div className="hidden xl:flex items-center gap-1.5 pl-2 border-l border-slate-200 dark:border-slate-800">
+                {dailyListings.map((l, idx) => {
+                  const res = dailyResults[idx];
+                  const isActive = idx === dailyIndex && !dailyCompleted;
+                  return (
+                    <span
+                      key={l.id}
+                      className={`h-7 min-w-[28px] px-2 rounded-lg text-xs font-bold flex items-center justify-center transition-colors ${
+                        res
+                          ? 'bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white'
+                          : isActive
+                          ? 'bg-blue-600 text-white'
+                          : 'bg-slate-100/70 dark:bg-slate-800/50 text-slate-400'
+                      }`}
+                    >
+                      {res ? res.evalData.tile : idx + 1}
+                    </span>
+                  );
+                })}
+                <span className="ml-2 text-xs font-bold text-slate-700 dark:text-slate-300 tabular-nums">
+                  {dailyScoreSoFar.toLocaleString()} pts
                 </span>
               </div>
-            </button>
+            )}
           </div>
 
-          {/* Mode Switcher */}
-          <nav className="inline-flex items-center rounded-xl p-1 bg-paper-subtle dark:bg-studio-subtle border border-paper-border dark:border-studio-border">
-            <button
-              type="button"
-              onClick={() => setMode('daily')}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
-                mode === 'daily'
-                  ? 'bg-paper-card dark:bg-studio-card text-paper-ink dark:text-studio-ink shadow-sm'
-                  : 'text-paper-muted dark:text-studio-muted hover:text-paper-ink dark:hover:text-studio-ink'
-              }`}
-            >
-              <Calendar className="w-3.5 h-3.5" />
-              <span>Daily</span>
-            </button>
-            <button
-              type="button"
-              onClick={() => {
-                setMode('endless');
-                if (!endlessCurrent && endlessPool.length > 0) {
-                  setEndlessCurrent(pickNextEndless(endlessPool, endlessSeen));
-                }
-              }}
-              className={`inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors ${
-                mode === 'endless'
-                  ? 'bg-paper-card dark:bg-studio-card text-paper-ink dark:text-studio-ink shadow-sm'
-                  : 'text-paper-muted dark:text-studio-muted hover:text-paper-ink dark:hover:text-studio-ink'
-              }`}
-            >
-              <InfinityIcon className="w-3.5 h-3.5" />
-              <span>Endless</span>
-            </button>
-          </nav>
-
-          {/* Utility Buttons */}
-          <div className="flex items-center gap-1.5">
+          {/* Right Utilities */}
+          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
             {streak > 0 && (
               <div
                 title={`${streak}-day streak`}
-                className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-lg bg-accent-day/15 dark:bg-accent-night/20 text-accent-day dark:text-accent-night font-mono text-xs font-semibold"
+                className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-600 dark:text-amber-400 text-xs font-bold tabular-nums"
               >
                 <Flame className="w-3.5 h-3.5" />
                 {streak}
@@ -488,27 +503,26 @@ export default function App() {
             <button
               type="button"
               onClick={() => setShowSubmitModal(true)}
-              title="Submit an insane rent"
-              className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card text-xs font-medium text-paper-ink dark:text-studio-ink hover:border-accent-day dark:hover:border-accent-night transition-colors"
+              className="hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 transition-colors"
             >
-              <PlusCircle className="w-3.5 h-3.5 text-accent-day dark:text-accent-night" />
-              <span>Submit Rent</span>
+              <PlusCircle className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
+              <span>Add a Rent</span>
             </button>
 
             <button
               type="button"
               onClick={() => setShowHelp(true)}
               aria-label="How to play"
-              className="p-2 rounded-lg text-paper-muted dark:text-studio-muted hover:text-paper-ink dark:hover:text-studio-ink hover:bg-paper-subtle dark:hover:bg-studio-subtle transition-colors"
+              className="p-2 rounded-xl text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
             >
-              <HelpCircle className="w-4 h-4" />
+              <HelpCircle className="w-5 h-5" />
             </button>
 
             <button
               type="button"
               onClick={toggleTheme}
-              aria-label="Toggle Day / Night Mode"
-              className="p-2 rounded-lg border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card text-paper-ink dark:text-studio-ink hover:border-accent-day dark:hover:border-accent-night transition-colors"
+              aria-label="Switch theme"
+              className="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors"
             >
               {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </button>
@@ -516,71 +530,64 @@ export default function App() {
         </div>
       </header>
 
-      {/* Main Workspace */}
-      <main className="flex-1 max-w-4xl w-full mx-auto px-4 py-5 sm:py-7 space-y-4">
+      {/* Main Full-Width Workspace — Optimally utilizes entire viewport! */}
+      <main className="flex-1 w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 py-4 lg:py-6 flex flex-col gap-4">
         {loading ? (
-          <div className="rounded-2xl border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card p-10 text-center space-y-3">
-            <div className="w-8 h-8 border-2 border-accent-day border-t-transparent rounded-full animate-spin mx-auto" />
-            <p className="text-sm font-mono text-paper-muted dark:text-studio-muted">
-              Loading 130+ global property dossiers across 52 countries...
-            </p>
+          <div className="flex-1 flex items-center justify-center">
+            <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#131A29] px-10 py-12 text-center space-y-3 shadow-soft">
+              <div className="w-9 h-9 border-4 border-blue-600 border-t-transparent rounded-full animate-spin mx-auto" />
+              <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">
+                Loading homes from 52 countries...
+              </p>
+            </div>
           </div>
         ) : loadError ? (
-          <div className="rounded-2xl border border-red-400/40 bg-red-500/10 p-6 text-center text-sm text-red-700 dark:text-red-300">
+          <div className="rounded-3xl border border-rose-300 bg-rose-50 dark:bg-rose-950/40 p-6 text-center text-sm font-medium text-rose-700 dark:text-rose-300">
             {loadError}
           </div>
         ) : (
           <>
-            {/* Daily Mode Progress Ribbon */}
+            {/* Mobile/Tablet Daily Progress Strip */}
             {mode === 'daily' && (
-              <div className="flex flex-wrap items-center justify-between gap-2 px-1">
+              <div className="flex xl:hidden items-center justify-between gap-2 px-1">
                 <div className="flex items-center gap-1.5">
                   {dailyListings.map((l, idx) => {
                     const res = dailyResults[idx];
                     const isActive = idx === dailyIndex && !dailyCompleted;
                     return (
-                      <div
+                      <span
                         key={l.id}
-                        className={`h-7 px-2.5 rounded-lg text-xs font-mono flex items-center gap-1 border transition-colors ${
+                        className={`h-7 min-w-[30px] px-2 rounded-lg text-xs font-bold flex items-center justify-center ${
                           res
-                            ? 'bg-paper-card dark:bg-studio-card border-paper-border dark:border-studio-border text-paper-ink dark:text-studio-ink'
+                            ? 'bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm'
                             : isActive
-                            ? 'bg-paper-ink text-paper-bg dark:bg-studio-ink dark:text-studio-bg border-transparent font-semibold'
-                            : 'bg-paper-subtle/60 dark:bg-studio-subtle/60 border-transparent text-paper-muted dark:text-studio-muted'
+                            ? 'bg-blue-600 text-white'
+                            : 'bg-slate-200/70 dark:bg-slate-800/50 text-slate-400'
                         }`}
                       >
-                        <span>{res ? res.evalData.tile : `0${idx + 1}`}</span>
-                        {res && <span className="hidden sm:inline">{res.evalData.points}</span>}
-                      </div>
+                        {res ? res.evalData.tile : idx + 1}
+                      </span>
                     );
                   })}
                 </div>
-
-                <div className="flex items-center gap-3 text-xs font-mono">
-                  <span className="text-paper-muted dark:text-studio-muted">
-                    Total:{' '}
-                    <strong className="text-paper-ink dark:text-studio-ink tabular-nums">
-                      {dailyScoreSoFar.toLocaleString()}
-                    </strong>
-                    /5,000
-                  </span>
+                <div className="flex items-center gap-2 text-xs font-bold text-slate-700 dark:text-slate-200 tabular-nums">
+                  <span>{dailyScoreSoFar.toLocaleString()} / 5,000</span>
                   {dailyCompleted && (
                     <button
                       type="button"
                       onClick={() => setShowSummary(true)}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-accent-day dark:bg-accent-night text-white font-sans font-semibold text-xs"
+                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold"
                     >
-                      <Trophy className="w-3.5 h-3.5" /> View Receipt
+                      <Trophy className="w-3.5 h-3.5" /> Score
                     </button>
                   )}
                 </div>
               </div>
             )}
 
-            {/* Endless Mode Country/Region Filter Bar */}
+            {/* Slim Endless Mode Country / Region Filter Strip */}
             {mode === 'endless' && manifest && (
               <EndlessFilterBar
-                packs={manifest.packs}
                 countries={manifest.countries}
                 selectedRegion={endlessRegion}
                 selectedCountry={endlessCountry}
@@ -598,65 +605,92 @@ export default function App() {
               />
             )}
 
-            {/* Daily Completed Banner (when viewing daily after finishing) */}
+            {/* Daily Completed Full Card */}
             {mode === 'daily' && dailyCompleted && !dailyReveal ? (
-              <div className="rounded-2xl border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card p-6 sm:p-8 text-center space-y-4 shadow-sm">
-                <span className="inline-block text-[11px] font-mono uppercase tracking-widest text-accent-day dark:text-accent-night">
-                  Daily Challenge #{String(dayNumber).padStart(3, '0')} Complete
-                </span>
-                <h2 className="font-serif text-3xl sm:text-4xl text-paper-ink dark:text-studio-ink">
-                  You scored {dailyScoreSoFar.toLocaleString()} / 5,000
-                </h2>
-                <p className="text-sm text-paper-muted dark:text-studio-muted max-w-md mx-auto">
-                  A fresh set of 5 global properties unlocks at midnight UTC. Ready to test your instincts across all 52 countries right now?
-                </p>
-                <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
-                  <button
-                    type="button"
-                    onClick={() => setShowSummary(true)}
-                    className="px-5 py-2.5 rounded-xl bg-paper-ink text-paper-bg dark:bg-studio-ink dark:text-studio-bg text-sm font-semibold"
-                  >
-                    Open Share Card &amp; PNG Receipt
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setMode('endless')}
-                    className="px-5 py-2.5 rounded-xl bg-accent-day dark:bg-accent-night text-white text-sm font-semibold inline-flex items-center gap-1.5"
-                  >
-                    <Globe2 className="w-4 h-4" /> Play Endless Mode
-                  </button>
+              <div className="flex-1 flex items-center justify-center">
+                <div className="w-full max-w-xl rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#131A29] p-8 sm:p-10 text-center space-y-5 shadow-soft dark:shadow-soft-dark">
+                  <span className="inline-block px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold">
+                    Daily #{String(dayNumber).padStart(3, '0')} Finished
+                  </span>
+                  <h2 className="font-display text-4xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tabular-nums">
+                    {dailyScoreSoFar.toLocaleString()} / 5,000
+                  </h2>
+                  <p className="text-sm text-slate-600 dark:text-slate-300">
+                    5 brand-new global homes drop every midnight UTC. Want to keep exploring all 52 countries right now?
+                  </p>
+                  <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    <button
+                      type="button"
+                      onClick={() => setShowSummary(true)}
+                      className="px-6 py-3.5 rounded-2xl bg-slate-900 dark:bg-slate-800 text-white text-sm font-bold hover:opacity-90"
+                    >
+                      View Score &amp; Share Card
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setMode('endless')}
+                      className="px-6 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold inline-flex items-center gap-2 shadow-lg shadow-blue-600/25"
+                    >
+                      <Globe2 className="w-4 h-4" /> Play Endless Mode
+                    </button>
+                  </div>
                 </div>
               </div>
             ) : (
               activeListing && (
-                <>
-                  <PropertyCard
-                    listing={activeListing}
-                    glossary={glossary}
-                    currencies={currencies}
-                    roundLabel={
-                      mode === 'daily'
-                        ? `Daily Round ${dailyIndex + 1} of 5`
-                        : `Endless #${endlessScores.length + (endlessReveal ? 0 : 1)}`
-                    }
-                    onHintOpened={(count) => setHintsOpenedThisRound(count)}
-                    locked={Boolean(mode === 'daily' ? dailyReveal : endlessReveal)}
-                  />
+                /* FULL-VIEWPORT 12-COLUMN SPLIT STAGE */
+                <div className="flex-1 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
+                  <div className="lg:col-span-7 flex flex-col">
+                    <PropertyCard
+                      listing={activeListing}
+                      glossary={glossary}
+                      roundBadge={
+                        mode === 'daily'
+                          ? `Home ${dailyIndex + 1} of 5`
+                          : `Endless #${endlessScores.length + (endlessReveal ? 0 : 1)}`
+                      }
+                    />
+                  </div>
 
-                  {mode === 'daily' ? (
-                    dailyReveal ? (
+                  <div className="lg:col-span-5 flex flex-col">
+                    {mode === 'daily' ? (
+                      dailyReveal ? (
+                        <RoundReveal
+                          listing={activeListing}
+                          allListings={allListings}
+                          result={dailyReveal}
+                          currencies={currencies}
+                          refCurrency={refCurrency}
+                          liveStats={communityStats[activeListing.id]}
+                          onNext={handleNext}
+                          nextLabel={
+                            dailyCompleted
+                              ? 'See My Final Score'
+                              : `Next Home (${dailyIndex + 2} of 5)`
+                          }
+                        />
+                      ) : (
+                        <GuessControls
+                          listing={activeListing}
+                          guess={guessValue}
+                          onChange={setGuessValue}
+                          onSubmit={handleSubmitGuess}
+                          currencies={currencies}
+                          refCurrency={refCurrency}
+                          onRefCurrencyChange={handleRefCurrencyChange}
+                          onHintsCountChange={setHintsOpenedThisRound}
+                        />
+                      )
+                    ) : endlessReveal ? (
                       <RoundReveal
                         listing={activeListing}
-                        result={dailyReveal}
+                        allListings={allListings}
+                        result={endlessReveal}
                         currencies={currencies}
                         refCurrency={refCurrency}
                         liveStats={communityStats[activeListing.id]}
                         onNext={handleNext}
-                        nextLabel={
-                          dailyCompleted
-                            ? 'View Final Score & Receipt'
-                            : `Next City (Round ${dailyIndex + 2} of 5)`
-                        }
+                        nextLabel="Next Home"
                       />
                     ) : (
                       <GuessControls
@@ -667,62 +701,37 @@ export default function App() {
                         currencies={currencies}
                         refCurrency={refCurrency}
                         onRefCurrencyChange={handleRefCurrencyChange}
+                        onHintsCountChange={setHintsOpenedThisRound}
                       />
-                    )
-                  ) : endlessReveal ? (
-                    <RoundReveal
-                      listing={activeListing}
-                      result={endlessReveal}
-                      currencies={currencies}
-                      refCurrency={refCurrency}
-                      liveStats={communityStats[activeListing.id]}
-                      onNext={handleNext}
-                      nextLabel="Next Random Apartment"
-                    />
-                  ) : (
-                    <GuessControls
-                      listing={activeListing}
-                      guess={guessValue}
-                      onChange={setGuessValue}
-                      onSubmit={handleSubmitGuess}
-                      currencies={currencies}
-                      refCurrency={refCurrency}
-                      onRefCurrencyChange={handleRefCurrencyChange}
-                    />
-                  )}
-                </>
+                    )}
+                  </div>
+                </div>
               )
             )}
           </>
         )}
       </main>
 
-      {/* Clean Editorial Footer */}
-      <footer className="border-t border-paper-border dark:border-studio-border mt-10">
-        <div className="max-w-4xl mx-auto px-4 py-5 flex flex-wrap items-center justify-between gap-3 text-xs text-paper-muted dark:text-studio-muted">
-          <div className="flex items-center gap-2">
-            <span className="font-serif text-base text-paper-ink dark:text-studio-ink">Rent or Delulu</span>
-            <span>·</span>
-            <span className="font-mono text-[11px]">
-              {manifest ? `${manifest.totalListings} listings · ${manifest.totalCountries} countries` : 'Global Real Estate Guesser'}
-            </span>
-          </div>
-          <div className="flex items-center gap-4">
-            <button
-              type="button"
-              onClick={() => setShowSubmitModal(true)}
-              className="hover:text-accent-day dark:hover:text-accent-night underline underline-offset-2"
-            >
-              Submit an Insane Rent
-            </button>
-            <button
-              type="button"
-              onClick={() => setShowHelp(true)}
-              className="hover:text-paper-ink dark:hover:text-studio-ink"
-            >
-              Rules &amp; Glossary
-            </button>
-          </div>
+      {/* Ultra-slim unobtrusive footer */}
+      <footer className="w-full max-w-[1440px] mx-auto px-4 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400 dark:text-slate-500">
+        <span>
+          Rent or Delulu · {manifest ? `${manifest.totalListings} real homes across ${manifest.totalCountries} countries` : 'Global Rent Game'}
+        </span>
+        <div className="flex items-center gap-4">
+          <button
+            type="button"
+            onClick={() => setShowSubmitModal(true)}
+            className="hover:text-blue-600 dark:hover:text-blue-400 font-medium"
+          >
+            Submit a Rent
+          </button>
+          <button
+            type="button"
+            onClick={() => setShowHelp(true)}
+            className="hover:text-slate-700 dark:hover:text-slate-300 font-medium"
+          >
+            How to Play
+          </button>
         </div>
       </footer>
 

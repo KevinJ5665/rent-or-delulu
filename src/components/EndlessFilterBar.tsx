@@ -1,10 +1,9 @@
 import React from 'react';
-import { Globe2, Shuffle, Trophy } from 'lucide-react';
-import { CountryMeta, PackMeta } from '../types';
+import { Globe2, Trophy, RotateCcw } from 'lucide-react';
+import { CountryMeta } from '../types';
 import { countryCodeToFlag } from '../utils/game';
 
 interface EndlessFilterBarProps {
-  packs: PackMeta[];
   countries: CountryMeta[];
   selectedRegion: string;
   selectedCountry: string;
@@ -15,14 +14,14 @@ interface EndlessFilterBarProps {
   poolSize: number;
 }
 
-const REGION_OPTIONS = [
-  { key: 'ALL', label: 'Global Chaos' },
-  { key: 'South Asia', label: 'India & South Asia' },
+const REGION_PILLS = [
+  { key: 'ALL', label: 'All World' },
+  { key: 'South Asia', label: 'India' },
   { key: 'Europe & UK', label: 'Europe & UK' },
   { key: 'Americas', label: 'Americas' },
-  { key: 'Asia & Middle East', label: 'Asia & Middle East' },
+  { key: 'Asia & Middle East', label: 'Asia & Gulf' },
   { key: 'Africa', label: 'Africa' },
-  { key: 'Oceania & Eurasia', label: 'Oceania & Eurasia' }
+  { key: 'Oceania & Eurasia', label: 'Australia & Eurasia' }
 ];
 
 export const EndlessFilterBar: React.FC<EndlessFilterBarProps> = ({
@@ -36,34 +35,10 @@ export const EndlessFilterBar: React.FC<EndlessFilterBarProps> = ({
   poolSize
 }) => {
   return (
-    <div className="rounded-2xl border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card p-3.5 sm:p-4 space-y-3 shadow-sm">
-      <div className="flex flex-wrap items-center justify-between gap-2">
-        <div className="flex items-center gap-2">
-          <Globe2 className="w-4 h-4 text-accent-day dark:text-accent-night" />
-          <span className="text-xs font-semibold text-paper-ink dark:text-studio-ink">
-            Endless Mode Filter
-          </span>
-          <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-paper-subtle dark:bg-studio-subtle text-paper-muted dark:text-studio-muted">
-            {poolSize} flats in pool
-          </span>
-        </div>
-
-        <div className="flex items-center gap-3 text-xs font-mono text-paper-muted dark:text-studio-muted">
-          <span className="inline-flex items-center gap-1">
-            <Trophy className="w-3.5 h-3.5 text-accent-day dark:text-accent-night" />
-            Played: <strong className="text-paper-ink dark:text-studio-ink">{sessionCount}</strong>
-          </span>
-          {sessionCount > 0 && (
-            <span>
-              Avg: <strong className="text-paper-ink dark:text-studio-ink">{sessionAvg}</strong>/1000
-            </span>
-          )}
-        </div>
-      </div>
-
-      {/* Region Pills */}
-      <div className="flex flex-wrap gap-1.5">
-        {REGION_OPTIONS.map((r) => {
+    <div className="rounded-2xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#131A29] px-3.5 py-2.5 shadow-sm flex flex-wrap items-center justify-between gap-2.5">
+      {/* Region Quick Pills */}
+      <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:pb-0">
+        {REGION_PILLS.map((r) => {
           const active = selectedCountry === 'ALL' && selectedRegion === r.key;
           return (
             <button
@@ -73,10 +48,10 @@ export const EndlessFilterBar: React.FC<EndlessFilterBarProps> = ({
                 onSelectCountry('ALL');
                 onSelectRegion(r.key);
               }}
-              className={`px-2.5 py-1 rounded-lg text-xs font-medium transition-colors ${
+              className={`px-3 py-1.5 rounded-xl text-xs font-semibold whitespace-nowrap transition-colors ${
                 active
-                  ? 'bg-paper-ink text-paper-bg dark:bg-studio-ink dark:text-studio-bg'
-                  : 'bg-paper-subtle dark:bg-studio-subtle text-paper-muted dark:text-studio-muted hover:text-paper-ink dark:hover:text-studio-ink'
+                  ? 'bg-blue-600 text-white shadow-sm'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
               }`}
             >
               {r.label}
@@ -85,35 +60,43 @@ export const EndlessFilterBar: React.FC<EndlessFilterBarProps> = ({
         })}
       </div>
 
-      {/* Specific Country Selector (52 Countries) */}
-      <div className="flex flex-wrap items-center gap-2 pt-1 border-t border-paper-border/60 dark:border-studio-border">
-        <label htmlFor="country-select" className="text-[11px] font-mono uppercase tracking-wider text-paper-muted dark:text-studio-muted">
-          Or pick a country:
-        </label>
-        <select
-          id="country-select"
-          value={selectedCountry}
-          onChange={(e) => onSelectCountry(e.target.value)}
-          className="flex-1 min-w-[200px] max-w-xs px-3 py-1.5 rounded-lg border border-paper-border dark:border-studio-border bg-paper-bg dark:bg-studio-bg text-xs font-medium text-paper-ink dark:text-studio-ink focus:outline-none focus:border-accent-day dark:focus:border-accent-night"
-        >
-          <option value="ALL">🌍 All Countries ({countries.length} nations)</option>
-          {countries.map((c) => (
-            <option key={c.country} value={c.country}>
-              {countryCodeToFlag(c.countryCode)} {c.country} ({c.count} {c.count === 1 ? 'listing' : 'listings'})
-            </option>
-          ))}
-        </select>
-        {selectedCountry !== 'ALL' && (
-          <button
-            type="button"
-            onClick={() => {
-              onSelectCountry('ALL');
-              onSelectRegion('ALL');
-            }}
-            className="inline-flex items-center gap-1 text-xs text-accent-day dark:text-accent-night hover:underline"
+      {/* Country Dropdown + Session Score */}
+      <div className="flex flex-wrap items-center gap-2.5 ml-auto">
+        <div className="flex items-center gap-1.5">
+          <Globe2 className="w-4 h-4 text-blue-600 dark:text-blue-400 shrink-0" />
+          <select
+            aria-label="Pick a specific country"
+            value={selectedCountry}
+            onChange={(e) => onSelectCountry(e.target.value)}
+            className="px-3 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-semibold text-slate-800 dark:text-slate-100 focus:outline-none focus:border-blue-500 max-w-[200px]"
           >
-            <Shuffle className="w-3.5 h-3.5" /> Reset to Global
-          </button>
+            <option value="ALL">All {countries.length} Countries ({poolSize})</option>
+            {countries.map((c) => (
+              <option key={c.country} value={c.country}>
+                {countryCodeToFlag(c.countryCode)} {c.country} ({c.count})
+              </option>
+            ))}
+          </select>
+          {selectedCountry !== 'ALL' && (
+            <button
+              type="button"
+              onClick={() => {
+                onSelectCountry('ALL');
+                onSelectRegion('ALL');
+              }}
+              title="Reset to all countries"
+              className="p-1.5 rounded-lg text-slate-500 hover:text-blue-600 hover:bg-slate-100 dark:hover:bg-slate-800"
+            >
+              <RotateCcw className="w-3.5 h-3.5" />
+            </button>
+          )}
+        </div>
+
+        {sessionCount > 0 && (
+          <div className="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-semibold text-slate-700 dark:text-slate-200 tabular-nums">
+            <Trophy className="w-3.5 h-3.5 text-amber-500" />
+            <span>{sessionCount} played · Avg {sessionAvg}</span>
+          </div>
         )}
       </div>
     </div>

@@ -23,7 +23,6 @@ export function getDailyNumber(dayKey: string, launchDate = '2026-12-23'): numbe
   return Math.max(1, diffDays + 1);
 }
 
-// Deterministic hash + PRNG (Mulberry32) so every player worldwide gets identical dailies
 export function hashString(str: string): number {
   let h = 2166136261 >>> 0;
   for (let i = 0; i < str.length; i++) {
@@ -69,13 +68,11 @@ export function pickDailyListings(allListings: Listing[], dayKey: string): Listi
   const selected: Listing[] = [];
   const slots = [southAsia, europeUk, americas, asiaMid, globalRest];
 
-  // Pick 4 regionally distinct standard rounds + 1 boss/wildcard
   for (const pool of slots.slice(0, 4)) {
     const item = pickFrom(pool.filter((l) => !l.isBoss), used) || pickFrom(pool, used);
     if (item) selected.push(item);
   }
 
-  // Round 5: alternate between Africa/Oceania-Eurasia and a Boss outlier from anywhere
   const bossPool = rng() > 0.35 ? bosses : globalRest;
   const round5 =
     pickFrom(bossPool, used) ||
@@ -83,7 +80,6 @@ export function pickDailyListings(allListings: Listing[], dayKey: string): Listi
     pickFrom(allListings, used);
   if (round5) selected.push(round5);
 
-  // Ensure exact 5 rounds
   while (selected.length < 5 && selected.length < allListings.length) {
     const fallback = pickFrom(allListings, used);
     if (!fallback) break;
@@ -101,8 +97,8 @@ export function scoreGuess(guess: number, actual: number): ScoreEvaluation {
     return {
       points: 1000,
       tile: '🟩',
-      verdict: 'Certified Broker',
-      subtag: 'Spot On',
+      verdict: 'Spot On!',
+      subtag: 'Dead Accurate',
       tier: 'spot-on',
       pctError,
       signedPct
@@ -114,8 +110,8 @@ export function scoreGuess(guess: number, actual: number): ScoreEvaluation {
     return {
       points,
       tile: '🟨',
-      verdict: 'Street Smart',
-      subtag: signedPct < 0 ? 'Slightly Under' : 'Slightly Over',
+      verdict: 'Very Close!',
+      subtag: signedPct < 0 ? 'Just a little low' : 'Just a little high',
       tier: 'close',
       pctError,
       signedPct
@@ -127,8 +123,8 @@ export function scoreGuess(guess: number, actual: number): ScoreEvaluation {
     return {
       points,
       tile: '🟧',
-      verdict: 'Mildly Delulu',
-      subtag: signedPct < 0 ? 'Optimistic Renter' : 'Priced Like a Broker',
+      verdict: 'A Bit Off',
+      subtag: signedPct < 0 ? 'Too Optimistic' : 'Priced Like a Broker',
       tier: 'mild',
       pctError,
       signedPct
@@ -140,7 +136,7 @@ export function scoreGuess(guess: number, actual: number): ScoreEvaluation {
   return {
     points,
     tile: '🟥',
-    verdict: 'Full Delulu',
+    verdict: 'Full Delulu!',
     subtag: signedPct < 0 ? 'Living in 2016' : 'Landlord Energy',
     tier: 'delulu',
     pctError,
@@ -149,9 +145,9 @@ export function scoreGuess(guess: number, actual: number): ScoreEvaluation {
 }
 
 export function getOverallRank(totalScore: number): string {
-  if (totalScore >= 4450) return 'Global Real Estate Mogul';
-  if (totalScore >= 3750) return 'Bandra-to-Brooklyn Broker';
-  if (totalScore >= 2950) return 'Street-Smart Renter';
+  if (totalScore >= 4450) return 'Global Property Legend';
+  if (totalScore >= 3750) return 'Street-Smart Pro';
+  if (totalScore >= 2950) return 'Pretty Grounded';
   if (totalScore >= 2000) return 'Mildly Delulu';
   return 'Certified Full Delulu';
 }
@@ -222,7 +218,140 @@ export function detectDefaultReferenceCurrency(): ReferenceCurrency {
   return 'USD';
 }
 
-// Compute live percentile from D1 histogram, blended cleanly with seeded baseline when playCount is small
+// Everyday human-friendly size comparison (inspired by size-comparison games!)
+export function describeApartmentSize(areaSqFt: number): {
+  headline: string;
+  subtext: string;
+  parkingSpots: number;
+  hotelRooms: number;
+  barPct: number;
+} {
+  const parkingSpots = Math.max(1, Number((areaSqFt / 160).toFixed(1)));
+  const hotelRooms = Number((areaSqFt / 320).toFixed(1));
+  // Visual bar scale up to 2,200 sq ft
+  const barPct = Math.max(12, Math.min(100, Math.round((areaSqFt / 2000) * 100)));
+
+  if (areaSqFt < 300) {
+    return {
+      headline: 'Tiny micro-space',
+      subtext: `About the size of ${parkingSpots} car parking spots`,
+      parkingSpots,
+      hotelRooms,
+      barPct
+    };
+  }
+  if (areaSqFt < 550) {
+    return {
+      headline: 'Compact & cozy',
+      subtext: `Roughly ${hotelRooms} standard hotel room${hotelRooms === 1 ? '' : 's'}`,
+      parkingSpots,
+      hotelRooms,
+      barPct
+    };
+  }
+  if (areaSqFt < 900) {
+    return {
+      headline: 'Comfortable city flat',
+      subtext: `About ${hotelRooms} hotel rooms or ${parkingSpots} parking spots`,
+      parkingSpots,
+      hotelRooms,
+      barPct
+    };
+  }
+  if (areaSqFt < 1400) {
+    return {
+      headline: 'Spacious home',
+      subtext: `Nearly half a tennis court (${hotelRooms} hotel rooms)`,
+      parkingSpots,
+      hotelRooms,
+      barPct
+    };
+  }
+  return {
+    headline: 'Super roomy!',
+    subtext: `Bigger than half a tennis court (${Math.round(areaSqFt / 2800 * 100)}% of a court)`,
+    parkingSpots,
+    hotelRooms,
+    barPct
+  };
+}
+
+// Plain-English global rent comparison: "What else does this exact rent buy around the world?"
+export function getGlobalRentComparisons(
+  current: Listing,
+  allListings: Listing[],
+  currencies: Record<string, CurrencyInfo>
+): Array<{
+  city: string;
+  country: string;
+  countryCode: string;
+  ratioText: string;
+  rentInUsd: number;
+  actualFormatted: string;
+}> {
+  if (allListings.length < 3) return [];
+  const currentUsd = convertCurrency(current.actualRent, current.currency, 'USD', currencies);
+  if (!currentUsd || currentUsd <= 0) return [];
+
+  const others = allListings
+    .filter((l) => l.country !== current.country && l.id !== current.id)
+    .map((l) => ({
+      listing: l,
+      usd: convertCurrency(l.actualRent, l.currency, 'USD', currencies)
+    }))
+    .filter((x) => x.usd > 0);
+
+  // Pick 1 famously cheaper & 1 famously pricier (or 2 contrasting global hubs)
+  const preferredCities = new Set([
+    'Mumbai', 'Bengaluru', 'New York City', 'London', 'Tokyo', 'Dubai',
+    'Bangkok', 'Sydney', 'Paris', 'Singapore', 'São Paulo', 'Cape Town'
+  ]);
+
+  const cheaper = others
+    .filter((x) => x.usd < currentUsd * 0.72)
+    .sort((a, b) => (preferredCities.has(b.listing.city) ? 1 : 0) - (preferredCities.has(a.listing.city) ? 1 : 0));
+
+  const pricier = others
+    .filter((x) => x.usd > currentUsd * 1.35)
+    .sort((a, b) => (preferredCities.has(b.listing.city) ? 1 : 0) - (preferredCities.has(a.listing.city) ? 1 : 0));
+
+  const rng = mulberry32(hashString(`cmp-${current.id}`));
+  const picks: Array<{ listing: Listing; usd: number }> = [];
+
+  if (cheaper.length > 0) {
+    picks.push(cheaper[Math.floor(rng() * Math.min(5, cheaper.length))]);
+  }
+  if (pricier.length > 0) {
+    picks.push(pricier[Math.floor(rng() * Math.min(5, pricier.length))]);
+  }
+  while (picks.length < 2 && others.length > picks.length) {
+    const candidate = others[Math.floor(rng() * others.length)];
+    if (!picks.some((p) => p.listing.id === candidate.listing.id)) {
+      picks.push(candidate);
+    }
+  }
+
+  return picks.map(({ listing, usd }) => {
+    const ratio = currentUsd / usd;
+    let ratioText = '';
+    if (ratio >= 1.35) {
+      ratioText = `Buys ${ratio.toFixed(1)}× this flat in ${listing.city}`;
+    } else if (ratio <= 0.75) {
+      ratioText = `Only ${Math.round(ratio * 100)}% of rent in ${listing.city}`;
+    } else {
+      ratioText = `About the same price as ${listing.city}`;
+    }
+    return {
+      city: listing.city,
+      country: listing.country,
+      countryCode: listing.countryCode,
+      ratioText,
+      rentInUsd: usd,
+      actualFormatted: formatMoney(listing.actualRent, listing.currency, currencies, true)
+    };
+  });
+}
+
 export function computeCommunityBenchmark(
   listing: Listing,
   pctError: number,
@@ -231,16 +360,15 @@ export function computeCommunityBenchmark(
   const seed = hashString(`baseline-${listing.id}`);
   const rng = mulberry32(seed);
 
-  // Realistic synthetic baseline distribution (skewed slightly low as most players underestimate rent)
   const baseCount = 24 + Math.floor(rng() * 35);
-  const bias = 0.87 + rng() * 0.22; // 0.87 to 1.09
+  const bias = 0.87 + rng() * 0.22;
   const baseAvg = Math.round((listing.actualRent * bias) / listing.sliderStep) * listing.sliderStep;
   const baseBuckets: [number, number, number, number, number] = [
-    Math.round(baseCount * 0.14), // <= 5%
-    Math.round(baseCount * 0.24), // 6-15%
-    Math.round(baseCount * 0.28), // 16-30%
-    Math.round(baseCount * 0.19), // 31-50%
-    Math.max(1, baseCount - Math.round(baseCount * 0.85)) // > 50%
+    Math.round(baseCount * 0.14),
+    Math.round(baseCount * 0.24),
+    Math.round(baseCount * 0.28),
+    Math.round(baseCount * 0.19),
+    Math.max(1, baseCount - Math.round(baseCount * 0.85))
   ];
 
   const liveCount = liveStats?.playCount || 0;
@@ -261,7 +389,6 @@ export function computeCommunityBenchmark(
     ? Math.round(liveStats.avgGuess)
     : Math.round((baseAvg * baseCount + (liveStats ? liveStats.avgGuess * liveCount : 0)) / (baseCount + liveCount));
 
-  // Determine user's bucket & smooth intra-bucket percentile
   let worseCount = 0;
   if (pctError <= 5) {
     worseCount = buckets[1] + buckets[2] + buckets[3] + buckets[4] + buckets[0] * (1 - pctError / 5) * 0.85;
@@ -294,13 +421,13 @@ export function buildShareText(
   const grid = results
     .map((r) => `${countryCodeToFlag(r.countryCode)}${r.evalData.tile}`)
     .join('  ');
-  const puristLine = noHints ? ' · ✦ No-Hint Purist' : '';
+  const bonus = noHints ? ' · No Hints' : '';
   const url = typeof window !== 'undefined' ? window.location.origin : 'https://rent-or-delulu.pages.dev';
 
   return [
     `Rent or Delulu #${String(dayNumber).padStart(3, '0')} 🏠`,
-    `Score: ${totalScore.toLocaleString()} / 5,000 · ${rank}${puristLine}`,
+    `${totalScore.toLocaleString()} / 5,000 · ${rank}${bonus}`,
     grid,
-    `Can you beat my guess? ${url}`
+    `Can you beat my score? ${url}`
   ].join('\n');
 }

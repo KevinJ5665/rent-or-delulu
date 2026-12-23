@@ -1,13 +1,12 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Info, X, Globe2 } from 'lucide-react';
+import { Info, X } from 'lucide-react';
 import { GlossaryEntry } from '../types';
 
 interface GlossaryTooltipProps {
   entry: GlossaryEntry;
-  compact?: boolean;
 }
 
-export const GlossaryTooltip: React.FC<GlossaryTooltipProps> = ({ entry, compact = false }) => {
+export const GlossaryTooltip: React.FC<GlossaryTooltipProps> = ({ entry }) => {
   const [open, setOpen] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
@@ -37,48 +36,45 @@ export const GlossaryTooltip: React.FC<GlossaryTooltipProps> = ({ entry, compact
           e.stopPropagation();
           setOpen((v) => !v);
         }}
-        aria-label={`Explain ${entry.term}`}
-        className={`inline-flex items-center justify-center rounded-full transition-colors ${
-          compact ? 'w-4 h-4 ml-1' : 'w-4 h-4 ml-1.5'
-        } text-accent-day dark:text-accent-night hover:bg-accent-day/10 dark:hover:bg-accent-night/15`}
+        aria-label={`What does ${entry.term} mean?`}
+        className="ml-1.5 inline-flex items-center justify-center w-4 h-4 rounded-full bg-blue-600/15 dark:bg-blue-400/20 text-blue-600 dark:text-blue-400 hover:bg-blue-600 hover:text-white transition-colors"
       >
-        <Info className="w-3.5 h-3.5" />
+        <Info className="w-3 h-3" />
       </button>
 
       {open && (
         <div
           role="dialog"
-          className="fixed inset-x-4 bottom-4 z-50 sm:absolute sm:inset-x-auto sm:bottom-full sm:left-1/2 sm:-translate-x-1/2 sm:mb-2 sm:w-80 rounded-xl border border-paper-border dark:border-studio-border bg-paper-card dark:bg-studio-card shadow-2xl p-4 text-left animate-fade-up"
+          className="fixed inset-x-4 bottom-4 z-50 sm:absolute sm:inset-x-auto sm:bottom-full sm:left-0 sm:mb-2.5 sm:w-80 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#131A29] shadow-2xl p-4 text-left animate-pop"
         >
           <div className="flex items-start justify-between gap-2 mb-1.5">
             <div>
-              <span className="inline-block text-[10px] font-mono uppercase tracking-wider text-accent-day dark:text-accent-night font-semibold">
+              <span className="inline-block text-[11px] font-semibold text-blue-600 dark:text-blue-400">
                 {entry.region}
               </span>
-              <h4 className="text-sm font-semibold text-paper-ink dark:text-studio-ink leading-snug">
+              <h4 className="text-sm font-bold text-slate-900 dark:text-white leading-snug">
                 {entry.term}
               </h4>
             </div>
             <button
               type="button"
               onClick={() => setOpen(false)}
-              className="p-1 rounded-md text-paper-muted dark:text-studio-muted hover:text-paper-ink dark:hover:text-studio-ink"
-              aria-label="Close term explanation"
+              className="p-1 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"
+              aria-label="Close"
             >
               <X className="w-4 h-4" />
             </button>
           </div>
 
-          <p className="text-xs leading-relaxed text-paper-muted dark:text-studio-muted mb-3">
+          <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300 mb-3">
             {entry.meaning}
           </p>
 
-          <div className="rounded-lg bg-paper-subtle dark:bg-studio-subtle px-2.5 py-2 border border-paper-border/70 dark:border-studio-border">
-            <div className="flex items-center gap-1.5 text-[10px] font-mono uppercase tracking-wider text-paper-muted dark:text-studio-muted mb-1">
-              <Globe2 className="w-3 h-3" />
-              Global Equivalents
+          <div className="rounded-xl bg-slate-50 dark:bg-slate-800/70 px-3 py-2">
+            <div className="text-[10px] font-semibold uppercase tracking-wide text-slate-400 mb-0.5">
+              Same thing in other countries
             </div>
-            <p className="text-[11px] font-medium text-paper-ink dark:text-studio-ink leading-snug">
+            <p className="text-xs font-medium text-slate-800 dark:text-slate-200 leading-snug">
               {entry.equivalents}
             </p>
           </div>
