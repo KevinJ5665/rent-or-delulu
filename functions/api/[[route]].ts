@@ -120,7 +120,7 @@ export const onRequest: PagesFunction<Env> = async (context) => {
       return jsonResponse({ stats: statsMap, daily, mode: 'd1-live' }, 200, 15);
     }
 
-    // POST /api/daily-submit — Single batched write for all 5 daily rounds
+    // POST /api/daily-submit: Single batched write for all 5 daily rounds
     if (route === 'daily-submit' && request.method === 'POST') {
       const body = await request.json<{
         dayKey: string;
@@ -182,7 +182,7 @@ export const onRequest: PagesFunction<Env> = async (context) => {
       return jsonResponse({ ok: true, mode: 'd1-live' });
     }
 
-    // POST /api/endless-submit — Lightweight single-round update
+    // POST /api/endless-submit: Lightweight single-round update
     if (route === 'endless-submit' && request.method === 'POST') {
       const body = await request.json<{ listingId: string; guess: number; pctError: number }>();
       if (!body?.listingId || typeof body.guess !== 'number' || !Number.isFinite(body.guess) || body.guess <= 0) {
@@ -214,7 +214,7 @@ export const onRequest: PagesFunction<Env> = async (context) => {
       return jsonResponse({ ok: true, mode: 'd1-live' });
     }
 
-    // POST /api/submit — Community "Submit an Insane Rent"
+    // POST /api/submit: Community "Submit an Insane Rent"
     if (route === 'submit' && request.method === 'POST') {
       const body = await request.json<{
         country: string;

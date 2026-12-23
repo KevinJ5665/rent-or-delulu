@@ -1,5 +1,4 @@
 import React, { useEffect, useMemo } from 'react';
-import { ArrowRight, Users, Globe2 } from 'lucide-react';
 import {
   CurrencyInfo,
   Listing,
@@ -8,9 +7,8 @@ import {
   RoundResult
 } from '../types';
 import {
-  computeCommunityBenchmark,
+  computeRealCommunityStats,
   convertCurrency,
-  countryCodeToFlag,
   formatMoney,
   getGlobalRentComparisons
 } from '../utils/game';
@@ -26,26 +24,26 @@ interface RoundRevealProps {
   nextLabel: string;
 }
 
-const TIER_THEME: Record<string, { bg: string; badge: string; bar: string }> = {
+const TIER_STYLES: Record<string, { box: string; text: string; bar: string }> = {
   'spot-on': {
-    bg: 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800/60',
-    badge: 'text-emerald-700 dark:text-emerald-300',
-    bar: 'bg-emerald-500'
+    box: 'bg-verdict-exactBg dark:bg-verdict-exactDarkBg border-verdict-exactText/25 dark:border-verdict-exactDarkText/30',
+    text: 'text-verdict-exactText dark:text-verdict-exactDarkText',
+    bar: 'bg-verdict-exactText dark:bg-verdict-exactDarkText'
   },
   close: {
-    bg: 'bg-sky-50 dark:bg-sky-950/40 border-sky-200 dark:border-sky-800/60',
-    badge: 'text-sky-700 dark:text-sky-300',
-    bar: 'bg-sky-500'
+    box: 'bg-verdict-closeBg dark:bg-verdict-closeDarkBg border-verdict-closeText/25 dark:border-verdict-closeDarkText/30',
+    text: 'text-verdict-closeText dark:text-verdict-closeDarkText',
+    bar: 'bg-verdict-closeText dark:bg-verdict-closeDarkText'
   },
   mild: {
-    bg: 'bg-amber-50 dark:bg-amber-950/40 border-amber-200 dark:border-amber-800/60',
-    badge: 'text-amber-700 dark:text-amber-300',
-    bar: 'bg-amber-500'
+    box: 'bg-verdict-midBg dark:bg-verdict-midDarkBg border-verdict-midText/25 dark:border-verdict-midDarkText/30',
+    text: 'text-verdict-midText dark:text-verdict-midDarkText',
+    bar: 'bg-verdict-midText dark:bg-verdict-midDarkText'
   },
   delulu: {
-    bg: 'bg-rose-50 dark:bg-rose-950/40 border-rose-200 dark:border-rose-800/60',
-    badge: 'text-rose-700 dark:text-rose-300',
-    bar: 'bg-rose-500'
+    box: 'bg-verdict-farBg dark:bg-verdict-farDarkBg border-verdict-farText/25 dark:border-verdict-farDarkText/30',
+    text: 'text-verdict-farText dark:text-verdict-farDarkText',
+    bar: 'bg-verdict-farText dark:bg-verdict-farDarkText'
   }
 };
 
@@ -60,8 +58,8 @@ export const RoundReveal: React.FC<RoundRevealProps> = ({
   nextLabel
 }) => {
   const { evalData, guess, actualRent } = result;
-  const theme = TIER_THEME[evalData.tier] || TIER_THEME.mild;
-  const benchmark = computeCommunityBenchmark(listing, evalData.pctError, liveStats);
+  const style = TIER_STYLES[evalData.tier] || TIER_STYLES.mild;
+  const realCommunity = computeRealCommunityStats(evalData.pctError, liveStats);
 
   const globalComparisons = useMemo(
     () => getGlobalRentComparisons(listing, allListings, currencies),
@@ -79,140 +77,130 @@ export const RoundReveal: React.FC<RoundRevealProps> = ({
     return () => window.removeEventListener('keydown', onKey);
   }, [onNext]);
 
-  // Visual bar heights/widths comparing Your Guess vs Actual Rent
   const maxVal = Math.max(guess, actualRent, 1);
-  const guessPct = Math.max(12, Math.round((guess / maxVal) * 100));
-  const actualPct = Math.max(12, Math.round((actualRent / maxVal) * 100));
+  const guessPct = Math.max(10, Math.round((guess / maxVal) * 100));
+  const actualPct = Math.max(10, Math.round((actualRent / maxVal) * 100));
 
   const actualConverted = convertCurrency(actualRent, listing.currency, refCurrency, currencies);
   const showConverted = listing.currency !== refCurrency;
 
   return (
-    <section className="h-full flex flex-col justify-between rounded-3xl border border-slate-200/90 dark:border-slate-800 bg-white dark:bg-[#131A29] p-5 sm:p-6 shadow-soft dark:shadow-soft-dark gap-4 animate-pop">
+    <section className="h-full flex flex-col justify-between rounded-md border border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface p-5 sm:p-6 gap-5">
       <div className="space-y-4">
-        {/* Verdict Banner */}
-        <div className={`rounded-2xl border px-4 py-3.5 flex items-center justify-between gap-3 ${theme.bg}`}>
+        {/* Verdict Box */}
+        <div className={`rounded border px-4 py-3.5 flex items-center justify-between gap-3 ${style.box}`}>
           <div>
-            <div className="flex items-center gap-2">
-              <span className="text-xl">{evalData.tile}</span>
-              <h3 className={`font-display text-2xl font-extrabold leading-none ${theme.badge}`}>
-                {evalData.verdict}
-              </h3>
-            </div>
-            <p className="text-xs font-medium text-slate-600 dark:text-slate-300 mt-1">
-              {evalData.subtag ? `${evalData.subtag} · ` : ''}
-              {Math.round(evalData.pctError)}% {evalData.signedPct >= 0 ? 'higher' : 'lower'} than real rent
+            <h3 className={`font-display text-2xl font-semibold leading-tight ${style.text}`}>
+              {evalData.verdict}
+            </h3>
+            <p className="text-xs text-ink-secondary dark:text-forest-secondary mt-0.5">
+              {evalData.subtag ? `${evalData.subtag}. ` : ''}
+              {Math.round(evalData.pctError)}% {evalData.signedPct >= 0 ? 'above' : 'below'} estimated market rent.
             </p>
           </div>
           <div className="text-right shrink-0">
-            <div className={`font-display text-2xl sm:text-3xl font-extrabold tabular-nums ${theme.badge}`}>
+            <div className={`text-2xl font-bold tabular-nums ${style.text}`}>
               +{evalData.points}
             </div>
-            <div className="text-[11px] font-semibold text-slate-500 dark:text-slate-400">of 1,000</div>
+            <div className="text-[11px] text-ink-muted dark:text-forest-muted">of 1,000 pts</div>
           </div>
         </div>
 
-        {/* Direct Visual Comparison Bars (Size-Comparison Style!) */}
-        <div className="rounded-2xl bg-slate-50 dark:bg-slate-800/60 p-4 space-y-3.5">
-          {/* Actual Rent Bar */}
+        {/* Visual Comparison Bars */}
+        <div className="rounded border border-stone-rule dark:border-forest-rule bg-stone-well/65 dark:bg-forest-well/65 p-4 space-y-3.5">
           <div>
             <div className="flex items-baseline justify-between gap-2 mb-1.5">
-              <span className="text-xs font-bold text-slate-900 dark:text-white">
-                Actual Rent
+              <span className="text-xs font-semibold text-ink-primary dark:text-forest-ink">
+                Market benchmark
               </span>
               <div className="text-right">
-                <span className="font-display text-lg font-extrabold tabular-nums text-slate-900 dark:text-white">
+                <span className="text-lg font-bold tabular-nums text-ink-primary dark:text-forest-ink">
                   {formatMoney(actualRent, listing.currency, currencies)}
                 </span>
-                <span className="text-xs text-slate-500 dark:text-slate-400"> / mo</span>
+                <span className="text-xs text-ink-muted dark:text-forest-muted"> / mo</span>
                 {showConverted && (
-                  <span className="ml-2 text-xs font-semibold text-blue-600 dark:text-blue-400 tabular-nums">
-                    (≈ {formatMoney(actualConverted, refCurrency, currencies)})
+                  <span className="ml-2 text-xs font-medium text-pine dark:text-pine-light tabular-nums">
+                    ({formatMoney(actualConverted, refCurrency, currencies)})
                   </span>
                 )}
               </div>
             </div>
-            <div className="h-4 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
-              <div
-                className={`h-full rounded-full animate-bar ${theme.bar}`}
-                style={{ width: `${actualPct}%` }}
-              />
+            <div className="h-3 rounded-sm bg-stone-rule dark:bg-forest-rule overflow-hidden">
+              <div className={`h-full ${style.bar}`} style={{ width: `${actualPct}%` }} />
             </div>
           </div>
 
-          {/* Your Guess Bar */}
           <div>
             <div className="flex items-baseline justify-between gap-2 mb-1.5">
-              <span className="text-xs font-semibold text-slate-500 dark:text-slate-400">
-                Your Guess
+              <span className="text-xs font-medium text-ink-secondary dark:text-forest-secondary">
+                Your estimate
               </span>
-              <span className="font-display text-base font-bold tabular-nums text-slate-700 dark:text-slate-300">
+              <span className="text-sm font-semibold tabular-nums text-ink-secondary dark:text-forest-secondary">
                 {formatMoney(guess, listing.currency, currencies)} / mo
               </span>
             </div>
-            <div className="h-3.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+            <div className="h-2.5 rounded-sm bg-stone-rule dark:bg-forest-rule overflow-hidden">
               <div
-                className="h-full rounded-full bg-slate-500 dark:bg-slate-400 animate-bar"
+                className="h-full bg-ink-secondary dark:bg-forest-secondary"
                 style={{ width: `${guessPct}%` }}
               />
             </div>
           </div>
         </div>
 
-        {/* Plain-English Takeaway */}
-        <p className="text-sm leading-relaxed text-slate-700 dark:text-slate-200 font-medium px-1">
+        {/* Context Note */}
+        <p className="text-sm leading-relaxed text-ink-primary dark:text-forest-ink">
           {listing.realityCheck}
         </p>
 
-        {/* Learn-as-you-play: What Else This Rent Buys Globally */}
+        {/* Cross-City Comparison */}
         {globalComparisons.length > 0 && (
-          <div className="rounded-2xl border border-slate-200/80 dark:border-slate-800 p-3.5 space-y-2">
-            <div className="flex items-center gap-1.5 text-xs font-bold text-slate-900 dark:text-white">
-              <Globe2 className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-              <span>For the same money around the world</span>
+          <div className="border-t border-stone-rule dark:border-forest-rule pt-3.5 space-y-2">
+            <div className="text-[11px] font-semibold uppercase tracking-wide text-ink-muted dark:text-forest-muted">
+              Same monthly budget elsewhere
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+            <ul className="space-y-1.5">
               {globalComparisons.map((cmp) => (
-                <div
+                <li
                   key={cmp.city}
-                  className="rounded-xl bg-slate-50 dark:bg-slate-800/70 px-3 py-2 text-xs"
+                  className="text-xs text-ink-secondary dark:text-forest-secondary flex items-baseline gap-2"
                 >
-                  <div className="font-semibold text-slate-900 dark:text-white flex items-center gap-1.5">
-                    <span>{countryCodeToFlag(cmp.countryCode)}</span>
-                    <span>{cmp.city}</span>
-                  </div>
-                  <div className="text-slate-600 dark:text-slate-300 mt-0.5 leading-snug">
-                    {cmp.ratioText}
-                  </div>
-                </div>
+                  <span className="font-semibold text-ink-primary dark:text-forest-ink shrink-0">
+                    {cmp.city} ({cmp.countryCode}):
+                  </span>
+                  <span>{cmp.ratioText}</span>
+                </li>
               ))}
-            </div>
+            </ul>
           </div>
         )}
 
-        {/* Simple Community Line */}
-        <div className="flex items-center justify-between text-xs text-slate-500 dark:text-slate-400 px-1">
-          <span className="inline-flex items-center gap-1.5 font-medium">
-            <Users className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-            Beat <strong className="text-slate-900 dark:text-white">{benchmark.beatPct}%</strong> of players
-          </span>
-          <span>
-            Average guess:{' '}
-            <strong className="text-slate-800 dark:text-slate-200 tabular-nums">
-              {formatMoney(benchmark.avgGuess, listing.currency, currencies, true)}
-            </strong>
-          </span>
+        {/* Strictly Honest Community Metrics (Zero Invented Baseline Numbers) */}
+        <div className="border-t border-stone-rule dark:border-forest-rule pt-3 text-xs text-ink-muted dark:text-forest-muted flex flex-wrap items-center justify-between gap-2">
+          {realCommunity ? (
+            <>
+              <span>
+                More accurate than <strong className="text-ink-primary dark:text-forest-ink">{realCommunity.beatPct}%</strong> of {realCommunity.playCount} recorded {realCommunity.playCount === 1 ? 'entry' : 'entries'}
+              </span>
+              <span className="tabular-nums">
+                Mean estimate: {formatMoney(realCommunity.avgGuess, listing.currency, currencies, true)}
+              </span>
+            </>
+          ) : (
+            <span>
+              Local salary reference: {listing.locality.medianLocalSalary}. Curated 2026 market estimate.
+            </span>
+          )}
         </div>
       </div>
 
-      {/* Next CTA */}
+      {/* Static Next Action */}
       <button
         type="button"
         onClick={onNext}
-        className="w-full py-4 px-6 rounded-2xl bg-slate-900 hover:bg-slate-800 dark:bg-blue-600 dark:hover:bg-blue-500 text-white font-display font-bold text-base sm:text-lg flex items-center justify-center gap-2 shadow-lg transition-all active:scale-[0.99]"
+        className="w-full py-3.5 px-5 rounded bg-ink-primary hover:bg-ink-secondary dark:bg-pine-darkbtn dark:hover:bg-pine-darkhover text-stone-surface font-semibold text-sm sm:text-base transition-colors"
       >
-        <span>{nextLabel}</span>
-        <ArrowRight className="w-5 h-5" />
+        {nextLabel}
       </button>
     </section>
   );

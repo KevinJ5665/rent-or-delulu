@@ -42,12 +42,15 @@
       "metroPop": "19.6M",
       "density": "Ultra-High",
       "urbanIndex": 99,
-      "globalTwin": "Cobblestone townhouse icons — the exact US twin to Chelsea (London) or Bandra Pali Hill.",
+      "globalTwin": "Cobblestone townhouse icons: the exact US twin to Chelsea (London) or Bandra Pali Hill.",
       "transitVibe": "Multiple Subway lines within 4 mins, ultra-walkable, among the tightest rental markets on Earth.",
       "medianLocalSalary": "$6,400 / mo"
     },
-    "realityCheck": "$4,650/month for 410 sq ft, four flights of stairs, and carrying laundry down the street—pure Manhattan.",
-    "images": []
+    "realityCheck": "$4,650/month for 410 sq ft, four flights of stairs, and carrying laundry down the street, pure Manhattan.",
+    "images": [
+      "https://images.unsplash.com/photo-1560448075-bb485b067938?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-nyc-bk",
@@ -92,12 +95,15 @@
       "metroPop": "19.6M",
       "density": "Ultra-High",
       "urbanIndex": 96,
-      "globalTwin": "Former warehouses turned indie-luxury hub — direct twin to Shoreditch (London) or Indiranagar.",
+      "globalTwin": "Former warehouses turned indie-luxury hub: direct twin to Shoreditch (London) or Indiranagar.",
       "transitVibe": "L Train to Manhattan in 8 mins, dense nightlife, specialty coffee every 50 meters.",
       "medianLocalSalary": "$6,200 / mo"
     },
     "realityCheck": "Williamsburg stopped being 'cheap artist Brooklyn' in 2011; a 1BR now clears nearly $4,000/month.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-sf-mis",
@@ -142,12 +148,15 @@
       "metroPop": "4.6M",
       "density": "Very High",
       "urbanIndex": 92,
-      "globalTwin": "Sunniest tech-meets-tacos neighborhood in SF — similar vibe to Koramangala or Kreuzberg (Berlin).",
+      "globalTwin": "Sunniest tech-meets-tacos neighborhood in SF: similar vibe to Koramangala or Kreuzberg (Berlin).",
       "transitVibe": "BART rapid transit + bike lanes, strict zoning keeps housing supply chronically constrained.",
       "medianLocalSalary": "$7,800 / mo"
     },
     "realityCheck": "Even with a 110-year-old radiator and coin laundry, SF's Mission District still prints $3,350/month.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-la-sl",
@@ -192,12 +201,15 @@
       "metroPop": "12.8M",
       "density": "Medium-High",
       "urbanIndex": 86,
-      "globalTwin": "Creative film, indie music & matcha enclave — comparable to Versova (Mumbai) or Fitzroy (Melbourne).",
+      "globalTwin": "Creative film, indie music & matcha enclave: comparable to Versova (Mumbai) or Fitzroy (Melbourne).",
       "transitVibe": "Car is near-essential despite walkable Sunset Strip pockets; hilltop bungalow character.",
       "medianLocalSalary": "$5,500 / mo"
     },
     "realityCheck": "In LA, getting a designated parking spot and a courtyard at $2,950/month is considered a win.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-aus-dt",
@@ -242,12 +254,15 @@
       "metroPop": "2.5M",
       "density": "Medium",
       "urbanIndex": 78,
-      "globalTwin": "Fast-growing startup & live-music hub — comparable to Bengaluru's HSR Layout or Lisbon's tech scene.",
+      "globalTwin": "Fast-growing startup & live-music hub: comparable to Bengaluru's HSR Layout or Lisbon's tech scene.",
       "transitVibe": "Car-dependent with growing bike paths; huge apartment construction wave cooled rents from 2022 peaks.",
       "medianLocalSalary": "$5,400 / mo"
     },
     "realityCheck": "Austin built so many new apartments that $2,150 actually gets you a pool, gym, and in-unit laundry.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-mia-brk",
@@ -292,12 +307,15 @@
       "metroPop": "6.2M",
       "density": "High",
       "urbanIndex": 88,
-      "globalTwin": "LatAm finance & crypto high-rises by the bay — Miami's twin to Dubai Marina or Lower Parel.",
+      "globalTwin": "LatAm finance & crypto high-rises by the bay: Miami's twin to Dubai Marina or Lower Parel.",
       "transitVibe": "Free Metromover loop inside Brickell, walkable tower canyons, intense humidity and beach access.",
       "medianLocalSalary": "$4,900 / mo"
     },
-    "realityCheck": "Brickell's skyline feels like Manhattan with palm trees—at $3,100/month plus $150/month parking.",
-    "images": []
+    "realityCheck": "Brickell's skyline feels like Manhattan with palm trees, at $3,100/month plus $150/month parking.",
+    "images": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-chi-lp",
@@ -342,12 +360,15 @@
       "metroPop": "9.4M",
       "density": "High",
       "urbanIndex": 89,
-      "globalTwin": "Big-city transit & architecture without coastal pricing — like Manchester meets classic New York.",
+      "globalTwin": "Big-city transit & architecture without coastal pricing: like Manchester meets classic New York.",
       "transitVibe": "Strong elevated 'L' train & bus network, walkable lakefront trails, brutally freezing winters.",
       "medianLocalSalary": "$5,200 / mo"
     },
     "realityCheck": "Chicago remains America's best big-city rent bargain: $2,350 near the lake in a real transit city.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-sea-ch",
@@ -392,12 +413,15 @@
       "metroPop": "4.0M",
       "density": "High",
       "urbanIndex": 87,
-      "globalTwin": "Coffee, indie bars & Big Tech engineers — comparable to Vancouver's Mount Pleasant or Melbourne.",
+      "globalTwin": "Coffee, indie bars & Big Tech engineers: comparable to Vancouver's Mount Pleasant or Melbourne.",
       "transitVibe": "Walkable hilly core with Link Light Rail to Amazon/Downtown; famously grey drizzly winters.",
       "medianLocalSalary": "$6,500 / mo"
     },
-    "realityCheck": "At $2,450/month you get mountain glimpses and walkability—just buy a portable A/C for August.",
-    "images": []
+    "realityCheck": "At $2,450/month you get mountain glimpses and walkability, just buy a portable A/C for August.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-bos-bb",
@@ -442,12 +466,15 @@
       "metroPop": "4.9M",
       "density": "High",
       "urbanIndex": 91,
-      "globalTwin": "Red-brick Victorian avenues & Ivy League energy — America's closest twin to Edinburgh or Kensington.",
+      "globalTwin": "Red-brick Victorian avenues & Ivy League energy: America's closest twin to Edinburgh or Kensington.",
       "transitVibe": "Very walkable historic core, America's oldest subway ('The T'), intense September 1 student rush.",
       "medianLocalSalary": "$6,100 / mo"
     },
     "realityCheck": "Boston quietly rivals NYC on rent pain: $3,400 for a 660 sq ft brownstone plus a full broker fee.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "can-tor-lv",
@@ -492,12 +519,15 @@
       "metroPop": "6.7M",
       "density": "High",
       "urbanIndex": 91,
-      "globalTwin": "Glass-condo young-professional district — comparable to Canary Wharf or Powai's high-rises.",
+      "globalTwin": "Glass-condo young-professional district: comparable to Canary Wharf or Powai's high-rises.",
       "transitVibe": "TTC streetcars and GO rail; high immigration and tight supply made Toronto rents skyrocket.",
       "medianLocalSalary": "CA$4,800 / mo"
     },
     "realityCheck": "Over half a young Torontonian's paycheck vanishes into a 575 sq ft glass box at CA$2,550/month.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "can-van-yt",
@@ -542,12 +572,15 @@
       "metroPop": "2.8M",
       "density": "High",
       "urbanIndex": 90,
-      "globalTwin": "Ultra-scenic glass towers trapped between ocean and mountains — twin to Sydney or Hong Kong lite.",
+      "globalTwin": "Ultra-scenic glass towers trapped between ocean and mountains: twin to Sydney or Hong Kong lite.",
       "transitVibe": "Walkable seawall, automated SkyTrain, among the worst income-to-housing ratios in North America.",
       "medianLocalSalary": "CA$4,700 / mo"
     },
-    "realityCheck": "Ocean + snow-capped mountains from your balcony—for CA$2,950/month on Canadian local salaries.",
-    "images": []
+    "realityCheck": "Ocean + snow-capped mountains from your balcony, for CA$2,950/month on Canadian local salaries.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "can-mtl-pl",
@@ -592,12 +625,15 @@
       "metroPop": "4.3M",
       "density": "High",
       "urbanIndex": 88,
-      "globalTwin": "European-style walk-ups, bagels & arts — North America's closest twin to Paris or Lyon.",
+      "globalTwin": "European-style walk-ups, bagels & arts: North America's closest twin to Paris or Lyon.",
       "transitVibe": "Excellent Metro + bike lanes; Quebec's tenant protections keep rents far below Toronto/Vancouver.",
       "medianLocalSalary": "CA$4,100 / mo"
     },
-    "realityCheck": "CA$1,750 for Parisian vibes and a charming 1BR—the last big North American city that feels sane.",
-    "images": []
+    "realityCheck": "CA$1,750 for Parisian vibes and a charming 1BR, the last big North American city that feels sane.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "bra-sp-pin",
@@ -642,12 +678,15 @@
       "metroPop": "22.6M",
       "density": "Ultra-High",
       "urbanIndex": 94,
-      "globalTwin": "Design studios, craft coffee & nightlife — São Paulo's twin to Bandra West or Williamsburg.",
+      "globalTwin": "Design studios, craft coffee & nightlife: São Paulo's twin to Bandra West or Williamsburg.",
       "transitVibe": "Strong Metro & bus corridors, walkable hilly streets, massive vertical skyline.",
       "medianLocalSalary": "R$7,500 / mo"
     },
     "realityCheck": "R$5,600 base rent looks okay until Condomínio + IPTU quietly push your actual monthly bill near R$6,800.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "bra-rio-ipa",
@@ -692,12 +731,15 @@
       "metroPop": "13.7M",
       "density": "High",
       "urbanIndex": 89,
-      "globalTwin": "Beachfront glamour framed by mountains — comparable to Bondi Beach (Sydney) or Camps Bay.",
+      "globalTwin": "Beachfront glamour framed by mountains: comparable to Bondi Beach (Sydney) or Camps Bay.",
       "transitVibe": "Compact, ultra-walkable Zona Sul strip wedged between lagoon, mountains, and Atlantic Ocean.",
       "medianLocalSalary": "R$6,200 / mo"
     },
-    "realityCheck": "Living 3 blocks from Ipanema Beach costs R$6,800/month—almost double Rio's typical professional income.",
-    "images": []
+    "realityCheck": "Living three blocks from Ipanema Beach costs R$6,800 per month, nearly double Rio's typical professional salary.",
+    "images": [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1518639192441-8fce0a366e2e?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "bra-fln-lag",
@@ -742,12 +784,15 @@
       "metroPop": "1.2M",
       "density": "Medium",
       "urbanIndex": 70,
-      "globalTwin": "Brazil's Silicon Island — comparable to Goa's Assagao or Santa Barbara (CA) with lagoon views.",
+      "globalTwin": "Brazil's Silicon Island: comparable to Goa's Assagao or Santa Barbara (CA) with lagoon views.",
       "transitVibe": "Scenic island roads that bottleneck in summer; booming Brazilian tech & digital nomad enclave.",
       "medianLocalSalary": "R$5,800 / mo"
     },
     "realityCheck": "R$3,900/month gets you beaches, tech meetups, and lagoon breezes on southern Brazil's favorite island.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "mex-cdmx-rm",
@@ -792,12 +837,15 @@
       "metroPop": "22.3M",
       "density": "Ultra-High",
       "urbanIndex": 94,
-      "globalTwin": "Art Deco buildings, mezcal bars & leafy parks — comparable to Palermo (Buenos Aires) or Le Marais.",
+      "globalTwin": "Art Deco buildings, mezcal bars & leafy parks: comparable to Palermo (Buenos Aires) or Le Marais.",
       "transitVibe": "Ultra-walkable central district with Metrobus & Ecobici bikes; remote-worker influx surged prices.",
       "medianLocalSalary": "MX$26,000 / mo"
     },
     "realityCheck": "Roma Norte rents jumped so fast that MX$29,500 now exceeds the average local professional's entire salary.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "mex-gdl-am",
@@ -842,12 +890,15 @@
       "metroPop": "5.4M",
       "density": "High",
       "urbanIndex": 83,
-      "globalTwin": "Mexico's 'Silicon Valley' creative quarter — similar feel to Pune's Koregaon Park or Austin.",
+      "globalTwin": "Mexico's 'Silicon Valley' creative quarter: similar feel to Pune's Koregaon Park or Austin.",
       "transitVibe": "Tree-lined historic mansions turned cafes, light rail access, year-round spring weather.",
       "medianLocalSalary": "MX$22,000 / mo"
     },
-    "realityCheck": "Nearly 950 sq ft in Mexico's coolest neighborhood for MX$18,500—40% cheaper than Mexico City.",
-    "images": []
+    "realityCheck": "Nearly 950 sq ft in Mexico's coolest neighborhood for MX$18,500, 40% cheaper than Mexico City.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "mex-pdc-ctr",
@@ -892,12 +943,15 @@
       "metroPop": "0.35M",
       "density": "Medium",
       "urbanIndex": 68,
-      "globalTwin": "Riviera Maya beach town packed with condos — comparable to Canggu (Bali) or Tulum lite.",
+      "globalTwin": "Riviera Maya beach town packed with condos: comparable to Canggu (Bali) or Tulum lite.",
       "transitVibe": "Walkable central grid, fiber internet everywhere, tourist-driven seasonal pricing.",
       "medianLocalSalary": "MX$18,000 / mo"
     },
-    "realityCheck": "MX$22,000 buys a rooftop pool 5 minutes from Caribbean turquoise water—just watch the A/C bill.",
-    "images": []
+    "realityCheck": "MX$22,000 buys a rooftop pool 5 minutes from Caribbean turquoise water, just watch the A/C bill.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "arg-ba-pal",
@@ -942,12 +996,15 @@
       "metroPop": "15.5M",
       "density": "Very High",
       "urbanIndex": 92,
-      "globalTwin": "Cobblestone boutiques, bookstores & steak — South America's twin to Paris or Barcelona.",
+      "globalTwin": "Cobblestone boutiques, bookstores & steak: South America's twin to Paris or Barcelona.",
       "transitVibe": "Walkable 24/7 avenues, Subte subway, leases for furnished flats almost universally priced in USD.",
       "medianLocalSalary": "$1,050 / mo"
     },
-    "realityCheck": "Buenos Aires is no longer ultra-cheap: a furnished Palermo 1BR with a balcony grill runs ~$950/month.",
-    "images": []
+    "realityCheck": "A furnished one-bedroom in Palermo with a balcony grill averages about $950 per month, quoted directly in US dollars.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "col-med-pob",
@@ -992,12 +1049,15 @@
       "metroPop": "4.1M",
       "density": "High",
       "urbanIndex": 85,
-      "globalTwin": "Lush brick towers tucked into green Andean hills — comparable to Chiang Mai meets Lisbon.",
+      "globalTwin": "Lush brick towers tucked into green Andean hills: comparable to Chiang Mai meets Lisbon.",
       "transitVibe": "Clean elevated Metro & cable cars, hilly walkable pockets, hugely popular with remote workers.",
       "medianLocalSalary": "COP 3,800,000 / mo"
     },
-    "realityCheck": "COP 4.6M/month (~$1,050) for eternal spring weather—and double what it cost four years ago.",
-    "images": []
+    "realityCheck": "COP 4.6M/month (~$1,050) for eternal spring weather, and double what it cost four years ago.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "chl-scl-pro",
@@ -1042,12 +1102,15 @@
       "metroPop": "6.9M",
       "density": "High",
       "urbanIndex": 88,
-      "globalTwin": "Orderly, leafy cosmopolitan district with snow-capped Andes backdrop — like Madrid meets Denver.",
+      "globalTwin": "Orderly, leafy cosmopolitan district with snow-capped Andes backdrop: like Madrid meets Denver.",
       "transitVibe": "Latin America's most extensive Metro system, clean parks, high local living standards.",
       "medianLocalSalary": "CLP 1,250,000 / mo"
     },
     "realityCheck": "CLP 720k (~$750) puts you on Santiago's best Metro line with snow-capped Andes right outside.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "per-lim-mir",
@@ -1092,12 +1155,15 @@
       "metroPop": "11.2M",
       "density": "High",
       "urbanIndex": 86,
-      "globalTwin": "Clifftop coastal promenades & paragliders — comparable to Santa Monica or Cape Town's Sea Point.",
+      "globalTwin": "Clifftop coastal promenades & paragliders: comparable to Santa Monica or Cape Town's Sea Point.",
       "transitVibe": "Walkable safe oceanfront district; city-wide traffic is intense, Metropolitano BRT nearby.",
       "medianLocalSalary": "S/ 3,600 / mo"
     },
-    "realityCheck": "S/ 3,100 (~$825) for ocean-cliff walks and the best ceviche on Earth—one of LatAm's top values.",
-    "images": []
+    "realityCheck": "S/ 3,100 (~$825) for ocean-cliff walks and the best ceviche on Earth, one of LatAm's top values.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-nyc-micro",
@@ -1142,12 +1208,15 @@
       "metroPop": "19.6M",
       "density": "Ultra-High",
       "urbanIndex": 99,
-      "globalTwin": "Iconic nightlife & ramen blocks — dense downtown energy akin to Shibuya or Soho (London).",
+      "globalTwin": "Iconic nightlife & ramen blocks: dense downtown energy akin to Shibuya or Soho (London).",
       "transitVibe": "Unbeatable food, transit, and 24/7 energy; zero square footage included.",
       "medianLocalSalary": "$6,400 / mo"
     },
     "realityCheck": "$2,850/month for 215 sq ft, a hot plate instead of an oven, and five flights of stairs. Peak NYC delulu.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1534430480872-3498386e7856?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-den-rino",
@@ -1192,12 +1261,15 @@
       "metroPop": "3.0M",
       "density": "Medium",
       "urbanIndex": 79,
-      "globalTwin": "Mural-covered brewery warehouses — similar to Portland or Manchester's Northern Quarter.",
+      "globalTwin": "Mural-covered brewery warehouses: similar to Portland or Manchester's Northern Quarter.",
       "transitVibe": "Bike-friendly grid + commuter rail, 45 mins to Rocky Mountain trails, 300 days of sun.",
       "medianLocalSalary": "$5,400 / mo"
     },
-    "realityCheck": "High-ceiling loft living in Denver's arts district comes in at $2,100—surprisingly below coastal US.",
-    "images": []
+    "realityCheck": "High-ceiling loft living in Denver's arts district comes in at $2,100, surprisingly below coastal US.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "usa-atl-mid",
@@ -1242,12 +1314,15 @@
       "metroPop": "6.3M",
       "density": "Medium",
       "urbanIndex": 80,
-      "globalTwin": "Tree-canopy high-rises & BeltLine trails — similar to Austin or Hyderabad's Jubilee Hills.",
+      "globalTwin": "Tree-canopy high-rises & BeltLine trails: similar to Austin or Hyderabad's Jubilee Hills.",
       "transitVibe": "Midtown is Atlanta's most walkable pocket with MARTA rail; wider metro is highway-heavy.",
       "medianLocalSalary": "$5,100 / mo"
     },
     "realityCheck": "785 sq ft in a glass tower next to Atlanta's Central Park for $2,050/month.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "can-cal-belt",
@@ -1292,11 +1367,14 @@
       "metroPop": "1.6M",
       "density": "Medium",
       "urbanIndex": 77,
-      "globalTwin": "Sunny prairie skyline facing the Rockies — Canada's answer to Denver.",
+      "globalTwin": "Sunny prairie skyline facing the Rockies: Canada's answer to Denver.",
       "transitVibe": "Walkable downtown core + CTrain LRT; booming inter-provincial migration from pricey Toronto.",
       "medianLocalSalary": "CA$4,900 / mo"
     },
-    "realityCheck": "Higher salaries than Toronto and CA$1,850 rent—explaining why half of Ontario moved to Calgary.",
-    "images": []
+    "realityCheck": "Higher salaries than Toronto and CA$1,850 rent, explaining why half of Ontario moved to Calgary.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   }
 ]

@@ -42,12 +42,15 @@
       "metroPop": "5.5M",
       "density": "High",
       "urbanIndex": 93,
-      "globalTwin": "Design studios, flat whites & Victorian terraces — Sydney's exact twin to Shoreditch or SoHo.",
+      "globalTwin": "Design studios, flat whites & Victorian terraces: Sydney's exact twin to Shoreditch or SoHo.",
       "transitVibe": "Ultra-walkable inner-east core + Light Rail & Metro; fiercely competitive Saturday inspection queues.",
       "medianLocalSalary": "A$6,200 / mo"
     },
-    "realityCheck": "A$850/week (~A$3,700/month) for an unfurnished 1-bed—and 45 people showed up to the 15-minute viewing.",
-    "images": []
+    "realityCheck": "A$850/week (~A$3,700/month) for an unfurnished 1-bed, and 45 people showed up to the 15-minute viewing.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "aus-syd-bon",
@@ -92,12 +95,15 @@
       "metroPop": "5.5M",
       "density": "High",
       "urbanIndex": 90,
-      "globalTwin": "Dawn surfers, coastal cliffs & matcha — global twin to Venice Beach (LA) or Ipanema.",
+      "globalTwin": "Dawn surfers, coastal cliffs & matcha: global twin to Venice Beach (LA) or Ipanema.",
       "transitVibe": "Buses to Bondi Junction rail; zero off-street parking, stratospheric demand from UK/Irish expats.",
       "medianLocalSalary": "A$6,200 / mo"
     },
-    "realityCheck": "A$4,100/month (~$2,660) with no parking and no A/C—pure Bondi surf-tax in full effect.",
-    "images": []
+    "realityCheck": "A$4,100/month (~$2,660) with no parking and no A/C, pure Bondi surf-tax in full effect.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "aus-mel-fit",
@@ -142,12 +148,15 @@
       "metroPop": "5.3M",
       "density": "High",
       "urbanIndex": 91,
-      "globalTwin": "Graffiti laneways, vinyl shops & world's best espresso — Australia's twin to Portland or Berlin.",
+      "globalTwin": "Graffiti laneways, vinyl shops & world's best espresso: Australia's twin to Portland or Berlin.",
       "transitVibe": "World's largest tram network, flat bike paths, noticeably gentler on the wallet than Sydney.",
       "medianLocalSalary": "A$5,900 / mo"
     },
-    "realityCheck": "A$2,750/month (~$1,785) in Melbourne's coolest postcode—a full A$1,000 cheaper than Sydney.",
-    "images": []
+    "realityCheck": "A$2,750/month (~$1,785) in Melbourne's coolest postcode, a full A$1,000 cheaper than Sydney.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1536376072261-38c75010e6c9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "aus-bne-nf",
@@ -192,12 +201,15 @@
       "metroPop": "2.7M",
       "density": "Medium-High",
       "urbanIndex": 83,
-      "globalTwin": "Jacaranda-lined river peninsula & sunny parks — Australia's answer to Austin or San Diego.",
+      "globalTwin": "Jacaranda-lined river peninsula & sunny parks: Australia's answer to Austin or San Diego.",
       "transitVibe": "CityCat ferries + walkable riverwalk; interstate migration ahead of the 2032 Olympics pushed rents up.",
       "medianLocalSalary": "A$5,600 / mo"
     },
     "realityCheck": "Brisbane used to be sleepy and cheap; a New Farm 2-bed now clears A$2,850/month (~A$660/wk).",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "aus-per-sub",
@@ -242,12 +254,15 @@
       "metroPop": "2.3M",
       "density": "Medium",
       "urbanIndex": 79,
-      "globalTwin": "Ultra-sunny Indian Ocean city with high mining-sector wages — comparable to San Diego or Calgary.",
+      "globalTwin": "Ultra-sunny Indian Ocean city with high mining-sector wages: comparable to San Diego or Calgary.",
       "transitVibe": "Clean rail line + beaches 10 mins away; <1% vacancy rate drove Australia's fastest rent growth.",
       "medianLocalSalary": "A$6,000 / mo"
     },
     "realityCheck": "Perth's sub-1% vacancy rate pushed a Subiaco 1-bed to A$2,650/month (~A$610/wk).",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "nzl-akl-pon",
@@ -292,12 +307,15 @@
       "metroPop": "1.7M",
       "density": "Medium-High",
       "urbanIndex": 84,
-      "globalTwin": "Timber villas, boutiques & volcanic harbour views — New Zealand's twin to Surry Hills or Seattle.",
+      "globalTwin": "Timber villas, boutiques & volcanic harbour views: New Zealand's twin to Surry Hills or Seattle.",
       "transitVibe": "Walkable inner ridge + buses; car still handy for wider beaches and hikes.",
       "medianLocalSalary": "NZ$5,100 / mo"
     },
-    "realityCheck": "NZ$2,850/month (~$1,675) in Auckland's premier dining strip—steep against Kiwi local salaries.",
-    "images": []
+    "realityCheck": "NZ$2,850/month (~$1,675) in Auckland's premier dining strip, steep against Kiwi local salaries.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "nzl-wlg-ta",
@@ -342,12 +360,15 @@
       "metroPop": "0.44M",
       "density": "High",
       "urbanIndex": 85,
-      "globalTwin": "Walkable craft-beer, film & government harbour bowl — comparable to San Francisco meets Edinburgh.",
+      "globalTwin": "Walkable craft-beer, film & government harbour bowl: comparable to San Francisco meets Edinburgh.",
       "transitVibe": "Zero commute needed inside the compact waterfront core; pack a windproof jacket.",
       "medianLocalSalary": "NZ$5,200 / mo"
     },
     "realityCheck": "NZ$2,450/month (~$1,440) puts you steps from Wellington's harbour and best flat whites.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "rus-mow-pat",
@@ -392,12 +413,15 @@
       "metroPop": "17.3M",
       "density": "Very High",
       "urbanIndex": 95,
-      "globalTwin": "Boutique restaurants around an aristocratic pond — Moscow's exact twin to Mayfair or West Village.",
+      "globalTwin": "Boutique restaurants around an aristocratic pond: Moscow's exact twin to Mayfair or West Village.",
       "transitVibe": "Palatial Moscow Metro + 24/7 delivery economy; ultra-central upscale hub.",
       "medianLocalSalary": "₽145,000 / mo"
     },
-    "realityCheck": "₽185,000 (~$1,890/month) for a renovated Stalinka at Patriki—Moscow's undisputed prestige address.",
-    "images": []
+    "realityCheck": "₽185,000 (~$1,890/month) for a renovated Stalinka at Patriki, Moscow's undisputed prestige address.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "rus-mow-kha",
@@ -442,12 +466,15 @@
       "metroPop": "17.3M",
       "density": "Very High",
       "urbanIndex": 94,
-      "globalTwin": "Green riverside embankments & classic architecture — comparable to Vienna or London's Chelsea.",
+      "globalTwin": "Green riverside embankments & classic architecture: comparable to Vienna or London's Chelsea.",
       "transitVibe": "Pristine Metro network, wide pedestrian boulevards, top-rated urban infrastructure.",
       "medianLocalSalary": "₽145,000 / mo"
     },
     "realityCheck": "₽125,000 (~$1,275/month) gets you prime central Khamovniki right by the Moskva River.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "rus-spb-pet",
@@ -492,12 +519,15 @@
       "metroPop": "5.6M",
       "density": "High",
       "urbanIndex": 90,
-      "globalTwin": "Grand canals, Art Nouveau palaces & white nights — Europe's northern Venice meets Vienna.",
+      "globalTwin": "Grand canals, Art Nouveau palaces & white nights: Europe's northern Venice meets Vienna.",
       "transitVibe": "Deep historic Metro + walkable canal islands; nearly half the cost of Moscow.",
       "medianLocalSalary": "₽98,000 / mo"
     },
     "realityCheck": "₽72,000 (~$735/month) for 3.4-meter imperial ceilings and canal walks in Saint Petersburg.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "kaz-ala-med",
@@ -542,12 +572,15 @@
       "metroPop": "2.2M",
       "density": "Medium-High",
       "urbanIndex": 83,
-      "globalTwin": "Tree-lined avenues framed by 4,000m snowy peaks — Central Asia's twin to Denver or Santiago.",
+      "globalTwin": "Tree-lined avenues framed by 4,000m snowy peaks: Central Asia's twin to Denver or Santiago.",
       "transitVibe": "Compact Metro + abundant cafes and fintech startups; major regional influx lifted rents.",
       "medianLocalSalary": "₸460,000 / mo"
     },
     "realityCheck": "₸420,000 (~$850/month) to sip coffee staring straight at 4,000-meter Tian Shan mountain peaks.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "geo-tbs-ver",
@@ -592,11 +625,14 @@
       "metroPop": "1.3M",
       "density": "Medium-High",
       "urbanIndex": 81,
-      "globalTwin": "Carved wooden balconies, natural wine & mountains — comparable to Lisbon 8 years ago.",
+      "globalTwin": "Carved wooden balconies, natural wine & mountains: comparable to Lisbon 8 years ago.",
       "transitVibe": "Walkable historic hills, Metro + cheap cabs, hugely popular with European & remote tech workers.",
       "medianLocalSalary": "₾2,200 / mo"
     },
-    "realityCheck": "₾2,300 (~$835/month) for a designer balcony flat in Vera—down slightly from its 2023 boom peak.",
-    "images": []
+    "realityCheck": "₾2,300 (~$835/month) for a designer balcony flat in Vera, down slightly from its 2023 boom peak.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   }
 ]

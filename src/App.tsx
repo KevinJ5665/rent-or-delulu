@@ -1,17 +1,6 @@
 import React, { useEffect, useMemo, useState, useCallback } from 'react';
 import {
-  Sun,
-  Moon,
-  HelpCircle,
-  Flame,
-  Calendar,
-  Infinity as InfinityIcon,
-  PlusCircle,
-  Trophy,
-  Globe2,
-  Home
-} from 'lucide-react';
-import {
+  ActiveView,
   CurrencyInfo,
   DailyAggregateStats,
   GameMode,
@@ -42,8 +31,11 @@ import { SummaryModal } from './components/SummaryModal';
 import { EndlessFilterBar } from './components/EndlessFilterBar';
 import { SubmitModal } from './components/SubmitModal';
 import { HowToPlayModal } from './components/HowToPlayModal';
+import { GameSkeleton } from './components/GameSkeleton';
+import { LegalPages } from './components/LegalPages';
+import { BrandMark, MoonMark, SunMark } from './components/Icons';
 
-const STORAGE_DAILY = 'rod_daily_progress_v1';
+const STORAGE_DAILY = 'rod_daily_progress_v2';
 const STORAGE_STREAK = 'rod_streak_v1';
 
 function readStreak(): { count: number; lastDay: string } {
@@ -74,6 +66,13 @@ function updateStreakOnComplete(dayKey: string): number {
   return nextCount;
 }
 
+function getInitialView(): ActiveView {
+  if (typeof window === 'undefined') return 'game';
+  if (window.location.hash === '#/terms') return 'terms';
+  if (window.location.hash === '#/privacy') return 'privacy';
+  return 'game';
+}
+
 export default function App() {
   const [isDark, setIsDark] = useState<boolean>(() =>
     typeof document !== 'undefined' ? document.documentElement.classList.contains('dark') : false
@@ -82,8 +81,11 @@ export default function App() {
     detectDefaultReferenceCurrency()
   );
 
+  const [view, setView] = useState<ActiveView>(() => getInitialView());
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState<string | null>(null);
+  const [reloadTick, setReloadTick] = useState(0);
+
   const [manifest, setManifest] = useState<Manifest | null>(null);
   const [currencies, setCurrencies] = useState<Record<string, CurrencyInfo>>({});
   const [glossary, setGlossary] = useState<Record<string, GlossaryEntry>>({});
@@ -118,6 +120,24 @@ export default function App() {
   const [communityStats, setCommunityStats] = useState<Record<string, ListingCommunityStats>>({});
   const [dailyAggStats, setDailyAggStats] = useState<DailyAggregateStats | null>(null);
 
+  // Sync hash navigation for Terms and Privacy pages
+  useEffect(() => {
+    const onHash = () => setView(getInitialView());
+    window.addEventListener('hashchange', onHash);
+    return () => window.removeEventListener('hashchange', onHash);
+  }, []);
+
+  const navigateTo = (nextView: ActiveView) => {
+    setView(nextView);
+    if (typeof window !== 'undefined') {
+      const targetHash = nextView === 'game' ? '' : `#/${nextView}`;
+      if (window.location.hash !== targetHash) {
+        window.history.pushState(null, '', targetHash || window.location.pathname);
+      }
+      window.scrollTo({ top: 0 });
+    }
+  };
+
   const toggleTheme = () => {
     setIsDark((prev) => {
       const next = !prev;
@@ -142,6 +162,9 @@ export default function App() {
 
   useEffect(() => {
     let cancelled = false;
+    setLoading(true);
+    setLoadError(null);
+
     async function boot() {
       try {
         const [mRes, cRes, gRes] = await Promise.all([
@@ -150,7 +173,7 @@ export default function App() {
           fetch('/data/glossary.json')
         ]);
         if (!mRes.ok || !cRes.ok || !gRes.ok) {
-          throw new Error('Could not load global apartment data.');
+          throw new Error('Could not load global property data.');
         }
         const [mData, cData, gData] = (await Promise.all([
           mRes.json(),
@@ -176,9 +199,6 @@ export default function App() {
               setDailyResults(saved.results);
               setDailyCompleted(Boolean(saved.completed));
               setDailyIndex(Math.min(4, saved.results.length));
-              if (saved.completed) {
-                setShowSummary(true);
-              }
             }
           }
         } catch {
@@ -188,7 +208,7 @@ export default function App() {
         setLoading(false);
       } catch (err) {
         if (!cancelled) {
-          setLoadError(err instanceof Error ? err.message : 'Failed to load data.');
+          setLoadError(err instanceof Error ? err.message : 'Unable to load game data.');
           setLoading(false);
         }
       }
@@ -197,7 +217,7 @@ export default function App() {
     return () => {
       cancelled = true;
     };
-  }, [dayKey]);
+  }, [dayKey, reloadTick]);
 
   const dailyListings = useMemo(
     () => (allListings.length > 0 ? pickDailyListings(allListings, dayKey) : []),
@@ -404,152 +424,156 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col">
-      {/* Slim Full-Width Consumer Nav Bar */}
-      <header className="sticky top-0 z-30 border-b border-slate-200/80 dark:border-slate-800 bg-white/90 dark:bg-[#0B0F19]/90 backdrop-blur-md">
+      {/* Solid Masthead Bar (Zero glassmorphism, zero drop shadow) */}
+      <header className="sticky top-0 z-30 border-b border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface">
         <div className="w-full max-w-[1440px] mx-auto px-4 lg:px-8 h-16 flex items-center justify-between gap-3">
           {/* Brand */}
           <button
             type="button"
-            onClick={() => setMode('daily')}
+            onClick={() => {
+              navigateTo('game');
+              setMode('daily');
+            }}
             className="flex items-center gap-2.5 text-left shrink-0"
           >
-            <span className="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-sm shadow-blue-600/30">
-              <Home className="w-5 h-5" />
-            </span>
+            <BrandMark className="w-7 h-7 text-pine dark:text-pine-darkbtn" />
             <div>
-              <h1 className="font-display text-lg sm:text-xl font-extrabold tracking-tight text-slate-900 dark:text-white leading-none">
+              <h1 className="font-display text-xl font-semibold tracking-tight text-ink-primary dark:text-forest-ink leading-none">
                 Rent or Delulu
               </h1>
-              <span className="hidden sm:block text-[11px] font-medium text-slate-500 dark:text-slate-400">
-                Daily #{String(dayNumber).padStart(3, '0')} · 52 Countries
+              <span className="hidden sm:block text-[11px] text-ink-muted dark:text-forest-muted mt-0.5">
+                Edition #{String(dayNumber).padStart(3, '0')} | 52 countries
               </span>
             </div>
           </button>
 
-          {/* Center Mode Switcher + Progress Pills */}
-          <div className="flex items-center gap-3">
-            <nav className="inline-flex items-center rounded-xl p-1 bg-slate-100 dark:bg-slate-800/90">
+          {/* Center Mode Switcher + Inline Daily Stepper */}
+          <div className="flex items-center gap-4">
+            <nav
+              aria-label="Game mode"
+              className="inline-flex items-center rounded border border-stone-rule dark:border-forest-rule bg-stone-well dark:bg-forest-well p-0.5"
+            >
               <button
                 type="button"
-                onClick={() => setMode('daily')}
-                className={`inline-flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-bold transition-all ${
-                  mode === 'daily'
-                    ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm'
-                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white'
+                onClick={() => {
+                  navigateTo('game');
+                  setMode('daily');
+                }}
+                className={`px-3.5 py-1.5 rounded-sm text-xs font-semibold transition-colors ${
+                  view === 'game' && mode === 'daily'
+                    ? 'bg-stone-surface dark:bg-forest-surface text-ink-primary dark:text-forest-ink'
+                    : 'text-ink-muted dark:text-forest-muted hover:text-ink-primary dark:hover:text-forest-ink'
                 }`}
               >
-                <Calendar className="w-3.5 h-3.5" />
-                <span>Daily 5</span>
+                Daily 5
               </button>
               <button
                 type="button"
                 onClick={() => {
+                  navigateTo('game');
                   setMode('endless');
                   if (!endlessCurrent && endlessPool.length > 0) {
                     setEndlessCurrent(pickNextEndless(endlessPool, endlessSeen));
                   }
                 }}
-                className={`inline-flex items-center gap-1.5 px-3 sm:px-4 py-1.5 rounded-lg text-xs font-bold transition-all ${
-                  mode === 'endless'
-                    ? 'bg-white dark:bg-slate-700 text-slate-900 dark:text-white shadow-sm'
-                    : 'text-slate-500 dark:text-slate-400 hover:text-slate-800 dark:hover:text-white'
+                className={`px-3.5 py-1.5 rounded-sm text-xs font-semibold transition-colors ${
+                  view === 'game' && mode === 'endless'
+                    ? 'bg-stone-surface dark:bg-forest-surface text-ink-primary dark:text-forest-ink'
+                    : 'text-ink-muted dark:text-forest-muted hover:text-ink-primary dark:hover:text-forest-ink'
                 }`}
               >
-                <InfinityIcon className="w-3.5 h-3.5" />
-                <span>Endless</span>
+                Endless
               </button>
             </nav>
 
-            {/* Desktop Inline Daily Progress */}
-            {mode === 'daily' && dailyListings.length > 0 && (
-              <div className="hidden xl:flex items-center gap-1.5 pl-2 border-l border-slate-200 dark:border-slate-800">
+            {view === 'game' && mode === 'daily' && dailyListings.length > 0 && (
+              <div className="hidden xl:flex items-center gap-1.5 pl-4 border-l border-stone-rule dark:border-forest-rule">
                 {dailyListings.map((l, idx) => {
                   const res = dailyResults[idx];
                   const isActive = idx === dailyIndex && !dailyCompleted;
                   return (
                     <span
                       key={l.id}
-                      className={`h-7 min-w-[28px] px-2 rounded-lg text-xs font-bold flex items-center justify-center transition-colors ${
+                      className={`h-7 min-w-[30px] px-2 rounded-sm border text-xs font-semibold flex items-center justify-center tabular-nums ${
                         res
-                          ? 'bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-white'
+                          ? 'border-pine/40 bg-pine-tint text-pine dark:border-pine-light/40 dark:bg-pine-darktint dark:text-forest-ink'
                           : isActive
-                          ? 'bg-blue-600 text-white'
-                          : 'bg-slate-100/70 dark:bg-slate-800/50 text-slate-400'
+                          ? 'border-pine bg-pine text-stone-surface dark:border-pine-darkbtn dark:bg-pine-darkbtn'
+                          : 'border-stone-rule dark:border-forest-rule bg-stone-canvas dark:bg-forest-canvas text-ink-muted dark:text-forest-muted'
                       }`}
                     >
-                      {res ? res.evalData.tile : idx + 1}
+                      {res ? res.evalData.points : idx + 1}
                     </span>
                   );
                 })}
-                <span className="ml-2 text-xs font-bold text-slate-700 dark:text-slate-300 tabular-nums">
-                  {dailyScoreSoFar.toLocaleString()} pts
+                <span className="ml-2 text-xs font-semibold text-ink-secondary dark:text-forest-secondary tabular-nums">
+                  {dailyScoreSoFar.toLocaleString()} / 5,000
                 </span>
               </div>
             )}
           </div>
 
-          {/* Right Utilities */}
-          <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          {/* Right Controls */}
+          <div className="flex items-center gap-2 shrink-0">
             {streak > 0 && (
-              <div
-                title={`${streak}-day streak`}
-                className="hidden sm:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-600 dark:text-amber-400 text-xs font-bold tabular-nums"
-              >
-                <Flame className="w-3.5 h-3.5" />
-                {streak}
-              </div>
+              <span className="hidden sm:inline-block px-2.5 py-1 rounded-sm border border-stone-rule dark:border-forest-rule bg-stone-well dark:bg-forest-well text-xs font-semibold text-ink-primary dark:text-forest-ink tabular-nums">
+                {streak}d streak
+              </span>
             )}
 
             <button
               type="button"
               onClick={() => setShowSubmitModal(true)}
-              className="hidden md:inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 transition-colors"
+              className="hidden md:inline-block px-3 py-1.5 rounded border border-stone-rule dark:border-forest-rule bg-stone-canvas dark:bg-forest-canvas hover:bg-stone-well dark:hover:bg-forest-well text-xs font-semibold text-ink-primary dark:text-forest-ink transition-colors"
             >
-              <PlusCircle className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" />
-              <span>Add a Rent</span>
+              Submit rent
             </button>
 
             <button
               type="button"
               onClick={() => setShowHelp(true)}
-              aria-label="How to play"
-              className="p-2 rounded-xl text-slate-500 hover:text-slate-900 dark:text-slate-400 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
+              className="px-2.5 py-1.5 rounded text-xs font-semibold text-ink-secondary dark:text-forest-secondary hover:text-ink-primary dark:hover:text-forest-ink transition-colors"
             >
-              <HelpCircle className="w-5 h-5" />
+              Rules
             </button>
 
             <button
               type="button"
               onClick={toggleTheme}
-              aria-label="Switch theme"
-              className="p-2 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 transition-colors"
+              aria-label={isDark ? 'Switch to light theme' : 'Switch to dark theme'}
+              className="w-8 h-8 rounded border border-stone-rule dark:border-forest-rule bg-stone-canvas dark:bg-forest-canvas hover:bg-stone-well dark:hover:bg-forest-well text-ink-primary dark:text-forest-ink flex items-center justify-center transition-colors"
             >
-              {isDark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+              {isDark ? <SunMark className="w-4 h-4" /> : <MoonMark className="w-4 h-4" />}
             </button>
           </div>
         </div>
       </header>
 
-      {/* Main Full-Width Workspace — Optimally utilizes entire viewport! */}
+      {/* Main Content Workspace */}
       <main className="flex-1 w-full max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 py-4 lg:py-6 flex flex-col gap-4">
-        {loading ? (
-          <div className="flex-1 flex items-center justify-center">
-            <div className="rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#131A29] px-10 py-12 text-center space-y-3 shadow-soft">
-              <div className="w-9 h-9 border-4 border-blue-600 border-t-transparent rounded-full animate-spin mx-auto" />
-              <p className="text-sm font-semibold text-slate-600 dark:text-slate-300">
-                Loading homes from 52 countries...
-              </p>
-            </div>
-          </div>
+        {view === 'terms' || view === 'privacy' ? (
+          <LegalPages page={view} onBack={() => navigateTo('game')} />
+        ) : loading ? (
+          <GameSkeleton />
         ) : loadError ? (
-          <div className="rounded-3xl border border-rose-300 bg-rose-50 dark:bg-rose-950/40 p-6 text-center text-sm font-medium text-rose-700 dark:text-rose-300">
-            {loadError}
+          <div className="max-w-md mx-auto my-auto rounded-md border border-verdict-farText/30 bg-stone-surface dark:bg-forest-surface p-6 text-center space-y-3">
+            <h2 className="font-display text-2xl text-ink-primary dark:text-forest-ink">
+              Could not load listings
+            </h2>
+            <p className="text-xs text-ink-secondary dark:text-forest-secondary">{loadError}</p>
+            <button
+              type="button"
+              onClick={() => setReloadTick((t) => t + 1)}
+              className="px-4 py-2 rounded bg-pine hover:bg-pine-hover text-stone-surface text-xs font-semibold"
+            >
+              Try again
+            </button>
           </div>
         ) : (
           <>
-            {/* Mobile/Tablet Daily Progress Strip */}
+            {/* Compact Daily Stepper for Mobile / Tablet */}
             {mode === 'daily' && (
-              <div className="flex xl:hidden items-center justify-between gap-2 px-1">
+              <div className="flex xl:hidden items-center justify-between gap-2">
                 <div className="flex items-center gap-1.5">
                   {dailyListings.map((l, idx) => {
                     const res = dailyResults[idx];
@@ -557,35 +581,35 @@ export default function App() {
                     return (
                       <span
                         key={l.id}
-                        className={`h-7 min-w-[30px] px-2 rounded-lg text-xs font-bold flex items-center justify-center ${
+                        className={`h-7 min-w-[28px] px-1.5 rounded-sm border text-xs font-semibold flex items-center justify-center tabular-nums ${
                           res
-                            ? 'bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm'
+                            ? 'border-pine/40 bg-pine-tint text-pine dark:border-pine-light/40 dark:bg-pine-darktint dark:text-forest-ink'
                             : isActive
-                            ? 'bg-blue-600 text-white'
-                            : 'bg-slate-200/70 dark:bg-slate-800/50 text-slate-400'
+                            ? 'border-pine bg-pine text-stone-surface dark:border-pine-darkbtn dark:bg-pine-darkbtn'
+                            : 'border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface text-ink-muted dark:text-forest-muted'
                         }`}
                       >
-                        {res ? res.evalData.tile : idx + 1}
+                        {res ? res.evalData.points : idx + 1}
                       </span>
                     );
                   })}
                 </div>
-                <div className="flex items-center gap-2 text-xs font-bold text-slate-700 dark:text-slate-200 tabular-nums">
+                <div className="flex items-center gap-2 text-xs font-semibold text-ink-secondary dark:text-forest-secondary tabular-nums">
                   <span>{dailyScoreSoFar.toLocaleString()} / 5,000</span>
                   {dailyCompleted && (
                     <button
                       type="button"
                       onClick={() => setShowSummary(true)}
-                      className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold"
+                      className="px-2.5 py-1 rounded bg-pine text-stone-surface text-xs font-semibold"
                     >
-                      <Trophy className="w-3.5 h-3.5" /> Score
+                      Summary
                     </button>
                   )}
                 </div>
               </div>
             )}
 
-            {/* Slim Endless Mode Country / Region Filter Strip */}
+            {/* Endless Country & Region Filter Bar */}
             {mode === 'endless' && manifest && (
               <EndlessFilterBar
                 countries={manifest.countries}
@@ -605,92 +629,88 @@ export default function App() {
               />
             )}
 
-            {/* Daily Completed Full Card */}
+            {/* Daily Finished State */}
             {mode === 'daily' && dailyCompleted && !dailyReveal ? (
               <div className="flex-1 flex items-center justify-center">
-                <div className="w-full max-w-xl rounded-3xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-[#131A29] p-8 sm:p-10 text-center space-y-5 shadow-soft dark:shadow-soft-dark">
-                  <span className="inline-block px-3 py-1 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400 text-xs font-bold">
-                    Daily #{String(dayNumber).padStart(3, '0')} Finished
+                <div className="w-full max-w-xl rounded-md border border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface p-8 text-center space-y-5">
+                  <span className="text-xs font-semibold uppercase tracking-wide text-pine dark:text-pine-light">
+                    Daily edition #{String(dayNumber).padStart(3, '0')} complete
                   </span>
-                  <h2 className="font-display text-4xl sm:text-5xl font-extrabold text-slate-900 dark:text-white tabular-nums">
+                  <h2 className="font-display text-4xl sm:text-5xl font-semibold text-ink-primary dark:text-forest-ink tabular-nums">
                     {dailyScoreSoFar.toLocaleString()} / 5,000
                   </h2>
-                  <p className="text-sm text-slate-600 dark:text-slate-300">
-                    5 brand-new global homes drop every midnight UTC. Want to keep exploring all 52 countries right now?
+                  <p className="text-sm text-ink-secondary dark:text-forest-secondary">
+                    Five new global properties unlock at midnight UTC. You can continue exploring all 52 countries right now in Endless mode.
                   </p>
-                  <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                  <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
                     <button
                       type="button"
                       onClick={() => setShowSummary(true)}
-                      className="px-6 py-3.5 rounded-2xl bg-slate-900 dark:bg-slate-800 text-white text-sm font-bold hover:opacity-90"
+                      className="px-5 py-3 rounded border border-stone-strong dark:border-forest-strong bg-stone-canvas dark:bg-forest-canvas hover:bg-stone-well dark:hover:bg-forest-well text-sm font-semibold text-ink-primary dark:text-forest-ink transition-colors"
                     >
-                      View Score &amp; Share Card
+                      Open result card
                     </button>
                     <button
                       type="button"
                       onClick={() => setMode('endless')}
-                      className="px-6 py-3.5 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-bold inline-flex items-center gap-2 shadow-lg shadow-blue-600/25"
+                      className="px-5 py-3 rounded bg-pine hover:bg-pine-hover dark:bg-pine-darkbtn dark:hover:bg-pine-darkhover text-stone-surface text-sm font-semibold transition-colors"
                     >
-                      <Globe2 className="w-4 h-4" /> Play Endless Mode
+                      Play Endless mode
                     </button>
                   </div>
                 </div>
               </div>
+            ) : !activeListing ? (
+              /* Explicit Empty State (Point #21) */
+              <div className="max-w-md mx-auto my-auto rounded-md border border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface p-6 text-center space-y-3">
+                <h2 className="font-display text-2xl text-ink-primary dark:text-forest-ink">
+                  No listings match this filter
+                </h2>
+                <p className="text-xs text-ink-secondary dark:text-forest-secondary">
+                  Reset the region or country selection to browse all available homes.
+                </p>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setEndlessCountry('ALL');
+                    setEndlessRegion('ALL');
+                  }}
+                  className="px-4 py-2 rounded bg-pine text-stone-surface text-xs font-semibold"
+                >
+                  Show all 52 countries
+                </button>
+              </div>
             ) : (
-              activeListing && (
-                /* FULL-VIEWPORT 12-COLUMN SPLIT STAGE */
-                <div className="flex-1 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
-                  <div className="lg:col-span-7 flex flex-col">
-                    <PropertyCard
-                      listing={activeListing}
-                      glossary={glossary}
-                      roundBadge={
-                        mode === 'daily'
-                          ? `Home ${dailyIndex + 1} of 5`
-                          : `Endless #${endlessScores.length + (endlessReveal ? 0 : 1)}`
-                      }
-                    />
-                  </div>
+              /* Full-Viewport Asymmetric 12-Column Split Stage */
+              <div className="flex-1 grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-6 items-stretch">
+                <div className="lg:col-span-7 flex flex-col">
+                  <PropertyCard
+                    listing={activeListing}
+                    glossary={glossary}
+                    roundBadge={
+                      mode === 'daily'
+                        ? `Round ${dailyIndex + 1} of 5`
+                        : `Endless #${endlessScores.length + (endlessReveal ? 0 : 1)}`
+                    }
+                  />
+                </div>
 
-                  <div className="lg:col-span-5 flex flex-col">
-                    {mode === 'daily' ? (
-                      dailyReveal ? (
-                        <RoundReveal
-                          listing={activeListing}
-                          allListings={allListings}
-                          result={dailyReveal}
-                          currencies={currencies}
-                          refCurrency={refCurrency}
-                          liveStats={communityStats[activeListing.id]}
-                          onNext={handleNext}
-                          nextLabel={
-                            dailyCompleted
-                              ? 'See My Final Score'
-                              : `Next Home (${dailyIndex + 2} of 5)`
-                          }
-                        />
-                      ) : (
-                        <GuessControls
-                          listing={activeListing}
-                          guess={guessValue}
-                          onChange={setGuessValue}
-                          onSubmit={handleSubmitGuess}
-                          currencies={currencies}
-                          refCurrency={refCurrency}
-                          onRefCurrencyChange={handleRefCurrencyChange}
-                          onHintsCountChange={setHintsOpenedThisRound}
-                        />
-                      )
-                    ) : endlessReveal ? (
+                <div className="lg:col-span-5 flex flex-col">
+                  {mode === 'daily' ? (
+                    dailyReveal ? (
                       <RoundReveal
                         listing={activeListing}
                         allListings={allListings}
-                        result={endlessReveal}
+                        result={dailyReveal}
                         currencies={currencies}
                         refCurrency={refCurrency}
                         liveStats={communityStats[activeListing.id]}
                         onNext={handleNext}
-                        nextLabel="Next Home"
+                        nextLabel={
+                          dailyCompleted
+                            ? 'View final summary'
+                            : `Next property (${dailyIndex + 2} of 5)`
+                        }
                       />
                     ) : (
                       <GuessControls
@@ -703,35 +723,86 @@ export default function App() {
                         onRefCurrencyChange={handleRefCurrencyChange}
                         onHintsCountChange={setHintsOpenedThisRound}
                       />
-                    )}
-                  </div>
+                    )
+                  ) : endlessReveal ? (
+                    <RoundReveal
+                      listing={activeListing}
+                      allListings={allListings}
+                      result={endlessReveal}
+                      currencies={currencies}
+                      refCurrency={refCurrency}
+                      liveStats={communityStats[activeListing.id]}
+                      onNext={handleNext}
+                      nextLabel="Next property"
+                    />
+                  ) : (
+                    <GuessControls
+                      listing={activeListing}
+                      guess={guessValue}
+                      onChange={setGuessValue}
+                      onSubmit={handleSubmitGuess}
+                      currencies={currencies}
+                      refCurrency={refCurrency}
+                      onRefCurrencyChange={handleRefCurrencyChange}
+                      onHintsCountChange={setHintsOpenedThisRound}
+                    />
+                  )}
                 </div>
-              )
+              </div>
             )}
           </>
         )}
       </main>
 
-      {/* Ultra-slim unobtrusive footer */}
-      <footer className="w-full max-w-[1440px] mx-auto px-4 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-2 text-xs text-slate-400 dark:text-slate-500">
-        <span>
-          Rent or Delulu · {manifest ? `${manifest.totalListings} real homes across ${manifest.totalCountries} countries` : 'Global Rent Game'}
-        </span>
-        <div className="flex items-center gap-4">
-          <button
-            type="button"
-            onClick={() => setShowSubmitModal(true)}
-            className="hover:text-blue-600 dark:hover:text-blue-400 font-medium"
-          >
-            Submit a Rent
-          </button>
-          <button
-            type="button"
-            onClick={() => setShowHelp(true)}
-            className="hover:text-slate-700 dark:hover:text-slate-300 font-medium"
-          >
-            How to Play
-          </button>
+      {/* Editorial Footer with Terms of Service & Privacy Policy Links */}
+      <footer className="border-t border-stone-rule dark:border-forest-rule bg-stone-surface dark:bg-forest-surface mt-6">
+        <div className="w-full max-w-[1440px] mx-auto px-4 lg:px-8 py-4 flex flex-wrap items-center justify-between gap-3 text-xs text-ink-muted dark:text-forest-muted">
+          <div>
+            <span className="font-semibold text-ink-primary dark:text-forest-ink">Rent or Delulu</span>
+            <span className="mx-2">|</span>
+            <span>
+              {manifest
+                ? `${manifest.totalListings} curated homes across ${manifest.totalCountries} countries`
+                : 'Global housing cost game'}
+            </span>
+          </div>
+
+          <nav aria-label="Footer links" className="flex flex-wrap items-center gap-4">
+            <button
+              type="button"
+              onClick={() => setShowSubmitModal(true)}
+              className="hover:text-ink-primary dark:hover:text-forest-ink transition-colors"
+            >
+              Submit rent
+            </button>
+            <button
+              type="button"
+              onClick={() => setShowHelp(true)}
+              className="hover:text-ink-primary dark:hover:text-forest-ink transition-colors"
+            >
+              How it works
+            </button>
+            <a
+              href="#/terms"
+              onClick={(e) => {
+                e.preventDefault();
+                navigateTo('terms');
+              }}
+              className="hover:text-ink-primary dark:hover:text-forest-ink transition-colors"
+            >
+              Terms of Service
+            </a>
+            <a
+              href="#/privacy"
+              onClick={(e) => {
+                e.preventDefault();
+                navigateTo('privacy');
+              }}
+              className="hover:text-ink-primary dark:hover:text-forest-ink transition-colors"
+            >
+              Privacy Policy
+            </a>
+          </nav>
         </div>
       </footer>
 
@@ -746,7 +817,10 @@ export default function App() {
         dailyStats={dailyAggStats}
         currencies={currencies}
         isDark={isDark}
-        onStartEndless={() => setMode('endless')}
+        onStartEndless={() => {
+          navigateTo('game');
+          setMode('endless');
+        }}
       />
       <SubmitModal open={showSubmitModal} onClose={() => setShowSubmitModal(false)} />
       <HowToPlayModal open={showHelp} onClose={() => setShowHelp(false)} />

@@ -20,139 +20,137 @@ export function downloadDeluluReceipt(options: {
   const ctx = canvas.getContext('2d');
   if (!ctx) return;
 
-  const bg = isDark ? '#0B0F19' : '#F2F4F7';
-  const card = isDark ? '#131A29' : '#FFFFFF';
-  const rowBg = isDark ? '#1C2538' : '#F8FAFC';
-  const ink = isDark ? '#F9FAFB' : '#101828';
-  const muted = isDark ? '#98A2B3' : '#667085';
-  const border = isDark ? '#232D42' : '#E4E7EC';
-  const blue = isDark ? '#3B82F6' : '#2563EB';
+  const bg = isDark ? '#111312' : '#F4F3EF';
+  const card = isDark ? '#181B19' : '#FAF9F6';
+  const well = isDark ? '#212523' : '#EBE9E3';
+  const ink = isDark ? '#EEEDE8' : '#181918';
+  const muted = isDark ? '#9BA09A' : '#5E605D';
+  const rule = isDark ? '#2E3330' : '#D8D5CD';
+  const pine = isDark ? '#52A88A' : '#1B4D3E';
 
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, W, H);
 
-  const drawRoundRect = (x: number, y: number, w: number, h: number, r: number) => {
-    ctx.beginPath();
-    ctx.moveTo(x + r, y);
-    ctx.lineTo(x + w - r, y);
-    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
-    ctx.lineTo(x + w, y + h - r);
-    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
-    ctx.lineTo(x + r, y + h);
-    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
-    ctx.lineTo(x, y + r);
-    ctx.quadraticCurveTo(x, y, x + r, y);
-    ctx.closePath();
-  };
-
-  // Main rounded card
   const pad = 56;
-  drawRoundRect(pad, pad, W - pad * 2, H - pad * 2, 36);
+  const cw = W - pad * 2;
+  const ch = H - pad * 2;
+
+  // Flat card with crisp 2px border (no shadow, no colored left stripes)
   ctx.fillStyle = card;
-  ctx.fill();
-  ctx.strokeStyle = border;
+  ctx.fillRect(pad, pad, cw, ch);
+  ctx.strokeStyle = rule;
   ctx.lineWidth = 2;
-  ctx.stroke();
+  ctx.strokeRect(pad, pad, cw, ch);
 
   let y = pad + 78;
 
-  // Brand + Issue Pill
-  ctx.fillStyle = blue;
-  ctx.font = '700 24px "Inter", sans-serif';
-  ctx.fillText(`DAILY #${String(dayNumber).padStart(3, '0')}  ·  ${dayKey}`, pad + 56, y);
+  ctx.fillStyle = pine;
+  ctx.font = '600 22px "DM Sans", sans-serif';
+  ctx.fillText(`DAILY EDITION #${String(dayNumber).padStart(3, '0')}  |  ${dayKey}`, pad + 56, y);
 
   if (streak > 0) {
     ctx.textAlign = 'right';
-    ctx.fillStyle = '#F59E0B';
-    ctx.font = '700 24px "Inter", sans-serif';
-    ctx.fillText(`🔥 ${streak}-Day Streak`, W - pad - 56, y);
+    ctx.fillStyle = muted;
+    ctx.font = '600 22px "DM Sans", sans-serif';
+    ctx.fillText(`${streak}-day streak`, W - pad - 56, y);
     ctx.textAlign = 'left';
   }
 
   y += 66;
   ctx.fillStyle = ink;
-  ctx.font = '800 60px "Outfit", "Inter", sans-serif';
+  ctx.font = '600 62px "Newsreader", Georgia, serif';
   ctx.fillText('Rent or Delulu', pad + 56, y);
 
-  // Score hero box
-  y += 42;
-  drawRoundRect(pad + 56, y, W - (pad + 56) * 2, 180, 24);
-  ctx.fillStyle = rowBg;
-  ctx.fill();
+  y += 40;
+  ctx.fillStyle = well;
+  ctx.fillRect(pad + 56, y, cw - 112, 174);
+  ctx.strokeStyle = rule;
+  ctx.lineWidth = 1.5;
+  ctx.strokeRect(pad + 56, y, cw - 112, 174);
 
   ctx.fillStyle = ink;
-  ctx.font = '800 76px "Outfit", "Inter", sans-serif';
-  ctx.fillText(totalScore.toLocaleString(), pad + 92, y + 96);
+  ctx.font = '700 72px "DM Sans", sans-serif';
+  ctx.fillText(totalScore.toLocaleString(), pad + 90, y + 92);
 
   const sw = ctx.measureText(totalScore.toLocaleString()).width;
   ctx.fillStyle = muted;
-  ctx.font = '600 32px "Inter", sans-serif';
-  ctx.fillText('/ 5,000', pad + 108 + sw, y + 92);
+  ctx.font = '500 30px "DM Sans", sans-serif';
+  ctx.fillText('/ 5,000', pad + 106 + sw, y + 88);
 
   const rank = getOverallRank(totalScore);
-  ctx.fillStyle = blue;
-  ctx.font = '700 28px "Inter", sans-serif';
-  ctx.fillText(rank, pad + 92, y + 146);
+  ctx.fillStyle = pine;
+  ctx.font = '600 26px "DM Sans", sans-serif';
+  ctx.fillText(rank, pad + 90, y + 140);
 
   if (noHints) {
     ctx.textAlign = 'right';
-    ctx.fillStyle = '#16A34A';
-    ctx.font = '700 22px "Inter", sans-serif';
-    ctx.fillText('★ No Hints Used', W - pad - 92, y + 144);
+    ctx.fillStyle = muted;
+    ctx.font = '600 21px "DM Sans", sans-serif';
+    ctx.fillText('No clues used', W - pad - 90, y + 138);
     ctx.textAlign = 'left';
   }
 
-  // Round rows
+  // Round breakdown table with horizontal hairline rules (no colored left stripe)
   y += 224;
-  const tierColors: Record<string, string> = {
-    'spot-on': '#16A34A',
-    close: '#0284C7',
-    mild: '#D97706',
-    delulu: '#E11D48'
+  ctx.fillStyle = muted;
+  ctx.font = '600 18px "DM Sans", sans-serif';
+  ctx.fillText('ROUND SUMMARY', pad + 56, y);
+
+  y += 22;
+  ctx.strokeStyle = rule;
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(pad + 56, y);
+  ctx.lineTo(W - pad - 56, y);
+  ctx.stroke();
+
+  const tierText: Record<string, string> = {
+    'spot-on': isDark ? '#8CD4AE' : '#1B5E3A',
+    close: isDark ? '#9AC4E6' : '#234E70',
+    mild: isDark ? '#E2BA82' : '#7D4C10',
+    delulu: isDark ? '#E7A0A0' : '#942828'
   };
 
   results.forEach((r, idx) => {
     const ry = y + idx * 124;
-    drawRoundRect(pad + 56, ry, W - (pad + 56) * 2, 106, 20);
-    ctx.fillStyle = rowBg;
-    ctx.fill();
-
-    const col = tierColors[r.evalData.tier] || blue;
-    drawRoundRect(pad + 74, ry + 26, 10, 54, 5);
-    ctx.fillStyle = col;
-    ctx.fill();
-
     ctx.fillStyle = ink;
-    ctx.font = '700 26px "Inter", sans-serif';
-    ctx.fillText(`${idx + 1}. ${r.city}, ${r.country}`, pad + 104, ry + 45);
+    ctx.font = '600 26px "DM Sans", sans-serif';
+    ctx.fillText(`${idx + 1}. ${r.city}, ${r.country}`, pad + 56, ry + 48);
 
     ctx.fillStyle = muted;
-    ctx.font = '500 21px "Inter", sans-serif';
+    ctx.font = '400 21px "DM Sans", sans-serif';
     const gStr = formatMoney(r.guess, r.currency, currencies, true);
     const aStr = formatMoney(r.actualRent, r.currency, currencies, true);
-    ctx.fillText(`Guessed ${gStr}  ·  Actual ${aStr}`, pad + 104, ry + 80);
+    ctx.fillText(`Estimate ${gStr}  |  Actual ${aStr}`, pad + 56, ry + 86);
 
     ctx.textAlign = 'right';
-    ctx.fillStyle = col;
-    ctx.font = '800 30px "Outfit", "Inter", sans-serif';
-    ctx.fillText(`+${r.evalData.points}`, W - pad - 86, ry + 48);
+    ctx.fillStyle = tierText[r.evalData.tier] || ink;
+    ctx.font = '700 28px "DM Sans", sans-serif';
+    ctx.fillText(`+${r.evalData.points}`, W - pad - 56, ry + 48);
     ctx.fillStyle = muted;
-    ctx.font = '600 19px "Inter", sans-serif';
-    ctx.fillText(r.evalData.verdict, W - pad - 86, ry + 80);
+    ctx.font = '500 20px "DM Sans", sans-serif';
+    ctx.fillText(r.evalData.verdict, W - pad - 56, ry + 86);
     ctx.textAlign = 'left';
+
+    ctx.strokeStyle = rule;
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    ctx.moveTo(pad + 56, ry + 116);
+    ctx.lineTo(W - pad - 56, ry + 116);
+    ctx.stroke();
   });
 
   // Footer
   const fy = H - pad - 52;
   const host = typeof window !== 'undefined' ? window.location.host : 'rent-or-delulu.pages.dev';
   ctx.fillStyle = ink;
-  ctx.font = '700 24px "Inter", sans-serif';
-  ctx.fillText(`Play daily at ${host}`, pad + 56, fy);
+  ctx.font = '600 23px "DM Sans", sans-serif';
+  ctx.fillText(host, pad + 56, fy);
 
   ctx.textAlign = 'right';
   ctx.fillStyle = muted;
-  ctx.font = '500 21px "Inter", sans-serif';
-  ctx.fillText('52 Countries · Free to Play', W - pad - 56, fy);
+  ctx.font = '400 21px "DM Sans", sans-serif';
+  ctx.fillText('52 Countries | Daily Rent Game', W - pad - 56, fy);
   ctx.textAlign = 'left';
 
   const link = document.createElement('a');

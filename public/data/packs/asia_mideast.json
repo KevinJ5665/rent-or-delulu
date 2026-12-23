@@ -42,12 +42,15 @@
       "metroPop": "37.1M",
       "density": "Ultra-High",
       "urbanIndex": 99,
-      "globalTwin": "Neon skyscrapers, alley izakayas & perfectionist transit — global icon of hyper-dense urbanism.",
+      "globalTwin": "Neon skyscrapers, alley izakayas & perfectionist transit: global icon of hyper-dense urbanism.",
       "transitVibe": "World's greatest rail network; pro-building zoning keeps Tokyo shockingly cheaper than NYC/London.",
       "medianLocalSalary": "¥370,000 / mo"
     },
-    "realityCheck": "270 sq ft in the heart of Shibuya for ¥148,000 (~$975/month)—proof that actually building housing works.",
-    "images": []
+    "realityCheck": "270 sq ft in the heart of Shibuya for ¥148,000 (~$975/month), proof that actually building housing works.",
+    "images": [
+      "https://images.unsplash.com/photo-1560448075-bb485b067938?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "jpn-tok-shim",
@@ -92,12 +95,15 @@
       "metroPop": "37.1M",
       "density": "Very High",
       "urbanIndex": 94,
-      "globalTwin": "Vintage clothing, vinyl bars & car-free lanes — Tokyo's twin to Silver Lake or Williamsburg.",
+      "globalTwin": "Vintage clothing, vinyl bars & car-free lanes: Tokyo's twin to Silver Lake or Williamsburg.",
       "transitVibe": "Odakyu & Keio Inokashira lines; ultra-walkable low-rise bohemian vibe.",
       "medianLocalSalary": "¥370,000 / mo"
     },
-    "realityCheck": "A spacious (for Tokyo) 1LDK in its coolest indie neighborhood runs ¥175k (~$1,150)—plus Reikin upfront.",
-    "images": []
+    "realityCheck": "A spacious (for Tokyo) 1LDK in its coolest indie neighborhood runs ¥175k (~$1,150), plus Reikin upfront.",
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "jpn-osa-nam",
@@ -142,12 +148,15 @@
       "metroPop": "19.0M",
       "density": "Very High",
       "urbanIndex": 92,
-      "globalTwin": "Street-food capital & designer boutiques — Japan's warmer, livelier answer to Chicago or Manchester.",
+      "globalTwin": "Street-food capital & designer boutiques: Japan's warmer, livelier answer to Chicago or Manchester.",
       "transitVibe": "Crisp subway grid, 30 mins to Kyoto, famously affordable dining and housing.",
       "medianLocalSalary": "¥320,000 / mo"
     },
-    "realityCheck": "¥105,000 (~$690/month) for a clean 430 sq ft 1LDK in central Osaka—unreal global value.",
-    "images": []
+    "realityCheck": "¥105,000 (~$690/month) for a clean 430 sq ft 1LDK in central Osaka, unreal global value.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "kor-seo-gan",
@@ -192,12 +201,15 @@
       "metroPop": "26.0M",
       "density": "Ultra-High",
       "urbanIndex": 98,
-      "globalTwin": "Gleaming K-pop & corporate boulevards — Seoul's twin to Midtown Manhattan or Dubai DIFC.",
+      "globalTwin": "Gleaming K-pop & corporate boulevards: Seoul's twin to Midtown Manhattan or Dubai DIFC.",
       "transitVibe": "Spotless Line 2 Metro, 24/7 convenience stores, high upfront Wolse deposits offset monthly rent.",
       "medianLocalSalary": "₩3,900,000 / mo"
     },
-    "realityCheck": "₩1.65M/month (~$1,170) looks tame—until the landlord asks for ₩20 Million ($14k) refundable cash upfront.",
-    "images": []
+    "realityCheck": "₩1.65M/month (~$1,170) looks tame, until the landlord asks for ₩20 Million ($14k) refundable cash upfront.",
+    "images": [
+      "https://images.unsplash.com/photo-1560448075-bb485b067938?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "kor-seo-hon",
@@ -242,12 +254,15 @@
       "metroPop": "26.0M",
       "density": "Ultra-High",
       "urbanIndex": 95,
-      "globalTwin": "Indie cafes, buskers & park promenades — Seoul's answer to Shimokitazawa or Shoreditch.",
+      "globalTwin": "Indie cafes, buskers & park promenades: Seoul's answer to Shimokitazawa or Shoreditch.",
       "transitVibe": "Direct Airport Express + Line 2 Subway; vibrant late-night dining and creative studios.",
       "medianLocalSalary": "₩3,600,000 / mo"
     },
     "realityCheck": "₩1.25M/month (~$885) in Seoul's trendiest cafe quarter, paired with a standard ₩15M deposit.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "sgp-sin-tb",
@@ -292,12 +307,15 @@
       "metroPop": "6.0M",
       "density": "Ultra-High",
       "urbanIndex": 99,
-      "globalTwin": "Heritage Streamline Moderne blocks & artisanal bakeries — Asia's twin to Notting Hill or West Village.",
+      "globalTwin": "Heritage Streamline Moderne blocks & artisanal bakeries: Asia's twin to Notting Hill or West Village.",
       "transitVibe": "Spotless MRT rail, tropical walkability, scarce land makes Singapore Asia's priciest expat market.",
       "medianLocalSalary": "S$5,400 / mo"
     },
     "realityCheck": "Even a heritage public-housing walk-up in Tiong Bahru now commands S$3,800 (~$2,835/month).",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "sgp-sin-mb",
@@ -342,12 +360,15 @@
       "metroPop": "6.0M",
       "density": "Ultra-High",
       "urbanIndex": 99,
-      "globalTwin": "Futuristic sky-gardens & banking towers — the global benchmark for luxury Asian high-rise living.",
+      "globalTwin": "Futuristic sky-gardens & banking towers: the global benchmark for luxury Asian high-rise living.",
       "transitVibe": "Direct Downtown Line MRT, covered rain walkways, tropical luxury with matching rent.",
       "medianLocalSalary": "S$5,800 / mo"
     },
-    "realityCheck": "S$4,950/month (~$3,700) for a 610 sq ft 1-bed—Singapore is officially in Manhattan territory.",
-    "images": []
+    "realityCheck": "S$4,950/month (~$3,700) for a 610 sq ft 1-bed, Singapore is officially in Manhattan territory.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "are-dxb-mar",
@@ -375,7 +396,7 @@
     },
     "tags": [
       {
-        "label": "Paid in 2–4 Cheques/Year",
+        "label": "Paid in 2-4 Cheques/Year",
         "glossaryKey": "dubai_cheques"
       },
       {
@@ -392,12 +413,15 @@
       "metroPop": "3.8M",
       "density": "High",
       "urbanIndex": 93,
-      "globalTwin": "Yacht-lined skyscraper canyon — comparable to Miami's Brickell or Gurugram turned up to 11.",
+      "globalTwin": "Yacht-lined skyscraper canyon: comparable to Miami's Brickell or Gurugram turned up to 11.",
       "transitVibe": "Dubai Tram + Red Line Metro, 0% income tax, booming global migration surged rents 40%+.",
       "medianLocalSalary": "AED 16,500 / mo"
     },
-    "realityCheck": "AED 9,500/month (~$2,590) for Marina skyline views—remember it's billed as AED 114k/year in cheques.",
-    "images": []
+    "realityCheck": "AED 9,500/month (~$2,590) for Marina skyline views, remember it's billed as AED 114k/year in cheques.",
+    "images": [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "are-dxb-dt",
@@ -425,7 +449,7 @@
     },
     "tags": [
       {
-        "label": "1–2 Annual Cheques",
+        "label": "1-2 Annual Cheques",
         "glossaryKey": "dubai_cheques"
       },
       {
@@ -442,12 +466,15 @@
       "metroPop": "3.8M",
       "density": "High",
       "urbanIndex": 95,
-      "globalTwin": "Record-breaking towers & fountain boulevards — unmatched desert-futurism akin to Marina Bay.",
+      "globalTwin": "Record-breaking towers & fountain boulevards: unmatched desert-futurism akin to Marina Bay.",
       "transitVibe": "Air-conditioned walkways to Dubai Mall & Metro; car-centric beyond the downtown ring.",
       "medianLocalSalary": "AED 18,000 / mo"
     },
-    "realityCheck": "Waking up to the Burj Khalifa costs AED 13,500/month (~$3,680)—plus district cooling bills in July.",
-    "images": []
+    "realityCheck": "Waking up to the Burj Khalifa costs AED 13,500/month (~$3,680), plus district cooling bills in July.",
+    "images": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "are-auh-reem",
@@ -492,12 +519,15 @@
       "metroPop": "1.6M",
       "density": "Medium-High",
       "urbanIndex": 85,
-      "globalTwin": "Calmer waterfront towers next to Abu Dhabi's financial core — like a quieter, sleeker Dubai Marina.",
+      "globalTwin": "Calmer waterfront towers next to Abu Dhabi's financial core: like a quieter, sleeker Dubai Marina.",
       "transitVibe": "Car-focused island bridges, spotless parks and waterfront corniche, calmer pace than Dubai.",
       "medianLocalSalary": "AED 15,500 / mo"
     },
     "realityCheck": "Just an hour from Dubai, AED 6,500 (~$1,770) buys a sleek 790 sq ft island flat with sea views.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "tha-bkk-tho",
@@ -542,12 +572,15 @@
       "metroPop": "11.2M",
       "density": "Ultra-High",
       "urbanIndex": 94,
-      "globalTwin": "Japanese izakayas, rooftop bars & sleek towers — Bangkok's twin to Bandra West or Shibuya.",
+      "globalTwin": "Japanese izakayas, rooftop bars & sleek towers: Bangkok's twin to Bandra West or Shibuya.",
       "transitVibe": "BTS Skytrain + motorbike taxis; absurd condo luxury per dollar compared to Western capitals.",
       "medianLocalSalary": "฿42,000 / mo"
     },
     "realityCheck": "฿34,000 (~$985/month) gets you a rooftop infinity pool, gym, and Japanese onsen in Bangkok's trendiest ward.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1508009603885-50cf7c579365?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "tha-cnx-nim",
@@ -592,12 +625,15 @@
       "metroPop": "1.2M",
       "density": "Medium",
       "urbanIndex": 74,
-      "globalTwin": "Specialty coffee capital beneath misty mountains — global twin to Medellín or Goa's Assagao.",
+      "globalTwin": "Specialty coffee capital beneath misty mountains: global twin to Medellín or Goa's Assagao.",
       "transitVibe": "Walkable Nimman lanes + cheap Grab rides; ultra-low cost of living, smoky burning season in March.",
       "medianLocalSalary": "฿24,000 / mo"
     },
-    "realityCheck": "฿16,500 (~$480/month) for a furnished pool condo—why half of Twitter moved to Chiang Mai.",
-    "images": []
+    "realityCheck": "฿16,500 (~$480/month) for a furnished pool condo, why half of Twitter moved to Chiang Mai.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "vnm-hcm-td",
@@ -642,12 +678,15 @@
       "metroPop": "9.6M",
       "density": "High",
       "urbanIndex": 88,
-      "globalTwin": "Leafy riverside expat & startup peninsula — comparable to Bangkok's Thonglor or Pune's Koregaon Park.",
+      "globalTwin": "Leafy riverside expat & startup peninsula: comparable to Bangkok's Thonglor or Pune's Koregaon Park.",
       "transitVibe": "Newly opened Metro Line 1 links straight to District 1; buzzing scooter streets & craft coffee.",
       "medianLocalSalary": "₫19,000,000 / mo"
     },
     "realityCheck": "₫21 Million sounds scary until FX kicks in: ~$825/month for a luxury Saigon River high-rise.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "mys-kul-ban",
@@ -692,12 +731,15 @@
       "metroPop": "8.6M",
       "density": "High",
       "urbanIndex": 89,
-      "globalTwin": "Upscale cafes, malls & gleaming towers — Singapore's lifestyle at one-third the price.",
+      "globalTwin": "Upscale cafes, malls & gleaming towers: Singapore's lifestyle at one-third the price.",
       "transitVibe": "Connected via LRT/MRT rail + express airport train; arguably the world's #1 luxury-per-dollar city.",
       "medianLocalSalary": "RM 5,200 / mo"
     },
-    "realityCheck": "RM 3,400 (~$765/month) for a 27th-floor skyline condo—a quarter of Singapore's rent 1 hour south.",
-    "images": []
+    "realityCheck": "RM 3,400 (~$765/month) for a 27th-floor skyline condo, a quarter of Singapore's rent 1 hour south.",
+    "images": [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "idn-bal-can",
@@ -742,12 +784,15 @@
       "metroPop": "4.4M",
       "density": "Medium",
       "urbanIndex": 66,
-      "globalTwin": "Rice-field cafes, surf & global founders — direct twin to Goa's Assagao or Playa del Carmen.",
+      "globalTwin": "Rice-field cafes, surf & global founders: direct twin to Goa's Assagao or Playa del Carmen.",
       "transitVibe": "Narrow scooter lanes with notorious gridlock; fiber Wi-Fi and tropical architecture everywhere.",
       "medianLocalSalary": "Rp 8,500,000 / mo"
     },
-    "realityCheck": "Rp 24 Million (~$1,500/month) buys a private pool villa—though Canggu traffic now rivals Mumbai.",
-    "images": []
+    "realityCheck": "Rp 24 Million (~$1,500/month) buys a private pool villa, though Canggu traffic now rivals Mumbai.",
+    "images": [
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "idn-jkt-scbd",
@@ -775,7 +820,7 @@
     },
     "tags": [
       {
-        "label": "6–12 Months Upfront Common",
+        "label": "6-12 Months Upfront Common",
         "glossaryKey": null
       },
       {
@@ -792,12 +837,15 @@
       "metroPop": "32.5M",
       "density": "Ultra-High",
       "urbanIndex": 93,
-      "globalTwin": "Sleek financial towers & upscale dining — Indonesia's answer to Mumbai's BKC or Makati.",
+      "globalTwin": "Sleek financial towers & upscale dining: Indonesia's answer to Mumbai's BKC or Makati.",
       "transitVibe": "New Jakarta MRT cuts right through SCBD; massive megacity with intense rush-hour traffic.",
       "medianLocalSalary": "Rp 12,000,000 / mo"
     },
     "realityCheck": "Rp 17.5 Million (~$1,095/month) puts you in Jakarta's sharpest skyscraper business district.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "hkg-hk-mid",
@@ -842,12 +890,15 @@
       "metroPop": "7.5M",
       "density": "Ultra-High",
       "urbanIndex": 99,
-      "globalTwin": "Vertical mountainside towers above finance HQ — unmatched urban density rivaling Manhattan.",
+      "globalTwin": "Vertical mountainside towers above finance HQ: unmatched urban density rivaling Manhattan.",
       "transitVibe": "World's longest outdoor covered escalator + spotless MTR subway; tiny flats, zero wasted inches.",
       "medianLocalSalary": "HK$28,000 / mo"
     },
-    "realityCheck": "HK$21,500 (~$2,765/month) for 295 sq ft—where the shower doubles as the entire bathroom.",
-    "images": []
+    "realityCheck": "HK$21,500 (~$2,765/month) for 295 sq ft, where the shower doubles as the entire bathroom.",
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "twn-tpe-daa",
@@ -892,12 +943,15 @@
       "metroPop": "7.0M",
       "density": "Very High",
       "urbanIndex": 93,
-      "globalTwin": "Night markets, tea houses & leafy avenues — Taipei's refined twin to Tokyo's Daikanyama.",
+      "globalTwin": "Night markets, tea houses & leafy avenues: Taipei's refined twin to Tokyo's Daikanyama.",
       "transitVibe": "Ultra-safe streets, immaculate MRT subway, affordable street food and high living standards.",
       "medianLocalSalary": "NT$56,000 / mo"
     },
-    "realityCheck": "NT$34,000 (~$1,045/month) in Taipei's most coveted park-side district—safe, sleek, and effortless.",
-    "images": []
+    "realityCheck": "NT$34,000 (~$1,045/month) in Taipei's most coveted park-side district, safe, sleek, and effortless.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "phl-mnl-bgc",
@@ -942,12 +996,15 @@
       "metroPop": "14.9M",
       "density": "Ultra-High",
       "urbanIndex": 91,
-      "globalTwin": "Manicured, spotless high-rise bubble inside Metro Manila — exact twin to Powai or Gurugram DLF.",
+      "globalTwin": "Manicured, spotless high-rise bubble inside Metro Manila: exact twin to Powai or Gurugram DLF.",
       "transitVibe": "Ultra-walkable parks and malls inside BGC; gridlocked highways the second you leave the district.",
       "medianLocalSalary": "₱48,000 / mo"
     },
     "realityCheck": "₱52,000 (~$895/month) buys a polished global-city bubble right inside sprawling Metro Manila.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "sau-ruh-ola",
@@ -992,12 +1049,15 @@
       "metroPop": "7.8M",
       "density": "Medium-High",
       "urbanIndex": 86,
-      "globalTwin": "Rapidly transforming skyline & megaproject hub — Gulf's newest high-growth twin to Dubai.",
+      "globalTwin": "Rapidly transforming skyline & megaproject hub: Gulf's newest high-growth twin to Dubai.",
       "transitVibe": "Brand-new Riyadh Metro network + wide highways; booming Vision 2030 expat inflow lifted rents.",
       "medianLocalSalary": "SAR 12,500 / mo"
     },
-    "realityCheck": "SAR 6,800 (~$1,810/month) in Riyadh's commercial core—surging fast as global HQs move in.",
-    "images": []
+    "realityCheck": "SAR 6,800 (~$1,810/month) in Riyadh's commercial core, surging fast as global HQs move in.",
+    "images": [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "qat-doh-prl",
@@ -1042,12 +1102,15 @@
       "metroPop": "2.4M",
       "density": "Medium-High",
       "urbanIndex": 87,
-      "globalTwin": "Man-made Mediterranean-style marina islands — comparable to Dubai Marina with fewer crowds.",
+      "globalTwin": "Man-made Mediterranean-style marina islands: comparable to Dubai Marina with fewer crowds.",
       "transitVibe": "Car + Lusail Tram + spotless Doha Metro nearby; spacious square footage and 0% income tax.",
       "medianLocalSalary": "QAR 14,500 / mo"
     },
     "realityCheck": "QAR 8,200 (~$2,250/month) gets you nearly 1,000 sq ft, beach access, and free A/C on a luxury island.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "isr-tlv-flo",
@@ -1092,12 +1155,15 @@
       "metroPop": "4.4M",
       "density": "Very High",
       "urbanIndex": 93,
-      "globalTwin": "Bauhaus balconies, startups & golden beaches — Middle East's twin to Barcelona or San Francisco.",
+      "globalTwin": "Bauhaus balconies, startups & golden beaches: Middle East's twin to Barcelona or San Francisco.",
       "transitVibe": "Walkable bike/scooter grid + new Light Rail; consistently ranks among the world's priciest cities.",
       "medianLocalSalary": "₪12,500 / mo"
     },
-    "realityCheck": "₪7,800 (~$2,110/month) before municipal Arnona tax—Tel Aviv charges San Francisco prices by the sea.",
-    "images": []
+    "realityCheck": "₪7,800 (~$2,110/month) before municipal Arnona tax, Tel Aviv charges San Francisco prices by the sea.",
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "sgp-sin-room",
@@ -1142,12 +1208,15 @@
       "metroPop": "6.0M",
       "density": "Ultra-High",
       "urbanIndex": 99,
-      "globalTwin": "Asia's luxury shopping boulevard — equivalent to Fifth Avenue (NYC) or Bond Street (London).",
+      "globalTwin": "Asia's luxury shopping boulevard: equivalent to Fifth Avenue (NYC) or Bond Street (London).",
       "transitVibe": "Unbeatable central MRT connectivity and subterranean air-conditioned malls.",
       "medianLocalSalary": "S$5,400 / mo"
     },
-    "realityCheck": "S$3,100 (~$2,315/month) for a 340 sq ft studio right off Orchard Road—welcome to Singapore.",
-    "images": []
+    "realityCheck": "S$3,100 (~$2,315/month) for a 340 sq ft studio right off Orchard Road, welcome to Singapore.",
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1525625293386-3f8f99389edd?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "jpn-kyo-kaw",
@@ -1192,11 +1261,14 @@
       "metroPop": "1.5M",
       "density": "High",
       "urbanIndex": 85,
-      "globalTwin": "Temples, riverbanks & lantern alleys — Japan's timeless cultural twin to Florence or Edinburgh.",
+      "globalTwin": "Temples, riverbanks & lantern alleys: Japan's timeless cultural twin to Florence or Edinburgh.",
       "transitVibe": "Flat bike-friendly grid + Hankyu & Subway lines; far calmer and cheaper than Tokyo.",
       "medianLocalSalary": "¥300,000 / mo"
     },
-    "realityCheck": "¥98,000 (~$645/month) to live steps from Kyoto's Kamo River—still one of the developed world's best steals.",
-    "images": []
+    "realityCheck": "¥98,000 (~$645/month) to live steps from Kyoto's Kamo River, still one of the developed world's best steals.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=1200&q=80"
+    ]
   }
 ]

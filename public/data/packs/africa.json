@@ -42,12 +42,15 @@
       "metroPop": "4.9M",
       "density": "High",
       "urbanIndex": 86,
-      "globalTwin": "Oceanfront promenade beneath Signal Hill — Africa's twin to Santa Monica or Rio's Ipanema.",
+      "globalTwin": "Oceanfront promenade beneath Signal Hill: Africa's twin to Santa Monica or Rio's Ipanema.",
       "transitVibe": "Walkable Atlantic Seaboard + MyCiTi buses; European winter semigration drove steep rent jumps.",
       "medianLocalSalary": "R 28,000 / mo"
     },
-    "realityCheck": "R 23,500 (~$1,290/month) puts you between Lion's Head and the Atlantic—pricey for locals, heaven for nomads.",
-    "images": []
+    "realityCheck": "R 23,500 (~$1,290/month) puts you between Lion's Head and the Atlantic, pricey for locals, heaven for nomads.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "zaf-cpt-cb",
@@ -92,12 +95,15 @@
       "metroPop": "4.9M",
       "density": "Medium",
       "urbanIndex": 81,
-      "globalTwin": "Palm-lined bay backed by granite cliffs — comparable to Malibu (LA) or Amalfi Coast.",
+      "globalTwin": "Palm-lined bay backed by granite cliffs: comparable to Malibu (LA) or Amalfi Coast.",
       "transitVibe": "Car or Uber essential over Kloof Nek pass; Cape Town's crown-jewel luxury postcode.",
       "medianLocalSalary": "R 30,000 / mo"
     },
     "realityCheck": "R 42,000 (~$2,310/month) for Malibu-grade ocean terraces under the Twelve Apostles peaks.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1580060839134-75a5edca2e99?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "zaf-jnb-san",
@@ -142,12 +148,15 @@
       "metroPop": "6.3M",
       "density": "Medium-High",
       "urbanIndex": 85,
-      "globalTwin": "Richest square mile in Africa — gleaming corporate towers & leafy gated suburbs like Dallas/Gurugram.",
+      "globalTwin": "Richest square mile in Africa: gleaming corporate towers & leafy gated suburbs like Dallas/Gurugram.",
       "transitVibe": "Car-oriented with high-speed Gautrain rail to airport; huge space for half of Cape Town's cost.",
       "medianLocalSalary": "R 29,000 / mo"
     },
     "realityCheck": "R 14,500 (~$795/month) gets you a spacious 2-bed with 24/7 security in Africa's banking HQ.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "nga-los-vi",
@@ -192,12 +201,15 @@
       "metroPop": "16.5M",
       "density": "Ultra-High",
       "urbanIndex": 92,
-      "globalTwin": "High-energy commercial island of banks, fintechs & nightlife — West Africa's twin to Mumbai's Nariman Point.",
+      "globalTwin": "High-energy commercial island of banks, fintechs & nightlife: West Africa's twin to Mumbai's Nariman Point.",
       "transitVibe": "Dense commercial island with legendary bridge traffic; rents paid annually (shown here per month).",
       "medianLocalSalary": "₦650,000 / mo"
     },
-    "realityCheck": "₦1.35M/month (~$845/mo, paid ~₦16M upfront for the year) plus diesel charges—Lagos Island doesn't blink.",
-    "images": []
+    "realityCheck": "₦1.35M/month (~$845/mo, paid ~₦16M upfront for the year) plus diesel charges, Lagos Island doesn't blink.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "nga-los-lek",
@@ -242,12 +254,15 @@
       "metroPop": "16.5M",
       "density": "High",
       "urbanIndex": 84,
-      "globalTwin": "Lagos's booming young-professional & creative hub — comparable to Bengaluru's Koramangala.",
+      "globalTwin": "Lagos's booming young-professional & creative hub: comparable to Bengaluru's Koramangala.",
       "transitVibe": "Master-planned gated streets just across the Lekki-Ikoyi Link Bridge; lively restaurants and gyms.",
       "medianLocalSalary": "₦550,000 / mo"
     },
-    "realityCheck": "₦850k/month equivalent (~$530/mo) in Lekki Phase 1—where agency, legal & caution fees add another 30%.",
-    "images": []
+    "realityCheck": "₦850k/month equivalent (~$530/mo) in Lekki Phase 1, where agency, legal & caution fees add another 30%.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ken-nbo-kil",
@@ -292,12 +307,15 @@
       "metroPop": "5.5M",
       "density": "High",
       "urbanIndex": 85,
-      "globalTwin": "Green, fast-verticalizing 'Silicon Savannah' district — comparable to HSR Layout or Medellín.",
+      "globalTwin": "Green, fast-verticalizing 'Silicon Savannah' district: comparable to HSR Layout or Medellín.",
       "transitVibe": "Central Nairobi location, Uber/Boda accessible, crisp year-round 22°C highland weather.",
       "medianLocalSalary": "KSh 115,000 / mo"
     },
     "realityCheck": "KSh 88,000 (~$680/month) buys a modern 1,100 sq ft 2-bed in East Africa's startup capital.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ken-nbo-wst",
@@ -342,12 +360,15 @@
       "metroPop": "5.5M",
       "density": "High",
       "urbanIndex": 88,
-      "globalTwin": "Glass offices, rooftops & UN/tech expats — Nairobi's answer to Sandton or Bangkok's Thonglor.",
+      "globalTwin": "Glass offices, rooftops & UN/tech expats: Nairobi's answer to Sandton or Bangkok's Thonglor.",
       "transitVibe": "Direct Nairobi Expressway access; bustling cosmopolitan dining and nightlife district.",
       "medianLocalSalary": "KSh 130,000 / mo"
     },
     "realityCheck": "KSh 135,000 (~$1,045/month) gets you skyline pool living and cool highland air in Westlands.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "mar-rak-gue",
@@ -392,12 +413,15 @@
       "metroPop": "1.4M",
       "density": "Medium-High",
       "urbanIndex": 78,
-      "globalTwin": "Art Deco boulevards next to ancient red walls — North Africa's twin to Seville or Jaipur.",
+      "globalTwin": "Art Deco boulevards next to ancient red walls: North Africa's twin to Seville or Jaipur.",
       "transitVibe": "Walkable modern avenues, high-speed rail links to Casablanca, sunny dry climate.",
       "medianLocalSalary": "MAD 8,500 / mo"
     },
     "realityCheck": "MAD 7,800 (~$780/month) for a sunlit terrace apartment with a shared pool in Marrakech's modern heart.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1555881400-74d7acaacd8b?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "mar-cas-anf",
@@ -442,12 +466,15 @@
       "metroPop": "4.3M",
       "density": "High",
       "urbanIndex": 85,
-      "globalTwin": "Atlantic finance boulevards & French-Moroccan cafes — comparable to Marseille or Lisbon.",
+      "globalTwin": "Atlantic finance boulevards & French-Moroccan cafes: comparable to Marseille or Lisbon.",
       "transitVibe": "Modern Casa Tramway + high-speed Al Boraq rail to Tangier; Morocco's economic powerhouse.",
       "medianLocalSalary": "MAD 10,500 / mo"
     },
     "realityCheck": "MAD 9,500 (~$950/month) for nearly 1,000 sq ft in Casablanca's upscale Racine district.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "egy-cai-zam",
@@ -492,12 +519,15 @@
       "metroPop": "22.6M",
       "density": "Ultra-High",
       "urbanIndex": 94,
-      "globalTwin": "Embassy mansions, galleries & banyan trees on a Nile island — Cairo's oasis akin to Colaba.",
+      "globalTwin": "Embassy mansions, galleries & banyan trees on a Nile island: Cairo's oasis akin to Colaba.",
       "transitVibe": "Walkable leafy island in the middle of the Nile; newly linked by Cairo Metro Line 3.",
       "medianLocalSalary": "E£22,000 / mo"
     },
-    "realityCheck": "E£38,000 (~$770/month) for a huge heritage Nile-island flat—steep in local pounds, bargain in USD.",
-    "images": []
+    "realityCheck": "E£38,000 (~$770/month) for a huge heritage Nile-island flat, steep in local pounds, bargain in USD.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "gha-acc-el",
@@ -525,7 +555,7 @@
     },
     "tags": [
       {
-        "label": "6–12 Months Advance Common",
+        "label": "6-12 Months Advance Common",
         "glossaryKey": "annual_upfront_ng"
       },
       {
@@ -542,12 +572,15 @@
       "metroPop": "4.4M",
       "density": "High",
       "urbanIndex": 82,
-      "globalTwin": "Upscale diaspora & diplomatic hub — comparable to Nairobi's Westlands or Lekki.",
+      "globalTwin": "Upscale diaspora & diplomatic hub: comparable to Nairobi's Westlands or Lekki.",
       "transitVibe": "Car-centric avenues, vibrant December diaspora culture, rapid condo development.",
       "medianLocalSalary": "GH₵8,500 / mo"
     },
-    "realityCheck": "GH₵16,500 (~$1,045/month) in Accra's premier expat belt—often quoted directly in USD.",
-    "images": []
+    "realityCheck": "GH₵16,500 (~$1,045/month) in Accra's premier expat belt, often quoted directly in USD.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "rwa-kig-kiy",
@@ -592,11 +625,14 @@
       "metroPop": "1.7M",
       "density": "Medium",
       "urbanIndex": 77,
-      "globalTwin": "Spotless green hills & orderly boulevards — nicknamed the 'Singapore of Africa' in ambition.",
+      "globalTwin": "Spotless green hills & orderly boulevards: nicknamed the 'Singapore of Africa' in ambition.",
       "transitVibe": "Safe walkable hills, electric moto-taxis, growing pan-African conference and startup hub.",
       "medianLocalSalary": "RWF 750,000 / mo"
     },
     "realityCheck": "RWF 1.25M (~$905/month) gets you lush hillside views in Africa's cleanest, safest capital.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   }
 ]

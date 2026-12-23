@@ -85,10 +85,11 @@ export interface Manifest {
 
 export type ReferenceCurrency = 'INR' | 'USD' | 'GBP' | 'EUR';
 export type GameMode = 'daily' | 'endless';
+export type ActiveView = 'game' | 'terms' | 'privacy';
 
 export interface ScoreEvaluation {
   points: number;
-  tile: '🟩' | '🟨' | '🟧' | '🟥';
+  shortCode: 'EXACT' | 'CLOSE' | 'OFF' | 'FAR';
   verdict: string;
   subtag: string | null;
   tier: 'spot-on' | 'close' | 'mild' | 'delulu';

@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
-import { Info, X } from 'lucide-react';
 import { GlossaryEntry } from '../types';
+import { CloseMark } from './Icons';
 
 interface GlossaryTooltipProps {
   entry: GlossaryEntry;
@@ -36,45 +36,46 @@ export const GlossaryTooltip: React.FC<GlossaryTooltipProps> = ({ entry }) => {
           e.stopPropagation();
           setOpen((v) => !v);
         }}
-        aria-label={`What does ${entry.term} mean?`}
-        className="ml-1.5 inline-flex items-center justify-center w-4 h-4 rounded-full bg-blue-600/15 dark:bg-blue-400/20 text-blue-600 dark:text-blue-400 hover:bg-blue-600 hover:text-white transition-colors"
+        aria-label={`Explain ${entry.term}`}
+        aria-expanded={open}
+        className="ml-1.5 inline-flex items-center justify-center w-4 h-4 rounded-sm border border-pine/40 dark:border-pine-light/50 text-[10px] font-bold leading-none text-pine dark:text-pine-light hover:bg-pine hover:text-stone-surface dark:hover:bg-pine-darkbtn dark:hover:text-forest-ink transition-colors"
       >
-        <Info className="w-3 h-3" />
+        i
       </button>
 
       {open && (
         <div
           role="dialog"
-          className="fixed inset-x-4 bottom-4 z-50 sm:absolute sm:inset-x-auto sm:bottom-full sm:left-0 sm:mb-2.5 sm:w-80 rounded-2xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-[#131A29] shadow-2xl p-4 text-left animate-pop"
+          className="fixed inset-x-4 bottom-4 z-50 sm:absolute sm:inset-x-auto sm:bottom-full sm:left-0 sm:mb-2 sm:w-80 rounded-md border-2 border-stone-strong dark:border-forest-strong bg-stone-surface dark:bg-forest-surface p-4 text-left"
         >
-          <div className="flex items-start justify-between gap-2 mb-1.5">
+          <div className="flex items-start justify-between gap-2 mb-2">
             <div>
-              <span className="inline-block text-[11px] font-semibold text-blue-600 dark:text-blue-400">
+              <span className="block text-[11px] font-semibold uppercase tracking-wide text-pine dark:text-pine-light">
                 {entry.region}
               </span>
-              <h4 className="text-sm font-bold text-slate-900 dark:text-white leading-snug">
+              <h4 className="text-sm font-semibold text-ink-primary dark:text-forest-ink leading-snug mt-0.5">
                 {entry.term}
               </h4>
             </div>
             <button
               type="button"
               onClick={() => setOpen(false)}
-              className="p-1 rounded-lg text-slate-400 hover:text-slate-700 dark:hover:text-white hover:bg-slate-100 dark:hover:bg-slate-800"
-              aria-label="Close"
+              className="p-1 rounded text-ink-muted dark:text-forest-muted hover:text-ink-primary dark:hover:text-forest-ink"
+              aria-label="Close definition"
             >
-              <X className="w-4 h-4" />
+              <CloseMark className="w-3.5 h-3.5" />
             </button>
           </div>
 
-          <p className="text-xs leading-relaxed text-slate-600 dark:text-slate-300 mb-3">
+          <p className="text-xs leading-relaxed text-ink-secondary dark:text-forest-secondary mb-3">
             {entry.meaning}
           </p>
 
-          <div className="rounded-xl bg-slate-50 dark:bg-slate-800/70 px-3 py-2">
-            <div className="text-[10px] font-semibold uppercase tracking-wide text-slate-400 mb-0.5">
-              Same thing in other countries
+          <div className="rounded bg-stone-well dark:bg-forest-well px-3 py-2 border border-stone-rule dark:border-forest-rule">
+            <div className="text-[10px] font-semibold uppercase tracking-wide text-ink-muted dark:text-forest-muted mb-0.5">
+              Equivalents elsewhere
             </div>
-            <p className="text-xs font-medium text-slate-800 dark:text-slate-200 leading-snug">
+            <p className="text-xs font-medium text-ink-primary dark:text-forest-ink leading-snug">
               {entry.equivalents}
             </p>
           </div>

@@ -42,12 +42,15 @@
       "metroPop": "21.3M",
       "density": "Ultra-High",
       "urbanIndex": 97,
-      "globalTwin": "Comparable to Notting Hill (London) or West Village (NYC) — celebrity, cafe & sea-breeze enclave.",
+      "globalTwin": "Comparable to Notting Hill (London) or West Village (NYC): celebrity, cafe & sea-breeze enclave.",
       "transitVibe": "Walkable leafy bylanes, intense auto-rickshaw & suburban rail demand, near-zero rental vacancy.",
       "medianLocalSalary": "₹1,10,000 / mo"
     },
-    "realityCheck": "In Bandra West, you pay ₹95k/month for the pin code and sea breeze—not the 520 sq ft.",
-    "images": []
+    "realityCheck": "In Bandra West, the location and proximity to Carter Road drive the ₹95k monthly rent far more than the 520 sq ft floor area.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-mum-lp",
@@ -92,12 +95,15 @@
       "metroPop": "21.3M",
       "density": "Ultra-High",
       "urbanIndex": 98,
-      "globalTwin": "Comparable to Canary Wharf (London) or Midtown Manhattan — corporate mill-land turned glass towers.",
+      "globalTwin": "Comparable to Canary Wharf (London) or Midtown Manhattan: corporate mill-land turned glass towers.",
       "transitVibe": "Walk to corporate offices & Palladium Mall; clogged peak-hour roads, Aqua Line Metro nearby.",
       "medianLocalSalary": "₹1,25,000 / mo"
     },
     "realityCheck": "Lower Parel trades 45 minutes of commute time for ₹1.65 Lakh/month and a 34th-floor monsoon view.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-mum-powai",
@@ -142,12 +148,15 @@
       "metroPop": "21.3M",
       "density": "High",
       "urbanIndex": 88,
-      "globalTwin": "Feels like a manicured European-style gated enclave dropped inside Mumbai — similar to Marina Bay suburbs.",
+      "globalTwin": "Feels like a manicured European-style gated enclave dropped inside Mumbai: similar to Marina Bay suburbs.",
       "transitVibe": "Walkable township sidewalks, corporate tech parks next door, reliant on JVLR road & upcoming metro.",
       "medianLocalSalary": "₹1,05,000 / mo"
     },
     "realityCheck": "Powai's neoclassical arches and clean footpaths charge a neat ₹82k/month bubble premium.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-mum-andheri",
@@ -192,12 +201,15 @@
       "metroPop": "21.3M",
       "density": "Ultra-High",
       "urbanIndex": 93,
-      "globalTwin": "Bollywood writers, indie creators & cafes — similar energy to Silver Lake (LA) or Hackney (London).",
+      "globalTwin": "Bollywood writers, indie creators & cafes: similar energy to Silver Lake (LA) or Hackney (London).",
       "transitVibe": "Direct Metro Line 1 access, bustling late-night food lanes, intense monsoon traffic bottlenecks.",
       "medianLocalSalary": "₹90,000 / mo"
     },
     "realityCheck": "At ₹54k for a Versova 1BHK, half your neighbors are auditioning for Netflix or editing reels.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-mum-mulund",
@@ -242,12 +254,15 @@
       "metroPop": "21.3M",
       "density": "High",
       "urbanIndex": 82,
-      "globalTwin": "Leafy, family-first residential suburb — like Richmond (London) or Queens (NYC) in Mumbai context.",
+      "globalTwin": "Leafy, family-first residential suburb: like Richmond (London) or Queens (NYC) in Mumbai context.",
       "transitVibe": "Central Railway suburban line + Eastern Express Highway + upcoming Metro Line 4 access.",
       "medianLocalSalary": "₹85,000 / mo"
     },
     "realityCheck": "Mulund gives you actual bedrooms, trees, and sanity for half the price of Bandra.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-mum-colaba",
@@ -292,12 +307,15 @@
       "metroPop": "21.3M",
       "density": "Very High",
       "urbanIndex": 95,
-      "globalTwin": "South Mumbai heritage elegance — akin to Belgravia (London) or Beacon Hill (Boston).",
+      "globalTwin": "South Mumbai heritage elegance: akin to Belgravia (London) or Beacon Hill (Boston).",
       "transitVibe": "Walkable Victorian promenades, Aqua Line Metro, quietest leafy streets in the city.",
       "medianLocalSalary": "₹1,20,000 / mo"
     },
     "realityCheck": "Old-money mosaic floors and 12-foot ceilings in Colaba still command ₹1.25 Lakh unfurnished.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-mum-rk",
@@ -342,12 +360,15 @@
       "metroPop": "21.3M",
       "density": "Ultra-High",
       "urbanIndex": 94,
-      "globalTwin": "Historic cultural heart of Mumbai — central hub connecting both major rail lines.",
+      "globalTwin": "Historic cultural heart of Mumbai: central hub connecting both major rail lines.",
       "transitVibe": "Unbeatable rail connectivity to South Mumbai and suburbs; ultra-dense neighborhood.",
       "medianLocalSalary": "₹85,000 / mo"
     },
-    "realityCheck": "265 sq ft with no lift for ₹33k/month—classic Mumbai geometry where the bed touches the kitchen.",
-    "images": []
+    "realityCheck": "265 sq ft with no lift for ₹33k/month, classic Mumbai geometry where the bed touches the kitchen.",
+    "images": [
+      "https://images.unsplash.com/photo-1560448075-bb485b067938?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-blr-indira",
@@ -392,12 +413,15 @@
       "metroPop": "13.6M",
       "density": "High",
       "urbanIndex": 90,
-      "globalTwin": "Craft breweries, startups & tree-lined streets — Bengaluru's answer to Shoreditch or Williamsburg.",
+      "globalTwin": "Craft breweries, startups & tree-lined streets: Bengaluru's answer to Shoreditch or Williamsburg.",
       "transitVibe": "Purple Line Metro + walkability to cafes, surrounded by gridlocked arterial roads at rush hour.",
       "medianLocalSalary": "₹1,15,000 / mo"
     },
-    "realityCheck": "The ₹58k rent is manageable; it's the ₹5.8 Lakh upfront security deposit that causes chest pain.",
-    "images": []
+    "realityCheck": "Monthly rent sits at ₹58k, though the typical 10-month security deposit requires ₹5.8 Lakh upfront before moving in.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-blr-kora",
@@ -442,12 +466,15 @@
       "metroPop": "13.6M",
       "density": "High",
       "urbanIndex": 89,
-      "globalTwin": "India's Silicon Valley startup cradle — comparable to Mission District (SF) for founder density.",
+      "globalTwin": "India's Silicon Valley startup cradle: comparable to Mission District (SF) for founder density.",
       "transitVibe": "Zero metro station directly inside yet; heavy Uber/auto reliance, walkable cafes and gyms.",
       "medianLocalSalary": "₹1,10,000 / mo"
     },
-    "realityCheck": "Every second café table here is pitching an AI seed round—hence ₹36k for a furnished 1BHK.",
-    "images": []
+    "realityCheck": "Every second café table here is pitching an AI seed round, hence ₹36k for a furnished 1BHK.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-blr-wf",
@@ -492,12 +519,15 @@
       "metroPop": "13.6M",
       "density": "Medium-High",
       "urbanIndex": 78,
-      "globalTwin": "Sprawling corporate-campus suburb — similar to Silicon Valley's Sunnyvale or Redmond (Seattle).",
+      "globalTwin": "Sprawling corporate-campus suburb: similar to Silicon Valley's Sunnyvale or Redmond (Seattle).",
       "transitVibe": "Purple Line Metro eased the pain, though tanker water shortages hit headlines every summer.",
       "medianLocalSalary": "₹1,20,000 / mo"
     },
-    "realityCheck": "Massive 1,580 sq ft 3BHK for ₹48k—until you factor in society maintenance and Silk Board PTSD.",
-    "images": []
+    "realityCheck": "Massive 1,580 sq ft 3BHK for ₹48k, until you factor in society maintenance and Silk Board PTSD.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-blr-hsr",
@@ -542,12 +572,15 @@
       "metroPop": "13.6M",
       "density": "Medium-High",
       "urbanIndex": 83,
-      "globalTwin": "Grid-planned startup & SaaS neighborhood — like Austin's East Side meets leafy residential parks.",
+      "globalTwin": "Grid-planned startup & SaaS neighborhood: like Austin's East Side meets leafy residential parks.",
       "transitVibe": "Planned wide sectors, easy access to Outer Ring Road tech parks, reliant on cabs/two-wheelers.",
       "medianLocalSalary": "₹1,15,000 / mo"
     },
     "realityCheck": "HSR is where Koramangala founders graduate once they want wide roads and quiet balconies.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-del-hk",
@@ -592,12 +625,15 @@
       "metroPop": "32.9M",
       "density": "High",
       "urbanIndex": 92,
-      "globalTwin": "Green, artsy, upscale South Delhi — comparable to Hampstead (London) or Greenwich Village.",
+      "globalTwin": "Green, artsy, upscale South Delhi: comparable to Hampstead (London) or Greenwich Village.",
       "transitVibe": "Yellow & Magenta Line Metro access, leafy gated lanes, intense summer heat & winter smog.",
       "medianLocalSalary": "₹95,000 / mo"
     },
-    "realityCheck": "Unlike Mumbai or Bengaluru, Delhi only asks for a 2-month deposit—so ₹65k feels almost humane.",
-    "images": []
+    "realityCheck": "Unlike Mumbai or Bengaluru, Delhi only asks for a 2-month deposit, so ₹65k feels almost humane.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-del-defcol",
@@ -642,12 +678,15 @@
       "metroPop": "32.9M",
       "density": "High",
       "urbanIndex": 93,
-      "globalTwin": "Prestigious low-rise diplomatic & affluent zone — similar to Chelsea (London) or Upper East Side.",
+      "globalTwin": "Prestigious low-rise diplomatic & affluent zone: similar to Chelsea (London) or Upper East Side.",
       "transitVibe": "Central South Delhi location, easy Lajpat Nagar metro access, buzzing upscale market square.",
       "medianLocalSalary": "₹1,10,000 / mo"
     },
-    "realityCheck": "Nearly 2,000 sq ft in Defence Colony costs ₹1.35L/month—and every floor has its own lift.",
-    "images": []
+    "realityCheck": "Nearly 2,000 sq ft in Defence Colony costs ₹1.35L/month, and every floor has its own lift.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-ggn-dlf",
@@ -692,12 +731,15 @@
       "metroPop": "32.9M",
       "density": "Medium-High",
       "urbanIndex": 85,
-      "globalTwin": "Gleaming private-city skyscrapers & malls — India's closest twin to Dubai Marina or Dallas Uptown.",
+      "globalTwin": "Gleaming private-city skyscrapers & malls: India's closest twin to Dubai Marina or Dallas Uptown.",
       "transitVibe": "Car-first expressway corridor + Rapid Metro; ultra-modern compounds surrounded by dust & construction.",
       "medianLocalSalary": "₹1,25,000 / mo"
     },
-    "realityCheck": "Gurugram condos look like Singapore inside the gates—and charge ₹1.45L/month for the illusion.",
-    "images": []
+    "realityCheck": "Gurugram condos look like Singapore inside the gates, and charge ₹1.45L/month for the illusion.",
+    "images": [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-noi-150",
@@ -742,12 +784,15 @@
       "metroPop": "32.9M",
       "density": "Medium",
       "urbanIndex": 72,
-      "globalTwin": "Master-planned suburban high-rises — similar to outer suburban towers in Kuala Lumpur or Plano (TX).",
+      "globalTwin": "Master-planned suburban high-rises: similar to outer suburban towers in Kuala Lumpur or Plano (TX).",
       "transitVibe": "Fast Noida-Greater Noida Expressway by car, Aqua Line Metro nearby, quieter outer-ring feel.",
       "medianLocalSalary": "₹80,000 / mo"
     },
-    "realityCheck": "₹34k gets you 1,620 sq ft and a golf course view in Noida—less than a tiny box in Bandra.",
-    "images": []
+    "realityCheck": "₹34k gets you 1,620 sq ft and a golf course view in Noida, less than a tiny box in Bandra.",
+    "images": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-pun-kp",
@@ -792,12 +837,15 @@
       "metroPop": "7.1M",
       "density": "Medium-High",
       "urbanIndex": 84,
-      "globalTwin": "Banyan-shaded cafes, expats & boutiques — Pune's mini-version of Indiranagar or Ubud-meets-city.",
+      "globalTwin": "Banyan-shaded cafes, expats & boutiques: Pune's mini-version of Indiranagar or Ubud-meets-city.",
       "transitVibe": "Pleasant walkable lanes, short drive to Kalyani Nagar & airport, pleasant climate most of the year.",
       "medianLocalSalary": "₹85,000 / mo"
     },
-    "realityCheck": "Koregaon Park delivers leafy luxury and 1,080 sq ft for ₹52k—half of Mumbai's going rate.",
-    "images": []
+    "realityCheck": "Koregaon Park delivers leafy luxury and 1,080 sq ft for ₹52k, half of Mumbai's going rate.",
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-pun-baner",
@@ -842,12 +890,15 @@
       "metroPop": "7.1M",
       "density": "Medium",
       "urbanIndex": 76,
-      "globalTwin": "Modern young-professional high-rise belt — comparable to Austin's Domain or outer Bengaluru.",
+      "globalTwin": "Modern young-professional high-rise belt: comparable to Austin's Domain or outer Bengaluru.",
       "transitVibe": "Car/scooter dominated with upcoming metro line; packed with breweries and gyms.",
       "medianLocalSalary": "₹80,000 / mo"
     },
     "realityCheck": "Baner's ₹31k 2BHK is why thousands of Mumbai techies silently consider switching jobs to Pune.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-hyd-jh",
@@ -892,12 +943,15 @@
       "metroPop": "10.8M",
       "density": "Medium-High",
       "urbanIndex": 85,
-      "globalTwin": "Hilly, upscale bungalow & boutique flat enclave — comparable to Beverly Hills lite or Bandra Pali Hill.",
+      "globalTwin": "Hilly, upscale bungalow & boutique flat enclave: comparable to Beverly Hills lite or Bandra Pali Hill.",
       "transitVibe": "Wide arterial roads, Blue Line Metro nearby, quick commute to HITEC City.",
       "medianLocalSalary": "₹95,000 / mo"
     },
-    "realityCheck": "2,100 sq ft in Hyderabad's poshest zip code for ₹75k—Mumbai residents are weeping right now.",
-    "images": []
+    "realityCheck": "2,100 sq ft in Hyderabad's poshest zip code for ₹75k, Mumbai residents are weeping right now.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-hyd-gach",
@@ -942,12 +996,15 @@
       "metroPop": "10.8M",
       "density": "Medium-High",
       "urbanIndex": 82,
-      "globalTwin": "Wide-highway tech campus city — comparable to Silicon Valley's Santa Clara or Cyberjaya.",
+      "globalTwin": "Wide-highway tech campus city: comparable to Silicon Valley's Santa Clara or Cyberjaya.",
       "transitVibe": "Modern flyovers and Outer Ring Road; spacious gated towers with smooth road infrastructure.",
       "medianLocalSalary": "₹1,05,000 / mo"
     },
     "realityCheck": "Hyderabad's secret weapon: a sleek 18th-floor furnished 2BHK near Google/Amazon for ₹42k.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1574362848149-11496d93a7c7?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-chn-adyar",
@@ -992,12 +1049,15 @@
       "metroPop": "11.9M",
       "density": "High",
       "urbanIndex": 84,
-      "globalTwin": "Old-school, cultured coastal neighborhood — similar to leafy residential suburbs of Sydney or San Diego.",
+      "globalTwin": "Old-school, cultured coastal neighborhood: similar to leafy residential suburbs of Sydney or San Diego.",
       "transitVibe": "Calm avenues, strong bus & MRTS rail links, humid coastal climate near Marina & Elliot's Beach.",
       "medianLocalSalary": "₹80,000 / mo"
     },
-    "realityCheck": "Adyar gives you beach proximity and 1,180 sq ft for ₹44k—just keep the AC running 10 months a year.",
-    "images": []
+    "realityCheck": "Adyar gives you beach proximity and 1,180 sq ft for ₹44k, just keep the AC running 10 months a year.",
+    "images": [
+      "https://images.unsplash.com/photo-1560184897-ae75f418493e?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-chn-omr",
@@ -1042,12 +1102,15 @@
       "metroPop": "11.9M",
       "density": "Medium",
       "urbanIndex": 75,
-      "globalTwin": "Linear IT corridor built along a highway — comparable to Bengaluru's Electronic City.",
+      "globalTwin": "Linear IT corridor built along a highway: comparable to Bengaluru's Electronic City.",
       "transitVibe": "Heavy tech-park commuter corridor, under-construction Metro Phase 2, close to East Coast beaches.",
       "medianLocalSalary": "₹75,000 / mo"
     },
-    "realityCheck": "₹26k for a gated 2BHK on Chennai's IT corridor—one of India's best salary-to-rent ratios.",
-    "images": []
+    "realityCheck": "₹26k for a gated 2BHK on Chennai's IT corridor, one of India's best salary-to-rent ratios.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1515263487990-61b07816b324?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-kol-park",
@@ -1092,12 +1155,15 @@
       "metroPop": "15.3M",
       "density": "Very High",
       "urbanIndex": 87,
-      "globalTwin": "Colonial-era boulevards, jazz clubs & bakeries — India's closest feel to old-world Lisbon or Buenos Aires.",
+      "globalTwin": "Colonial-era boulevards, jazz clubs & bakeries: India's closest feel to old-world Lisbon or Buenos Aires.",
       "transitVibe": "North-South Metro spine, trams/taxis, walkable heritage downtown with low living costs.",
       "medianLocalSalary": "₹62,000 / mo"
     },
     "realityCheck": "In the literal center of Kolkata's most famous boulevard, 1,250 sq ft still rents for just ₹48k.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-kol-salt",
@@ -1142,12 +1208,15 @@
       "metroPop": "15.3M",
       "density": "Medium",
       "urbanIndex": 77,
-      "globalTwin": "Quiet grid-planned blocks with parks — comparable to suburban Warsaw or Chandigarh sectors.",
+      "globalTwin": "Quiet grid-planned blocks with parks: comparable to suburban Warsaw or Chandigarh sectors.",
       "transitVibe": "East-West Metro connects directly under the Hooghly River; peaceful tree-lined residential blocks.",
       "medianLocalSalary": "₹58,000 / mo"
     },
-    "realityCheck": "₹24k for a quiet 2BHK next to Kolkata's IT hub—roughly the cost of a parking spot in Manhattan.",
-    "images": []
+    "realityCheck": "₹24k for a quiet 2BHK next to Kolkata's IT hub, roughly the cost of a parking spot in Manhattan.",
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-koc-panam",
@@ -1192,12 +1261,15 @@
       "metroPop": "2.4M",
       "density": "Medium",
       "urbanIndex": 74,
-      "globalTwin": "Tree-lined boutique & cafe avenue — Kerala's answer to Koregaon Park or Penang's George Town.",
+      "globalTwin": "Tree-lined boutique & cafe avenue: Kerala's answer to Koregaon Park or Penang's George Town.",
       "transitVibe": "Kochi Metro + Water Metro ferries, lush tropical greenery, fast-growing IT & remote-work hub.",
       "medianLocalSalary": "₹55,000 / mo"
     },
-    "realityCheck": "Furnished 1,180 sq ft on Kochi's trendiest avenue for ₹32k—remote workers are quietly moving here.",
-    "images": []
+    "realityCheck": "Furnished 1,180 sq ft on Kochi's trendiest avenue for ₹32k, remote workers are quietly moving here.",
+    "images": [
+      "https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-goa-assa",
@@ -1242,12 +1314,15 @@
       "metroPop": "1.6M",
       "density": "Low-Medium",
       "urbanIndex": 62,
-      "globalTwin": "India's Canggu (Bali) or Tulum (Mexico) — boutique restaurants, Portuguese villas & Mumbai weekenders.",
+      "globalTwin": "India's Canggu (Bali) or Tulum (Mexico): boutique restaurants, Portuguese villas & Mumbai weekenders.",
       "transitVibe": "Scooter or car mandatory; zero public metro; prices spiked 2.5× since the remote-work boom.",
       "medianLocalSalary": "₹60,000 / mo"
     },
     "realityCheck": "Assagao went from sleepy village to ₹78k/month sourdough-and-matcha paradise in five years flat.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-jai-csch",
@@ -1292,12 +1367,15 @@
       "metroPop": "4.3M",
       "density": "Medium",
       "urbanIndex": 73,
-      "globalTwin": "Jaipur's poshest central residential & cafe district — comparable to Seville or Austin's Hyde Park.",
+      "globalTwin": "Jaipur's poshest central residential & cafe district: comparable to Seville or Austin's Hyde Park.",
       "transitVibe": "Wide boulevards, easy car/cab mobility, historic Pink City just 10 minutes away.",
       "medianLocalSalary": "₹52,000 / mo"
     },
     "realityCheck": "₹29k puts you in the dead center of Jaipur's wealthiest neighborhood with 1,200 sq ft to spare.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-chd-sec",
@@ -1342,12 +1420,15 @@
       "metroPop": "1.3M",
       "density": "Medium",
       "urbanIndex": 79,
-      "globalTwin": "Iconic modernist planned grid city — similar feel to Canberra (Australia) or Brasilia (Brazil).",
+      "globalTwin": "Iconic modernist planned grid city: similar feel to Canberra (Australia) or Brasilia (Brazil).",
       "transitVibe": "Broad tree-lined boulevards, cycling tracks, zero metro needed, cleanest urban planning in India.",
       "medianLocalSalary": "₹65,000 / mo"
     },
-    "realityCheck": "An independent floor in Le Corbusier's cleanest Indian city for ₹35k—plus parking for two SUVs.",
-    "images": []
+    "realityCheck": "An independent floor in Le Corbusier's cleanest Indian city for ₹35k, plus parking for two SUVs.",
+    "images": [
+      "https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1200&q=80"
+    ]
   },
   {
     "id": "ind-navi-vashi",
@@ -1392,11 +1473,14 @@
       "metroPop": "21.3M",
       "density": "Medium-High",
       "urbanIndex": 81,
-      "globalTwin": "Planned waterfront satellite city across the bay — like Jersey City across from Manhattan.",
+      "globalTwin": "Planned waterfront satellite city across the bay: like Jersey City across from Manhattan.",
       "transitVibe": "Harbour Line rail + Atal Setu sea bridge to South Mumbai; wide sidewalks and flamingo wetlands.",
       "medianLocalSalary": "₹85,000 / mo"
     },
     "realityCheck": "Cross the creek and ₹46k buys wide roads, a creek view, and twice the square footage of Mumbai.",
-    "images": []
+    "images": [
+      "https://images.unsplash.com/photo-1560185127-6ed189bf02f4?auto=format&fit=crop&w=1200&q=80",
+      "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?auto=format&fit=crop&w=1200&q=80"
+    ]
   }
 ]
