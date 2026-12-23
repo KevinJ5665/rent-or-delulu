@@ -1,0 +1,266 @@
+{
+  "USD": {
+    "symbol": "$",
+    "name": "US Dollar",
+    "ratePerUsd": 1.0,
+    "locale": "en-US"
+  },
+  "INR": {
+    "symbol": "₹",
+    "name": "Indian Rupee",
+    "ratePerUsd": 85.0,
+    "locale": "en-IN"
+  },
+  "GBP": {
+    "symbol": "£",
+    "name": "British Pound",
+    "ratePerUsd": 0.79,
+    "locale": "en-GB"
+  },
+  "EUR": {
+    "symbol": "€",
+    "name": "Euro",
+    "ratePerUsd": 0.94,
+    "locale": "en-IE"
+  },
+  "CAD": {
+    "symbol": "CA$",
+    "name": "Canadian Dollar",
+    "ratePerUsd": 1.4,
+    "locale": "en-CA"
+  },
+  "AUD": {
+    "symbol": "A$",
+    "name": "Australian Dollar",
+    "ratePerUsd": 1.54,
+    "locale": "en-AU"
+  },
+  "NZD": {
+    "symbol": "NZ$",
+    "name": "New Zealand Dollar",
+    "ratePerUsd": 1.7,
+    "locale": "en-NZ"
+  },
+  "CHF": {
+    "symbol": "CHF ",
+    "name": "Swiss Franc",
+    "ratePerUsd": 0.88,
+    "locale": "de-CH"
+  },
+  "SEK": {
+    "symbol": "kr ",
+    "name": "Swedish Krona",
+    "ratePerUsd": 10.8,
+    "locale": "sv-SE"
+  },
+  "DKK": {
+    "symbol": "kr ",
+    "name": "Danish Krone",
+    "ratePerUsd": 7.0,
+    "locale": "da-DK"
+  },
+  "NOK": {
+    "symbol": "kr ",
+    "name": "Norwegian Krone",
+    "ratePerUsd": 11.0,
+    "locale": "nb-NO"
+  },
+  "PLN": {
+    "symbol": "zł ",
+    "name": "Polish Złoty",
+    "ratePerUsd": 4.05,
+    "locale": "pl-PL"
+  },
+  "CZK": {
+    "symbol": "Kč ",
+    "name": "Czech Koruna",
+    "ratePerUsd": 23.8,
+    "locale": "cs-CZ"
+  },
+  "TRY": {
+    "symbol": "₺",
+    "name": "Turkish Lira",
+    "ratePerUsd": 36.0,
+    "locale": "tr-TR"
+  },
+  "JPY": {
+    "symbol": "¥",
+    "name": "Japanese Yen",
+    "ratePerUsd": 152.0,
+    "locale": "ja-JP"
+  },
+  "KRW": {
+    "symbol": "₩",
+    "name": "South Korean Won",
+    "ratePerUsd": 1410.0,
+    "locale": "ko-KR"
+  },
+  "SGD": {
+    "symbol": "S$",
+    "name": "Singapore Dollar",
+    "ratePerUsd": 1.34,
+    "locale": "en-SG"
+  },
+  "AED": {
+    "symbol": "AED ",
+    "name": "UAE Dirham",
+    "ratePerUsd": 3.67,
+    "locale": "en-AE"
+  },
+  "SAR": {
+    "symbol": "SAR ",
+    "name": "Saudi Riyal",
+    "ratePerUsd": 3.75,
+    "locale": "en-SA"
+  },
+  "QAR": {
+    "symbol": "QAR ",
+    "name": "Qatari Riyal",
+    "ratePerUsd": 3.64,
+    "locale": "en-QA"
+  },
+  "THB": {
+    "symbol": "฿",
+    "name": "Thai Baht",
+    "ratePerUsd": 34.5,
+    "locale": "th-TH"
+  },
+  "VND": {
+    "symbol": "₫",
+    "name": "Vietnamese Dong",
+    "ratePerUsd": 25400.0,
+    "locale": "vi-VN"
+  },
+  "MYR": {
+    "symbol": "RM ",
+    "name": "Malaysian Ringgit",
+    "ratePerUsd": 4.45,
+    "locale": "ms-MY"
+  },
+  "IDR": {
+    "symbol": "Rp ",
+    "name": "Indonesian Rupiah",
+    "ratePerUsd": 16000.0,
+    "locale": "id-ID"
+  },
+  "HKD": {
+    "symbol": "HK$",
+    "name": "Hong Kong Dollar",
+    "ratePerUsd": 7.78,
+    "locale": "en-HK"
+  },
+  "TWD": {
+    "symbol": "NT$",
+    "name": "New Taiwan Dollar",
+    "ratePerUsd": 32.5,
+    "locale": "zh-TW"
+  },
+  "PHP": {
+    "symbol": "₱",
+    "name": "Philippine Peso",
+    "ratePerUsd": 58.0,
+    "locale": "en-PH"
+  },
+  "ILS": {
+    "symbol": "₪",
+    "name": "Israeli Shekel",
+    "ratePerUsd": 3.7,
+    "locale": "he-IL"
+  },
+  "BRL": {
+    "symbol": "R$",
+    "name": "Brazilian Real",
+    "ratePerUsd": 5.85,
+    "locale": "pt-BR"
+  },
+  "MXN": {
+    "symbol": "MX$",
+    "name": "Mexican Peso",
+    "ratePerUsd": 20.2,
+    "locale": "es-MX"
+  },
+  "ARS": {
+    "symbol": "US$",
+    "name": "USD (Buenos Aires Informal)",
+    "ratePerUsd": 1.0,
+    "locale": "en-US"
+  },
+  "COP": {
+    "symbol": "COP ",
+    "name": "Colombian Peso",
+    "ratePerUsd": 4350.0,
+    "locale": "es-CO"
+  },
+  "CLP": {
+    "symbol": "CLP ",
+    "name": "Chilean Peso",
+    "ratePerUsd": 960.0,
+    "locale": "es-CL"
+  },
+  "PEN": {
+    "symbol": "S/ ",
+    "name": "Peruvian Sol",
+    "ratePerUsd": 3.75,
+    "locale": "es-PE"
+  },
+  "ZAR": {
+    "symbol": "R ",
+    "name": "South African Rand",
+    "ratePerUsd": 18.2,
+    "locale": "en-ZA"
+  },
+  "NGN": {
+    "symbol": "₦",
+    "name": "Nigerian Naira",
+    "ratePerUsd": 1600.0,
+    "locale": "en-NG"
+  },
+  "KES": {
+    "symbol": "KSh ",
+    "name": "Kenyan Shilling",
+    "ratePerUsd": 129.0,
+    "locale": "en-KE"
+  },
+  "MAD": {
+    "symbol": "MAD ",
+    "name": "Moroccan Dirham",
+    "ratePerUsd": 10.0,
+    "locale": "fr-MA"
+  },
+  "EGP": {
+    "symbol": "E£",
+    "name": "Egyptian Pound",
+    "ratePerUsd": 49.5,
+    "locale": "en-EG"
+  },
+  "GHS": {
+    "symbol": "GH₵",
+    "name": "Ghanaian Cedi",
+    "ratePerUsd": 15.8,
+    "locale": "en-GH"
+  },
+  "RWF": {
+    "symbol": "RWF ",
+    "name": "Rwandan Franc",
+    "ratePerUsd": 1380.0,
+    "locale": "en-RW"
+  },
+  "RUB": {
+    "symbol": "₽",
+    "name": "Russian Ruble",
+    "ratePerUsd": 98.0,
+    "locale": "ru-RU"
+  },
+  "KZT": {
+    "symbol": "₸",
+    "name": "Kazakhstani Tenge",
+    "ratePerUsd": 495.0,
+    "locale": "kk-KZ"
+  },
+  "GEL": {
+    "symbol": "₾",
+    "name": "Georgian Lari",
+    "ratePerUsd": 2.75,
+    "locale": "ka-GE"
+  }
+}

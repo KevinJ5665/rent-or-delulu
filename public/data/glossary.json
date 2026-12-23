@@ -1,0 +1,212 @@
+{
+  "bhk": {
+    "term": "1BHK / 2BHK / 3BHK",
+    "region": "India & South Asia",
+    "meaning": "Stands for Bedroom, Hall (living room), and Kitchen. A 2BHK has two separate bedrooms, one living room, and one kitchen.",
+    "equivalents": "UK: 1–3 Bed Flat · US: 1–3BR Apartment · Japan: 1LDK–3LDK"
+  },
+  "rk": {
+    "term": "1RK (Room-Kitchen)",
+    "region": "India",
+    "meaning": "A single multi-purpose room serving as both bedroom and living area, paired with a separate small kitchen and bathroom.",
+    "equivalents": "US/UK: Studio Apartment · Japan: 1K"
+  },
+  "high_deposit_india": {
+    "term": "6–10 Month Security Deposit",
+    "region": "Mumbai / Bengaluru (India)",
+    "meaning": "Landlords in major Indian metros routinely require 6 to 10 months of rent upfront as an interest-free refundable security deposit—often with 1 month deducted for painting on move-out.",
+    "equivalents": "UK: Capped at 5 weeks · US: Typically 1 month · Germany: Max 3 months"
+  },
+  "brokerage_india": {
+    "term": "1-Month Brokerage",
+    "region": "India",
+    "meaning": "A non-refundable commission equal to one full month's rent paid by the tenant to the real estate agent upon signing—and sometimes demanded again on annual renewal.",
+    "equivalents": "NYC (US): 12–15% annual broker fee · Japan: Chukai Tesuryo (1 month)"
+  },
+  "society_rules": {
+    "term": "Society / Landlord Rules",
+    "region": "India",
+    "meaning": "Co-operative housing societies (RWA) enforce strict bylaws: restrictions on unmarried tenants ('bachelors'), dietary preferences ('veg only'), visitor timings, or pet bans.",
+    "equivalents": "US: Strict HOA / Co-op Board Approval · UK: Restrictive Leasehold Covenants"
+  },
+  "carpet_area": {
+    "term": "Carpet vs. Super Built-Up Area",
+    "region": "India",
+    "meaning": "Indian listings often quote 'Super Built-Up Area' which includes lobby, stairs, and shafts (25–35% larger than actual usable 'Carpet Area').",
+    "equivalents": "US/UK: Gross vs. Net Internal Area (NIA)"
+  },
+  "council_tax": {
+    "term": "Council Tax (Bands A–H)",
+    "region": "United Kingdom",
+    "meaning": "A mandatory monthly municipal tax paid directly by the tenant (not the landlord) for local services like waste collection and policing. Often adds £130–£300/month.",
+    "equivalents": "Brazil: IPTU · France: Taxe d'Ordures Ménagères · US: Usually bundled into landlord's rent"
+  },
+  "epc_rating": {
+    "term": "EPC Rating (A to G)",
+    "region": "UK & Europe (DPE in France)",
+    "meaning": "Energy Performance Certificate grading insulation and heating efficiency. Older Victorian flats rated D or E leak heat and trigger steep winter gas/electric bills.",
+    "equivalents": "India: No direct equivalent (closest is AC star rating) · US: HERS Energy Score"
+  },
+  "tube_zone": {
+    "term": "London Travel Zones (1–6)",
+    "region": "London, UK",
+    "meaning": "Concentric rings radiating from Central London. Zone 1 is the core financial/cultural center; Zone 2–3 is inner residential; moving out a zone drops rent but raises commute fares.",
+    "equivalents": "Mumbai: South Mumbai vs. Western Suburbs vs. Thane · NYC: Manhattan vs. Outer Boroughs"
+  },
+  "nyc_broker_fee": {
+    "term": "15% Annual Broker Fee",
+    "region": "New York City, US",
+    "meaning": "Historically common upfront agent fee equal to 15% of an entire year's rent (~1.8 months of rent), paid non-refundably by the tenant before getting keys.",
+    "equivalents": "India: 1-Month Brokerage · Japan: Reikin + Agency Fee"
+  },
+  "walk_up": {
+    "term": "Walk-Up Building",
+    "region": "US & Europe",
+    "meaning": "An older residential building (often 4–6 stories) with zero elevator. Higher floors cost slightly less rent in exchange for hauling groceries and luggage up stairs.",
+    "equivalents": "India: 'No-Lift' Standalone Building (3rd/4th floor)"
+  },
+  "in_unit_laundry": {
+    "term": "No In-Unit Laundry",
+    "region": "North America (NYC / SF / Toronto)",
+    "meaning": "Older apartments lack washing machine plumbing inside the flat, requiring coin-operated basement machines or carrying bags to a neighborhood laundromat.",
+    "equivalents": "India / UK / Europe: Washing machine inside kitchen/balcony is almost universal"
+  },
+  "hoa_utilities": {
+    "term": "Utilities & Amenity Fees Extra",
+    "region": "US & Canada",
+    "meaning": "Base rent excludes electricity, heating/cooling, water, trash, internet, and mandatory building amenity or parking fees—frequently adding $200–$450/month.",
+    "equivalents": "India: Society Maintenance Fee · Germany: Nebenkosten · Brazil: Condomínio"
+  },
+  "kalt_warm": {
+    "term": "Kaltmiete vs. Warmmiete",
+    "region": "Germany & Austria",
+    "meaning": "'Cold rent' (Kaltmiete) covers only the empty walls (often even without a fitted kitchen!). 'Warm rent' (Warmmiete) adds heating, water, and building upkeep.",
+    "equivalents": "UK: Rent ex-bills vs. Bills Included · India: Base Rent + Society Maintenance"
+  },
+  "no_kitchen_de": {
+    "term": "Unfitted Kitchen (Ohne EBK)",
+    "region": "Germany",
+    "meaning": "Many German rentals come literally bare—no cabinets, sink, stove, or countertops. Tenants buy their own kitchen or pay the outgoing tenant an 'Ablöse' buyout fee.",
+    "equivalents": "India: 'Unfurnished / Bare Shell' (except Indian flats always include a kitchen counter/sink)"
+  },
+  "anmeldung": {
+    "term": "Anmeldung Included",
+    "region": "Germany",
+    "meaning": "Official city address registration required to open a bank account, pay normal tax rates, or get internet. Sublets without Anmeldung are a major red flag.",
+    "equivalents": "India: Registered Leave & License Agreement (for Aadhaar/Passport address proof)"
+  },
+  "dpe_france": {
+    "term": "Chambre de Bonne / DPE",
+    "region": "France (Paris)",
+    "meaning": "Historic top-floor former servants' quarters (often 10–18 m² with steep stairs), regulated by France's DPE energy grade which bans renting the worst-insulated units.",
+    "equivalents": "UK: Box Room / Bedsit · India: Barsati (Delhi rooftop studio)"
+  },
+  "reikin": {
+    "term": "Reikin (Key Money)",
+    "region": "Japan",
+    "meaning": "A traditional non-refundable 'gratitude gift' of 1–2 months' rent paid upfront to the landlord on top of refundable deposit (Shikikin), guarantor fee, and agent fee.",
+    "equivalents": "NYC: Upfront Broker Fee · India: Non-refundable Brokerage"
+  },
+  "ldk_japan": {
+    "term": "1K / 1DK / 1LDK",
+    "region": "Japan",
+    "meaning": "Number of bedrooms plus K (tiny kitchenette), DK (Dining-Kitchen), or LDK (full Living-Dining-Kitchen). A 1K is a compact studio with a separate entryway kitchenette.",
+    "equivalents": "India: 1RK (1K) or 1BHK (1LDK) · US/UK: Studio / 1-Bed"
+  },
+  "wolse_jeonse": {
+    "term": "Wolse Deposit (Key Money)",
+    "region": "South Korea",
+    "meaning": "Korean monthly rent ('Wolse') pairs a lower monthly payment with a hefty refundable lump-sum deposit (often ₩10M–₩50M / $7k–$35k). Full-deposit 'Jeonse' has zero monthly rent.",
+    "equivalents": "India: Super-sized Bengaluru 10-Month Deposit (taken to the extreme)"
+  },
+  "hdb_condo": {
+    "term": "HDB Flat vs. Private Condo",
+    "region": "Singapore",
+    "meaning": "HDB flats are high-quality public housing where ~80% of Singaporeans live (strict subletting rules). Private Condos include pools, gyms, and 24/7 security at a steep premium.",
+    "equivalents": "India: DDA/MHADA Flat vs. Luxury Gated High-Rise · UK: Ex-Council Flat vs. New-Build"
+  },
+  "dubai_cheques": {
+    "term": "1–4 Post-Dated Cheques",
+    "region": "UAE (Dubai / Abu Dhabi)",
+    "meaning": "Annual rent is commonly paid upfront in 1, 2, or 4 post-dated bank cheques rather than monthly transfers. Fewer cheques usually unlock a lower annual price.",
+    "equivalents": "Global: Paying 3 to 12 months of rent upfront"
+  },
+  "chiller_free": {
+    "term": "Chiller-Free (AC Included)",
+    "region": "UAE & Gulf",
+    "meaning": "In 45°C desert summers, district cooling ('chiller') bills can exceed AED 700–1,200/month. 'Chiller-Free' means the landlord pays the cooling charge.",
+    "equivalents": "US/UK: 'Heat & AC Included' in rent"
+  },
+  "condominio_br": {
+    "term": "Condomínio + IPTU Extra",
+    "region": "Brazil",
+    "meaning": "Tenants pay the monthly building administration fee (Condomínio—covering 24/7 doorman & amenities) plus municipal tax (IPTU), frequently adding 30–45% onto base rent.",
+    "equivalents": "India: Society Maintenance · UK: Service Charge + Council Tax"
+  },
+  "fiador_mx": {
+    "term": "Aval / Póliza Jurídica",
+    "region": "Mexico & Latin America",
+    "meaning": "Landlords require either a local property-owning co-signer ('Aval' / 'Fiador') or an annual legal insurance policy ('Póliza Jurídica') paid by the tenant.",
+    "equivalents": "UK/US: Local Guarantor or Rent Guarantee Insurance"
+  },
+  "weekly_rent": {
+    "term": "Quoted Per Week (Converted to Monthly)",
+    "region": "Australia & New Zealand",
+    "meaning": "Australian & Kiwi listings advertise rent weekly (e.g. A$750/wk). Standard monthly equivalent is Weekly Rent × 52 ÷ 12 (about 4.33× weekly). Here we display the monthly equivalent!",
+    "equivalents": "India / US / Europe: Always quoted per calendar month (PCM)"
+  },
+  "load_shedding": {
+    "term": "Inverter / Solar Backup",
+    "region": "South Africa & Parts of Africa",
+    "meaning": "Backup battery inverter or solar system that keeps Wi-Fi, lights, and appliances running during scheduled national grid power cuts ('load shedding').",
+    "equivalents": "India: 100% DG (Diesel Generator) Power Backup in Gated Societies"
+  },
+  "annual_upfront_ng": {
+    "term": "1–2 Years Rent Upfront",
+    "region": "Nigeria (Lagos) & Ghana",
+    "meaning": "Standard leases require paying 12 or even 24 months of rent in a single lump sum upfront, plus 10% agency + 10% legal agreement fees (shown here as monthly equivalent).",
+    "equivalents": "UAE: 1-Cheque Annual Payment · US/UK: Monthly Direct Debit"
+  },
+  "service_charge_ng": {
+    "term": "Estate Service Charge + Diesel",
+    "region": "Lagos (Nigeria)",
+    "meaning": "Upscale estates charge a separate annual service fee plus a power/diesel deposit to run 24-hour estate generators.",
+    "equivalents": "India: Society Maintenance + Prepaid DG Electricity Meter"
+  },
+  "stalinka_ru": {
+    "term": "Stalinka / Historic Brick Block",
+    "region": "Russia & Post-Soviet Cities",
+    "meaning": "Prestigious 1930s–1950s masonry buildings prized for thick soundproof brick walls, 3.2m+ high ceilings, and prime central locations.",
+    "equivalents": "NYC: Pre-War Building · UK: Mansion Block · Mumbai: Art Deco Building"
+  },
+  "communal_ru": {
+    "term": "Meters (Schyotchiki) Extra",
+    "region": "Russia & Eastern Europe",
+    "meaning": "Base rent usually covers central building heating, while metered water, electricity, and high-speed fiber internet are billed separately each month.",
+    "equivalents": "UK/US: Base Rent + Metered Utilities"
+  },
+  "points_nl": {
+    "term": "WWS Points / Free Sector",
+    "region": "Netherlands",
+    "meaning": "Dutch rentals are scored on a government point system (size, energy label). Units above the threshold fall into the unregulated 'Free Sector' with market-rate rents.",
+    "equivalents": "NYC: Rent-Stabilized vs. Market-Rate · Germany: Mietpreisbremse"
+  },
+  "swiss_betreibung": {
+    "term": "Debt Extract + 3x Income Rule",
+    "region": "Switzerland",
+    "meaning": "Swiss landlords demand an official Debt Enforcement Register certificate ('Betreibungsauszug') and strict proof that gross income is at least 3× the monthly rent.",
+    "equivalents": "US: Credit Score + 40x Annual Income Rule · UK: Referencing Check"
+  },
+  "subdivided_hk": {
+    "term": "Nano-Flat / Micro-Studio",
+    "region": "Hong Kong & Tokyo",
+    "meaning": "Ultra-compact urban apartments (140–240 sq ft) engineered with fold-out fixtures and wet-room bathrooms to maximize density in the world's priciest land markets.",
+    "equivalents": "Mumbai: 1RK Micro-Studio · NYC: Micro-Unit"
+  },
+  "barsati_delhi": {
+    "term": "Barsati (Terrace Floor Flat)",
+    "region": "New Delhi, India",
+    "meaning": "A top-floor apartment attached to an open private rooftop terrace—coveted in winter for sun and parties, brutal in May's 46°C heat.",
+    "equivalents": "Paris: Penthouse / Top-Floor Terrace Flat · NYC: Top-Floor Walk-Up w/ Roof Access"
+  }
+}

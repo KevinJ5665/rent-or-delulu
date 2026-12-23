@@ -1,0 +1,602 @@
+[
+  {
+    "id": "aus-syd-sh",
+    "country": "Australia",
+    "countryCode": "AU",
+    "region": "Oceania & Eurasia",
+    "city": "Sydney",
+    "neighborhood": "Surry Hills",
+    "currency": "AUD",
+    "actualRent": 3700,
+    "sliderMin": 1600,
+    "sliderMax": 7400,
+    "sliderStep": 100,
+    "isBoss": true,
+    "specs": {
+      "type": "1-Bed Terrace Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 580,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (Heritage)",
+      "balcony": true,
+      "facade": "victorian_bay"
+    },
+    "tags": [
+      {
+        "label": "A$850/wk Quoted Locally",
+        "glossaryKey": "weekly_rent"
+      },
+      {
+        "label": "Walk to Central & Light Rail",
+        "glossaryKey": null
+      },
+      {
+        "label": "4-Week Bond Deposit",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Harbour Megacity",
+      "metroPop": "5.5M",
+      "density": "High",
+      "urbanIndex": 93,
+      "globalTwin": "Design studios, flat whites & Victorian terraces — Sydney's exact twin to Shoreditch or SoHo.",
+      "transitVibe": "Ultra-walkable inner-east core + Light Rail & Metro; fiercely competitive Saturday inspection queues.",
+      "medianLocalSalary": "A$6,200 / mo"
+    },
+    "realityCheck": "A$850/week (~A$3,700/month) for an unfurnished 1-bed—and 45 people showed up to the 15-minute viewing.",
+    "images": []
+  },
+  {
+    "id": "aus-syd-bon",
+    "country": "Australia",
+    "countryCode": "AU",
+    "region": "Oceania & Eurasia",
+    "city": "Sydney",
+    "neighborhood": "Bondi Beach",
+    "currency": "AUD",
+    "actualRent": 4100,
+    "sliderMin": 1800,
+    "sliderMax": 8200,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Art Deco",
+      "typeGlossaryKey": null,
+      "areaSqFt": 610,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (No Parking)",
+      "balcony": false,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "A$945/wk Quoted Locally",
+        "glossaryKey": "weekly_rent"
+      },
+      {
+        "label": "4-Min Walk to Surf",
+        "glossaryKey": null
+      },
+      {
+        "label": "Zero On-Site Parking",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Iconic Surf Suburb",
+      "metroPop": "5.5M",
+      "density": "High",
+      "urbanIndex": 90,
+      "globalTwin": "Dawn surfers, coastal cliffs & matcha — global twin to Venice Beach (LA) or Ipanema.",
+      "transitVibe": "Buses to Bondi Junction rail; zero off-street parking, stratospheric demand from UK/Irish expats.",
+      "medianLocalSalary": "A$6,200 / mo"
+    },
+    "realityCheck": "A$4,100/month (~$2,660) with no parking and no A/C—pure Bondi surf-tax in full effect.",
+    "images": []
+  },
+  {
+    "id": "aus-mel-fit",
+    "country": "Australia",
+    "countryCode": "AU",
+    "region": "Oceania & Eurasia",
+    "city": "Melbourne",
+    "neighborhood": "Fitzroy",
+    "currency": "AUD",
+    "actualRent": 2750,
+    "sliderMin": 1200,
+    "sliderMax": 5600,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Warehouse Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 620,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (Lift)",
+      "balcony": true,
+      "facade": "brick_loft"
+    },
+    "tags": [
+      {
+        "label": "A$635/wk Quoted Locally",
+        "glossaryKey": "weekly_rent"
+      },
+      {
+        "label": "Trams on Brunswick St",
+        "glossaryKey": null
+      },
+      {
+        "label": "Coffee & Indie Capital",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Cultural Harbour Metro",
+      "metroPop": "5.3M",
+      "density": "High",
+      "urbanIndex": 91,
+      "globalTwin": "Graffiti laneways, vinyl shops & world's best espresso — Australia's twin to Portland or Berlin.",
+      "transitVibe": "World's largest tram network, flat bike paths, noticeably gentler on the wallet than Sydney.",
+      "medianLocalSalary": "A$5,900 / mo"
+    },
+    "realityCheck": "A$2,750/month (~$1,785) in Melbourne's coolest postcode—a full A$1,000 cheaper than Sydney.",
+    "images": []
+  },
+  {
+    "id": "aus-bne-nf",
+    "country": "Australia",
+    "countryCode": "AU",
+    "region": "Oceania & Eurasia",
+    "city": "Brisbane",
+    "neighborhood": "New Farm",
+    "currency": "AUD",
+    "actualRent": 2850,
+    "sliderMin": 1200,
+    "sliderMax": 5800,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed River Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 820,
+      "beds": 2,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (Brick Block)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "A$660/wk Quoted Locally",
+        "glossaryKey": "weekly_rent"
+      },
+      {
+        "label": "CityCat River Ferry 5 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "Subtropical Sunshine",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Booming Olympic Metro",
+      "metroPop": "2.7M",
+      "density": "Medium-High",
+      "urbanIndex": 83,
+      "globalTwin": "Jacaranda-lined river peninsula & sunny parks — Australia's answer to Austin or San Diego.",
+      "transitVibe": "CityCat ferries + walkable riverwalk; interstate migration ahead of the 2032 Olympics pushed rents up.",
+      "medianLocalSalary": "A$5,600 / mo"
+    },
+    "realityCheck": "Brisbane used to be sleepy and cheap; a New Farm 2-bed now clears A$2,850/month (~A$660/wk).",
+    "images": []
+  },
+  {
+    "id": "aus-per-sub",
+    "country": "Australia",
+    "countryCode": "AU",
+    "region": "Oceania & Eurasia",
+    "city": "Perth",
+    "neighborhood": "Subiaco",
+    "currency": "AUD",
+    "actualRent": 2650,
+    "sliderMin": 1200,
+    "sliderMax": 5400,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Modern",
+      "typeGlossaryKey": null,
+      "areaSqFt": 640,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "4th Floor (Pool + Gym)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "A$610/wk Quoted Locally",
+        "glossaryKey": "weekly_rent"
+      },
+      {
+        "label": "10 Min to Indian Ocean",
+        "glossaryKey": null
+      },
+      {
+        "label": "Train to CBD 6 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Mining & Coastal Metro",
+      "metroPop": "2.3M",
+      "density": "Medium",
+      "urbanIndex": 79,
+      "globalTwin": "Ultra-sunny Indian Ocean city with high mining-sector wages — comparable to San Diego or Calgary.",
+      "transitVibe": "Clean rail line + beaches 10 mins away; <1% vacancy rate drove Australia's fastest rent growth.",
+      "medianLocalSalary": "A$6,000 / mo"
+    },
+    "realityCheck": "Perth's sub-1% vacancy rate pushed a Subiaco 1-bed to A$2,650/month (~A$610/wk).",
+    "images": []
+  },
+  {
+    "id": "nzl-akl-pon",
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "region": "Oceania & Eurasia",
+    "city": "Auckland",
+    "neighborhood": "Ponsonby",
+    "currency": "NZD",
+    "actualRent": 2850,
+    "sliderMin": 1300,
+    "sliderMax": 5800,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Villa Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 630,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "Ground Floor (Courtyard)",
+      "balcony": true,
+      "facade": "victorian_bay"
+    },
+    "tags": [
+      {
+        "label": "NZ$655/wk Quoted Locally",
+        "glossaryKey": "weekly_rent"
+      },
+      {
+        "label": "Walk to Ponsonby Road",
+        "glossaryKey": null
+      },
+      {
+        "label": "4-Week Bond",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Pacific Harbour Metro",
+      "metroPop": "1.7M",
+      "density": "Medium-High",
+      "urbanIndex": 84,
+      "globalTwin": "Timber villas, boutiques & volcanic harbour views — New Zealand's twin to Surry Hills or Seattle.",
+      "transitVibe": "Walkable inner ridge + buses; car still handy for wider beaches and hikes.",
+      "medianLocalSalary": "NZ$5,100 / mo"
+    },
+    "realityCheck": "NZ$2,850/month (~$1,675) in Auckland's premier dining strip—steep against Kiwi local salaries.",
+    "images": []
+  },
+  {
+    "id": "nzl-wlg-ta",
+    "country": "New Zealand",
+    "countryCode": "NZ",
+    "region": "Oceania & Eurasia",
+    "city": "Wellington",
+    "neighborhood": "Te Aro (Waterfront)",
+    "currency": "NZD",
+    "actualRent": 2450,
+    "sliderMin": 1100,
+    "sliderMax": 5000,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Harbour Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 570,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "5th Floor (Double Glazed)",
+      "balcony": false,
+      "facade": "nordic_minimal"
+    },
+    "tags": [
+      {
+        "label": "NZ$565/wk Quoted Locally",
+        "glossaryKey": "weekly_rent"
+      },
+      {
+        "label": "Walkable Coffee Capital",
+        "glossaryKey": null
+      },
+      {
+        "label": "Famously Windy Harbour",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Compact Harbour Capital",
+      "metroPop": "0.44M",
+      "density": "High",
+      "urbanIndex": 85,
+      "globalTwin": "Walkable craft-beer, film & government harbour bowl — comparable to San Francisco meets Edinburgh.",
+      "transitVibe": "Zero commute needed inside the compact waterfront core; pack a windproof jacket.",
+      "medianLocalSalary": "NZ$5,200 / mo"
+    },
+    "realityCheck": "NZ$2,450/month (~$1,440) puts you steps from Wellington's harbour and best flat whites.",
+    "images": []
+  },
+  {
+    "id": "rus-mow-pat",
+    "country": "Russia",
+    "countryCode": "RU",
+    "region": "Oceania & Eurasia",
+    "city": "Moscow",
+    "neighborhood": "Patriarch's Ponds (Patriki)",
+    "currency": "RUB",
+    "actualRent": 185000,
+    "sliderMin": 75000,
+    "sliderMax": 400000,
+    "sliderStep": 5000,
+    "isBoss": true,
+    "specs": {
+      "type": "2-Room (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 660,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "4th Floor (Stalinka)",
+      "balcony": true,
+      "facade": "stalinka"
+    },
+    "tags": [
+      {
+        "label": "Historic Brick Stalinka",
+        "glossaryKey": "stalinka_ru"
+      },
+      {
+        "label": "Meters (Schyotchiki) Extra",
+        "glossaryKey": "communal_ru"
+      },
+      {
+        "label": "Moscow's Poshest Enclave",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Eurasian Alpha Megacity",
+      "metroPop": "17.3M",
+      "density": "Very High",
+      "urbanIndex": 95,
+      "globalTwin": "Boutique restaurants around an aristocratic pond — Moscow's exact twin to Mayfair or West Village.",
+      "transitVibe": "Palatial Moscow Metro + 24/7 delivery economy; ultra-central upscale hub.",
+      "medianLocalSalary": "₽145,000 / mo"
+    },
+    "realityCheck": "₽185,000 (~$1,890/month) for a renovated Stalinka at Patriki—Moscow's undisputed prestige address.",
+    "images": []
+  },
+  {
+    "id": "rus-mow-kha",
+    "country": "Russia",
+    "countryCode": "RU",
+    "region": "Oceania & Eurasia",
+    "city": "Moscow",
+    "neighborhood": "Khamovniki",
+    "currency": "RUB",
+    "actualRent": 125000,
+    "sliderMin": 50000,
+    "sliderMax": 280000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Modern",
+      "typeGlossaryKey": null,
+      "areaSqFt": 560,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "6th Floor (Lift)",
+      "balcony": true,
+      "facade": "stalinka"
+    },
+    "tags": [
+      {
+        "label": "Central Heating Included",
+        "glossaryKey": "communal_ru"
+      },
+      {
+        "label": "Walk to Gorky Park & River",
+        "glossaryKey": null
+      },
+      {
+        "label": "Red Line Metro 5 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Eurasian Alpha Megacity",
+      "metroPop": "17.3M",
+      "density": "Very High",
+      "urbanIndex": 94,
+      "globalTwin": "Green riverside embankments & classic architecture — comparable to Vienna or London's Chelsea.",
+      "transitVibe": "Pristine Metro network, wide pedestrian boulevards, top-rated urban infrastructure.",
+      "medianLocalSalary": "₽145,000 / mo"
+    },
+    "realityCheck": "₽125,000 (~$1,275/month) gets you prime central Khamovniki right by the Moskva River.",
+    "images": []
+  },
+  {
+    "id": "rus-spb-pet",
+    "country": "Russia",
+    "countryCode": "RU",
+    "region": "Oceania & Eurasia",
+    "city": "Saint Petersburg",
+    "neighborhood": "Petrogradsky Side",
+    "currency": "RUB",
+    "actualRent": 72000,
+    "sliderMin": 30000,
+    "sliderMax": 165000,
+    "sliderStep": 2000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Imperial Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 640,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Art Nouveau)",
+      "balcony": false,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "3.4m Imperial Ceilings",
+        "glossaryKey": "stalinka_ru"
+      },
+      {
+        "label": "Meters Extra",
+        "glossaryKey": "communal_ru"
+      },
+      {
+        "label": "Walk to Neva Canals",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Imperial Canal Metropolis",
+      "metroPop": "5.6M",
+      "density": "High",
+      "urbanIndex": 90,
+      "globalTwin": "Grand canals, Art Nouveau palaces & white nights — Europe's northern Venice meets Vienna.",
+      "transitVibe": "Deep historic Metro + walkable canal islands; nearly half the cost of Moscow.",
+      "medianLocalSalary": "₽98,000 / mo"
+    },
+    "realityCheck": "₽72,000 (~$735/month) for 3.4-meter imperial ceilings and canal walks in Saint Petersburg.",
+    "images": []
+  },
+  {
+    "id": "kaz-ala-med",
+    "country": "Kazakhstan",
+    "countryCode": "KZ",
+    "region": "Oceania & Eurasia",
+    "city": "Almaty",
+    "neighborhood": "Medeu / Dostyk Avenue",
+    "currency": "KZT",
+    "actualRent": 420000,
+    "sliderMin": 160000,
+    "sliderMax": 950000,
+    "sliderStep": 10000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Mountain View",
+      "typeGlossaryKey": null,
+      "areaSqFt": 630,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "7th Floor (Lift)",
+      "balcony": true,
+      "facade": "alpine_modern"
+    },
+    "tags": [
+      {
+        "label": "Tian Shan Snow Peaks View",
+        "glossaryKey": null
+      },
+      {
+        "label": "20 Min to Shymbulak Ski",
+        "glossaryKey": null
+      },
+      {
+        "label": "Communal Meters Extra",
+        "glossaryKey": "communal_ru"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Central Asia Economic Hub",
+      "metroPop": "2.2M",
+      "density": "Medium-High",
+      "urbanIndex": 83,
+      "globalTwin": "Tree-lined avenues framed by 4,000m snowy peaks — Central Asia's twin to Denver or Santiago.",
+      "transitVibe": "Compact Metro + abundant cafes and fintech startups; major regional influx lifted rents.",
+      "medianLocalSalary": "₸460,000 / mo"
+    },
+    "realityCheck": "₸420,000 (~$850/month) to sip coffee staring straight at 4,000-meter Tian Shan mountain peaks.",
+    "images": []
+  },
+  {
+    "id": "geo-tbs-ver",
+    "country": "Georgia",
+    "countryCode": "GE",
+    "region": "Oceania & Eurasia",
+    "city": "Tbilisi",
+    "neighborhood": "Vera / Vake",
+    "currency": "GEL",
+    "actualRent": 2300,
+    "sliderMin": 900,
+    "sliderMax": 5200,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Renovated",
+      "typeGlossaryKey": null,
+      "areaSqFt": 670,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Carved Balcony)",
+      "balcony": true,
+      "facade": "heritage_deco"
+    },
+    "tags": [
+      {
+        "label": "1st + Last Month Upfront",
+        "glossaryKey": null
+      },
+      {
+        "label": "Wine Bars & Creative Studios",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Rustaveli Metro",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Caucasus Crossroads Hub",
+      "metroPop": "1.3M",
+      "density": "Medium-High",
+      "urbanIndex": 81,
+      "globalTwin": "Carved wooden balconies, natural wine & mountains — comparable to Lisbon 8 years ago.",
+      "transitVibe": "Walkable historic hills, Metro + cheap cabs, hugely popular with European & remote tech workers.",
+      "medianLocalSalary": "₾2,200 / mo"
+    },
+    "realityCheck": "₾2,300 (~$835/month) for a designer balcony flat in Vera—down slightly from its 2023 boom peak.",
+    "images": []
+  }
+]

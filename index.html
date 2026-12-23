@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rent or Delulu — Daily Global Real Estate Price Guesser</title>
+    <meta name="description" content="Can you guess real monthly rents across Mumbai, London, NYC, Tokyo, São Paulo, Cape Town & 40+ countries? Play the daily 5-round global housing challenge." />
+    <meta property="og:title" content="Rent or Delulu — Daily Global Real Estate Guesser" />
+    <meta property="og:description" content="5 global apartments every day. Guess the real monthly rent from Bandra to Brooklyn to Shibuya — and find out if you're a Certified Broker or Full Delulu." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#F6F4EF" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('rod_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-paper-bg text-paper-ink dark:bg-studio-bg dark:text-studio-ink antialiased selection:bg-accent-day/20 dark:selection:bg-accent-night/30">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

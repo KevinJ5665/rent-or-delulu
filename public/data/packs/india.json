@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "ind-mum-bandra",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Mumbai",
+    "neighborhood": "Bandra West (Pali Hill Edge)",
+    "currency": "INR",
+    "actualRent": 95000,
+    "sliderMin": 25000,
+    "sliderMax": 220000,
+    "sliderStep": 2500,
+    "isBoss": true,
+    "specs": {
+      "type": "1BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 520,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Semi-Furnished",
+      "floor": "3rd Floor (No Lift)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "6-Month Security Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "1-Month Brokerage",
+        "glossaryKey": "brokerage_india"
+      },
+      {
+        "label": "Walk to Carter Road",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Megacity Core",
+      "metroPop": "21.3M",
+      "density": "Ultra-High",
+      "urbanIndex": 97,
+      "globalTwin": "Comparable to Notting Hill (London) or West Village (NYC) — celebrity, cafe & sea-breeze enclave.",
+      "transitVibe": "Walkable leafy bylanes, intense auto-rickshaw & suburban rail demand, near-zero rental vacancy.",
+      "medianLocalSalary": "₹1,10,000 / mo"
+    },
+    "realityCheck": "In Bandra West, you pay ₹95k/month for the pin code and sea breeze—not the 520 sq ft.",
+    "images": []
+  },
+  {
+    "id": "ind-mum-lp",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Mumbai",
+    "neighborhood": "Lower Parel (High-Rise Tower)",
+    "currency": "INR",
+    "actualRent": 165000,
+    "sliderMin": 50000,
+    "sliderMax": 320000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 980,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "34th Floor (Skyline View)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "6-Month Security Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Carpet Area 760 sq ft",
+        "glossaryKey": "carpet_area"
+      },
+      {
+        "label": "Clubhouse & Pool",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Financial Core",
+      "metroPop": "21.3M",
+      "density": "Ultra-High",
+      "urbanIndex": 98,
+      "globalTwin": "Comparable to Canary Wharf (London) or Midtown Manhattan — corporate mill-land turned glass towers.",
+      "transitVibe": "Walk to corporate offices & Palladium Mall; clogged peak-hour roads, Aqua Line Metro nearby.",
+      "medianLocalSalary": "₹1,25,000 / mo"
+    },
+    "realityCheck": "Lower Parel trades 45 minutes of commute time for ₹1.65 Lakh/month and a 34th-floor monsoon view.",
+    "images": []
+  },
+  {
+    "id": "ind-mum-powai",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Mumbai",
+    "neighborhood": "Hiranandani Gardens, Powai",
+    "currency": "INR",
+    "actualRent": 82000,
+    "sliderMin": 25000,
+    "sliderMax": 180000,
+    "sliderStep": 2000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 940,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "14th Floor (Lift)",
+      "balcony": true,
+      "facade": "neoclassical_tower"
+    },
+    "tags": [
+      {
+        "label": "Strict Society Rules",
+        "glossaryKey": "society_rules"
+      },
+      {
+        "label": "1-Month Brokerage",
+        "glossaryKey": "brokerage_india"
+      },
+      {
+        "label": "Lakefront Township",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Planned Tech Suburb",
+      "metroPop": "21.3M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "Feels like a manicured European-style gated enclave dropped inside Mumbai — similar to Marina Bay suburbs.",
+      "transitVibe": "Walkable township sidewalks, corporate tech parks next door, reliant on JVLR road & upcoming metro.",
+      "medianLocalSalary": "₹1,05,000 / mo"
+    },
+    "realityCheck": "Powai's neoclassical arches and clean footpaths charge a neat ₹82k/month bubble premium.",
+    "images": []
+  },
+  {
+    "id": "ind-mum-andheri",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Mumbai",
+    "neighborhood": "Andheri West (Versova)",
+    "currency": "INR",
+    "actualRent": 54000,
+    "sliderMin": 15000,
+    "sliderMax": 130000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "1BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 480,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "5th Floor (Lift)",
+      "balcony": false,
+      "facade": "urban_midrise"
+    },
+    "tags": [
+      {
+        "label": "Bachelor-Friendly",
+        "glossaryKey": "society_rules"
+      },
+      {
+        "label": "5 Min to Versova Metro",
+        "glossaryKey": null
+      },
+      {
+        "label": "1-Month Brokerage",
+        "glossaryKey": "brokerage_india"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Media & Creative Suburb",
+      "metroPop": "21.3M",
+      "density": "Ultra-High",
+      "urbanIndex": 93,
+      "globalTwin": "Bollywood writers, indie creators & cafes — similar energy to Silver Lake (LA) or Hackney (London).",
+      "transitVibe": "Direct Metro Line 1 access, bustling late-night food lanes, intense monsoon traffic bottlenecks.",
+      "medianLocalSalary": "₹90,000 / mo"
+    },
+    "realityCheck": "At ₹54k for a Versova 1BHK, half your neighbors are auditioning for Netflix or editing reels.",
+    "images": []
+  },
+  {
+    "id": "ind-mum-mulund",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Mumbai",
+    "neighborhood": "Mulund West (LBS Marg)",
+    "currency": "INR",
+    "actualRent": 42000,
+    "sliderMin": 15000,
+    "sliderMax": 100000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 760,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "11th Floor (Gated)",
+      "balcony": true,
+      "facade": "urban_midrise"
+    },
+    "tags": [
+      {
+        "label": "3-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Family Preferred",
+        "glossaryKey": "society_rules"
+      },
+      {
+        "label": "Sanjay Gandhi Park Edge",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Outer Metro Suburb",
+      "metroPop": "21.3M",
+      "density": "High",
+      "urbanIndex": 82,
+      "globalTwin": "Leafy, family-first residential suburb — like Richmond (London) or Queens (NYC) in Mumbai context.",
+      "transitVibe": "Central Railway suburban line + Eastern Express Highway + upcoming Metro Line 4 access.",
+      "medianLocalSalary": "₹85,000 / mo"
+    },
+    "realityCheck": "Mulund gives you actual bedrooms, trees, and sanity for half the price of Bandra.",
+    "images": []
+  },
+  {
+    "id": "ind-mum-colaba",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Mumbai",
+    "neighborhood": "Colaba (Art Deco Walk-Up)",
+    "currency": "INR",
+    "actualRent": 125000,
+    "sliderMin": 40000,
+    "sliderMax": 260000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 850,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (Heritage)",
+      "balcony": true,
+      "facade": "heritage_deco"
+    },
+    "tags": [
+      {
+        "label": "Heritage Sea-Facing Lane",
+        "glossaryKey": null
+      },
+      {
+        "label": "6-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "High 12ft Ceilings",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Historic CBD",
+      "metroPop": "21.3M",
+      "density": "Very High",
+      "urbanIndex": 95,
+      "globalTwin": "South Mumbai heritage elegance — akin to Belgravia (London) or Beacon Hill (Boston).",
+      "transitVibe": "Walkable Victorian promenades, Aqua Line Metro, quietest leafy streets in the city.",
+      "medianLocalSalary": "₹1,20,000 / mo"
+    },
+    "realityCheck": "Old-money mosaic floors and 12-foot ceilings in Colaba still command ₹1.25 Lakh unfurnished.",
+    "images": []
+  },
+  {
+    "id": "ind-mum-rk",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Mumbai",
+    "neighborhood": "Dadar West (Shivaji Park)",
+    "currency": "INR",
+    "actualRent": 33000,
+    "sliderMin": 10000,
+    "sliderMax": 80000,
+    "sliderStep": 1000,
+    "isBoss": true,
+    "specs": {
+      "type": "1RK",
+      "typeGlossaryKey": "rk",
+      "areaSqFt": 265,
+      "beds": 0,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "4th Floor (No Lift)",
+      "balcony": false,
+      "facade": "micro_studio"
+    },
+    "tags": [
+      {
+        "label": "Compact 1RK Layout",
+        "glossaryKey": "rk"
+      },
+      {
+        "label": "Veg / Family Preferred",
+        "glossaryKey": "society_rules"
+      },
+      {
+        "label": "Walk to Dadar Station",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Central Cultural Core",
+      "metroPop": "21.3M",
+      "density": "Ultra-High",
+      "urbanIndex": 94,
+      "globalTwin": "Historic cultural heart of Mumbai — central hub connecting both major rail lines.",
+      "transitVibe": "Unbeatable rail connectivity to South Mumbai and suburbs; ultra-dense neighborhood.",
+      "medianLocalSalary": "₹85,000 / mo"
+    },
+    "realityCheck": "265 sq ft with no lift for ₹33k/month—classic Mumbai geometry where the bed touches the kitchen.",
+    "images": []
+  },
+  {
+    "id": "ind-blr-indira",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Bengaluru",
+    "neighborhood": "Indiranagar (100ft Rd Side Lane)",
+    "currency": "INR",
+    "actualRent": 58000,
+    "sliderMin": 18000,
+    "sliderMax": 130000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1150,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "2nd Floor (Standalone)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "10-Month Deposit Asked",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Walk to Purple Line Metro",
+        "glossaryKey": null
+      },
+      {
+        "label": "1-Month Painting Deduction",
+        "glossaryKey": "high_deposit_india"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Tech & Lifestyle Hub",
+      "metroPop": "13.6M",
+      "density": "High",
+      "urbanIndex": 90,
+      "globalTwin": "Craft breweries, startups & tree-lined streets — Bengaluru's answer to Shoreditch or Williamsburg.",
+      "transitVibe": "Purple Line Metro + walkability to cafes, surrounded by gridlocked arterial roads at rush hour.",
+      "medianLocalSalary": "₹1,15,000 / mo"
+    },
+    "realityCheck": "The ₹58k rent is manageable; it's the ₹5.8 Lakh upfront security deposit that causes chest pain.",
+    "images": []
+  },
+  {
+    "id": "ind-blr-kora",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Bengaluru",
+    "neighborhood": "Koramangala 4th Block",
+    "currency": "INR",
+    "actualRent": 36000,
+    "sliderMin": 12000,
+    "sliderMax": 85000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "1BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 620,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "3rd Floor (Lift + Power Backup)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "6-Month Security Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Startup Founder Belt",
+        "glossaryKey": null
+      },
+      {
+        "label": "No Brokerage (Direct Owner)",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Startup Core",
+      "metroPop": "13.6M",
+      "density": "High",
+      "urbanIndex": 89,
+      "globalTwin": "India's Silicon Valley startup cradle — comparable to Mission District (SF) for founder density.",
+      "transitVibe": "Zero metro station directly inside yet; heavy Uber/auto reliance, walkable cafes and gyms.",
+      "medianLocalSalary": "₹1,10,000 / mo"
+    },
+    "realityCheck": "Every second café table here is pitching an AI seed round—hence ₹36k for a furnished 1BHK.",
+    "images": []
+  },
+  {
+    "id": "ind-blr-wf",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Bengaluru",
+    "neighborhood": "Whitefield (Gated Tech Township)",
+    "currency": "INR",
+    "actualRent": 48000,
+    "sliderMin": 16000,
+    "sliderMax": 110000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "3BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1580,
+      "beds": 3,
+      "baths": 3,
+      "furnishing": "Semi-Furnished",
+      "floor": "9th Floor (Pool + Gym)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "8-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "₹6,500/mo Maintenance Extra",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "10 Min to ITPL Metro",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "IT Corridor Suburb",
+      "metroPop": "13.6M",
+      "density": "Medium-High",
+      "urbanIndex": 78,
+      "globalTwin": "Sprawling corporate-campus suburb — similar to Silicon Valley's Sunnyvale or Redmond (Seattle).",
+      "transitVibe": "Purple Line Metro eased the pain, though tanker water shortages hit headlines every summer.",
+      "medianLocalSalary": "₹1,20,000 / mo"
+    },
+    "realityCheck": "Massive 1,580 sq ft 3BHK for ₹48k—until you factor in society maintenance and Silk Board PTSD.",
+    "images": []
+  },
+  {
+    "id": "ind-blr-hsr",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Bengaluru",
+    "neighborhood": "HSR Layout Sector 2",
+    "currency": "INR",
+    "actualRent": 45000,
+    "sliderMin": 15000,
+    "sliderMax": 105000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1100,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "2nd Floor (Lift)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "6-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Wide Planned Roads",
+        "glossaryKey": null
+      },
+      {
+        "label": "100% Power Backup",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Planned Startup Grid",
+      "metroPop": "13.6M",
+      "density": "Medium-High",
+      "urbanIndex": 83,
+      "globalTwin": "Grid-planned startup & SaaS neighborhood — like Austin's East Side meets leafy residential parks.",
+      "transitVibe": "Planned wide sectors, easy access to Outer Ring Road tech parks, reliant on cabs/two-wheelers.",
+      "medianLocalSalary": "₹1,15,000 / mo"
+    },
+    "realityCheck": "HSR is where Koramangala founders graduate once they want wide roads and quiet balconies.",
+    "images": []
+  },
+  {
+    "id": "ind-del-hk",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "New Delhi",
+    "neighborhood": "Hauz Khas Enclave",
+    "currency": "INR",
+    "actualRent": 65000,
+    "sliderMin": 20000,
+    "sliderMax": 150000,
+    "sliderStep": 2500,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1100,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "Top Floor Barsati",
+      "balcony": true,
+      "facade": "heritage_terrace"
+    },
+    "tags": [
+      {
+        "label": "Private Terrace Barsati",
+        "glossaryKey": "barsati_delhi"
+      },
+      {
+        "label": "2-Month Deposit Only",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Walk to Deer Park",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Affluent South Delhi",
+      "metroPop": "32.9M",
+      "density": "High",
+      "urbanIndex": 92,
+      "globalTwin": "Green, artsy, upscale South Delhi — comparable to Hampstead (London) or Greenwich Village.",
+      "transitVibe": "Yellow & Magenta Line Metro access, leafy gated lanes, intense summer heat & winter smog.",
+      "medianLocalSalary": "₹95,000 / mo"
+    },
+    "realityCheck": "Unlike Mumbai or Bengaluru, Delhi only asks for a 2-month deposit—so ₹65k feels almost humane.",
+    "images": []
+  },
+  {
+    "id": "ind-del-defcol",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "New Delhi",
+    "neighborhood": "Defence Colony",
+    "currency": "INR",
+    "actualRent": 135000,
+    "sliderMin": 45000,
+    "sliderMax": 280000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "3BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1950,
+      "beds": 3,
+      "baths": 3,
+      "furnishing": "Semi-Furnished",
+      "floor": "2nd Floor (Builder Floor)",
+      "balcony": true,
+      "facade": "heritage_terrace"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Dedicated Stilt Parking",
+        "glossaryKey": null
+      },
+      {
+        "label": "Prime South Delhi",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Prime Residential Core",
+      "metroPop": "32.9M",
+      "density": "High",
+      "urbanIndex": 93,
+      "globalTwin": "Prestigious low-rise diplomatic & affluent zone — similar to Chelsea (London) or Upper East Side.",
+      "transitVibe": "Central South Delhi location, easy Lajpat Nagar metro access, buzzing upscale market square.",
+      "medianLocalSalary": "₹1,10,000 / mo"
+    },
+    "realityCheck": "Nearly 2,000 sq ft in Defence Colony costs ₹1.35L/month—and every floor has its own lift.",
+    "images": []
+  },
+  {
+    "id": "ind-ggn-dlf",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Gurugram",
+    "neighborhood": "Golf Course Road (DLF Phase 5)",
+    "currency": "INR",
+    "actualRent": 145000,
+    "sliderMin": 45000,
+    "sliderMax": 320000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "3BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 2250,
+      "beds": 3,
+      "baths": 4,
+      "furnishing": "Fully Furnished",
+      "floor": "19th Floor (Gated Condo)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Private Concierge + Pool",
+        "glossaryKey": null
+      },
+      {
+        "label": "100% DG Backup",
+        "glossaryKey": "load_shedding"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Corporate Satellite City",
+      "metroPop": "32.9M",
+      "density": "Medium-High",
+      "urbanIndex": 85,
+      "globalTwin": "Gleaming private-city skyscrapers & malls — India's closest twin to Dubai Marina or Dallas Uptown.",
+      "transitVibe": "Car-first expressway corridor + Rapid Metro; ultra-modern compounds surrounded by dust & construction.",
+      "medianLocalSalary": "₹1,25,000 / mo"
+    },
+    "realityCheck": "Gurugram condos look like Singapore inside the gates—and charge ₹1.45L/month for the illusion.",
+    "images": []
+  },
+  {
+    "id": "ind-noi-150",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Noida",
+    "neighborhood": "Sector 150 (Expressway)",
+    "currency": "INR",
+    "actualRent": 34000,
+    "sliderMin": 12000,
+    "sliderMax": 80000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "3BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1620,
+      "beds": 3,
+      "baths": 3,
+      "furnishing": "Semi-Furnished",
+      "floor": "12th Floor (Sports Township)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "80% Green Township",
+        "glossaryKey": null
+      },
+      {
+        "label": "Expressway Access",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Outer NCR Planned Hub",
+      "metroPop": "32.9M",
+      "density": "Medium",
+      "urbanIndex": 72,
+      "globalTwin": "Master-planned suburban high-rises — similar to outer suburban towers in Kuala Lumpur or Plano (TX).",
+      "transitVibe": "Fast Noida-Greater Noida Expressway by car, Aqua Line Metro nearby, quieter outer-ring feel.",
+      "medianLocalSalary": "₹80,000 / mo"
+    },
+    "realityCheck": "₹34k gets you 1,620 sq ft and a golf course view in Noida—less than a tiny box in Bandra.",
+    "images": []
+  },
+  {
+    "id": "ind-pun-kp",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Pune",
+    "neighborhood": "Koregaon Park (Lane 6)",
+    "currency": "INR",
+    "actualRent": 52000,
+    "sliderMin": 15000,
+    "sliderMax": 120000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1080,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "3rd Floor (Lift)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "3-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "1-Month Brokerage",
+        "glossaryKey": "brokerage_india"
+      },
+      {
+        "label": "Tree-Canopy Lane",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Tier-1.5 Lifestyle Core",
+      "metroPop": "7.1M",
+      "density": "Medium-High",
+      "urbanIndex": 84,
+      "globalTwin": "Banyan-shaded cafes, expats & boutiques — Pune's mini-version of Indiranagar or Ubud-meets-city.",
+      "transitVibe": "Pleasant walkable lanes, short drive to Kalyani Nagar & airport, pleasant climate most of the year.",
+      "medianLocalSalary": "₹85,000 / mo"
+    },
+    "realityCheck": "Koregaon Park delivers leafy luxury and 1,080 sq ft for ₹52k—half of Mumbai's going rate.",
+    "images": []
+  },
+  {
+    "id": "ind-pun-baner",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Pune",
+    "neighborhood": "Baner High Street",
+    "currency": "INR",
+    "actualRent": 31000,
+    "sliderMin": 10000,
+    "sliderMax": 75000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 960,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "8th Floor (Gated)",
+      "balcony": true,
+      "facade": "urban_midrise"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Close to Hinjewadi IT Park",
+        "glossaryKey": null
+      },
+      {
+        "label": "Covered Parking",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "IT Suburb Corridor",
+      "metroPop": "7.1M",
+      "density": "Medium",
+      "urbanIndex": 76,
+      "globalTwin": "Modern young-professional high-rise belt — comparable to Austin's Domain or outer Bengaluru.",
+      "transitVibe": "Car/scooter dominated with upcoming metro line; packed with breweries and gyms.",
+      "medianLocalSalary": "₹80,000 / mo"
+    },
+    "realityCheck": "Baner's ₹31k 2BHK is why thousands of Mumbai techies silently consider switching jobs to Pune.",
+    "images": []
+  },
+  {
+    "id": "ind-hyd-jh",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Hyderabad",
+    "neighborhood": "Jubilee Hills (Road No. 36)",
+    "currency": "INR",
+    "actualRent": 75000,
+    "sliderMin": 22000,
+    "sliderMax": 175000,
+    "sliderStep": 2500,
+    "isBoss": false,
+    "specs": {
+      "type": "3BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 2100,
+      "beds": 3,
+      "baths": 3,
+      "furnishing": "Semi-Furnished",
+      "floor": "4th Floor (Boutique Block)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Tollywood & Tech Elite",
+        "glossaryKey": null
+      },
+      {
+        "label": "Two Car Parks",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Upscale Metro Core",
+      "metroPop": "10.8M",
+      "density": "Medium-High",
+      "urbanIndex": 85,
+      "globalTwin": "Hilly, upscale bungalow & boutique flat enclave — comparable to Beverly Hills lite or Bandra Pali Hill.",
+      "transitVibe": "Wide arterial roads, Blue Line Metro nearby, quick commute to HITEC City.",
+      "medianLocalSalary": "₹95,000 / mo"
+    },
+    "realityCheck": "2,100 sq ft in Hyderabad's poshest zip code for ₹75k—Mumbai residents are weeping right now.",
+    "images": []
+  },
+  {
+    "id": "ind-hyd-gach",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Hyderabad",
+    "neighborhood": "Gachibowli (Financial District)",
+    "currency": "INR",
+    "actualRent": 42000,
+    "sliderMin": 14000,
+    "sliderMax": 95000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1320,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "18th Floor (High-Rise)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Walk to Big Tech Campuses",
+        "glossaryKey": null
+      },
+      {
+        "label": "Clubhouse Included",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Tech Hub",
+      "metroPop": "10.8M",
+      "density": "Medium-High",
+      "urbanIndex": 82,
+      "globalTwin": "Wide-highway tech campus city — comparable to Silicon Valley's Santa Clara or Cyberjaya.",
+      "transitVibe": "Modern flyovers and Outer Ring Road; spacious gated towers with smooth road infrastructure.",
+      "medianLocalSalary": "₹1,05,000 / mo"
+    },
+    "realityCheck": "Hyderabad's secret weapon: a sleek 18th-floor furnished 2BHK near Google/Amazon for ₹42k.",
+    "images": []
+  },
+  {
+    "id": "ind-chn-adyar",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Chennai",
+    "neighborhood": "Adyar (Gandhi Nagar)",
+    "currency": "INR",
+    "actualRent": 44000,
+    "sliderMin": 15000,
+    "sliderMax": 100000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1180,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "2nd Floor (Lift)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "6-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Quiet Leafy Colony",
+        "glossaryKey": null
+      },
+      {
+        "label": "10 Min to Besant Nagar Beach",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Established Coastal Core",
+      "metroPop": "11.9M",
+      "density": "High",
+      "urbanIndex": 84,
+      "globalTwin": "Old-school, cultured coastal neighborhood — similar to leafy residential suburbs of Sydney or San Diego.",
+      "transitVibe": "Calm avenues, strong bus & MRTS rail links, humid coastal climate near Marina & Elliot's Beach.",
+      "medianLocalSalary": "₹80,000 / mo"
+    },
+    "realityCheck": "Adyar gives you beach proximity and 1,180 sq ft for ₹44k—just keep the AC running 10 months a year.",
+    "images": []
+  },
+  {
+    "id": "ind-chn-omr",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Chennai",
+    "neighborhood": "OMR (Thoraipakkam)",
+    "currency": "INR",
+    "actualRent": 26000,
+    "sliderMin": 8000,
+    "sliderMax": 65000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1050,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "6th Floor (Gated)",
+      "balcony": true,
+      "facade": "urban_midrise"
+    },
+    "tags": [
+      {
+        "label": "5-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "IT Expressway Corridor",
+        "glossaryKey": null
+      },
+      {
+        "label": "Power Backup",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "IT Suburb Corridor",
+      "metroPop": "11.9M",
+      "density": "Medium",
+      "urbanIndex": 75,
+      "globalTwin": "Linear IT corridor built along a highway — comparable to Bengaluru's Electronic City.",
+      "transitVibe": "Heavy tech-park commuter corridor, under-construction Metro Phase 2, close to East Coast beaches.",
+      "medianLocalSalary": "₹75,000 / mo"
+    },
+    "realityCheck": "₹26k for a gated 2BHK on Chennai's IT corridor—one of India's best salary-to-rent ratios.",
+    "images": []
+  },
+  {
+    "id": "ind-kol-park",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Kolkata",
+    "neighborhood": "Park Street / Camac Street",
+    "currency": "INR",
+    "actualRent": 48000,
+    "sliderMin": 15000,
+    "sliderMax": 110000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1250,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Furnished",
+      "floor": "4th Floor (Lift)",
+      "balcony": true,
+      "facade": "heritage_deco"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Walk to Iconic Cafes",
+        "glossaryKey": null
+      },
+      {
+        "label": "Central Metro Access",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Historic Cultural Core",
+      "metroPop": "15.3M",
+      "density": "Very High",
+      "urbanIndex": 87,
+      "globalTwin": "Colonial-era boulevards, jazz clubs & bakeries — India's closest feel to old-world Lisbon or Buenos Aires.",
+      "transitVibe": "North-South Metro spine, trams/taxis, walkable heritage downtown with low living costs.",
+      "medianLocalSalary": "₹62,000 / mo"
+    },
+    "realityCheck": "In the literal center of Kolkata's most famous boulevard, 1,250 sq ft still rents for just ₹48k.",
+    "images": []
+  },
+  {
+    "id": "ind-kol-salt",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Kolkata",
+    "neighborhood": "Salt Lake (Sector II)",
+    "currency": "INR",
+    "actualRent": 24000,
+    "sliderMin": 8000,
+    "sliderMax": 60000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 980,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Unfurnished",
+      "floor": "1st Floor (Independent)",
+      "balcony": true,
+      "facade": "urban_midrise"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "10 Min to Sector V IT Hub",
+        "glossaryKey": null
+      },
+      {
+        "label": "Green Planned Blocks",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Planned Metro Suburb",
+      "metroPop": "15.3M",
+      "density": "Medium",
+      "urbanIndex": 77,
+      "globalTwin": "Quiet grid-planned blocks with parks — comparable to suburban Warsaw or Chandigarh sectors.",
+      "transitVibe": "East-West Metro connects directly under the Hooghly River; peaceful tree-lined residential blocks.",
+      "medianLocalSalary": "₹58,000 / mo"
+    },
+    "realityCheck": "₹24k for a quiet 2BHK next to Kolkata's IT hub—roughly the cost of a parking spot in Manhattan.",
+    "images": []
+  },
+  {
+    "id": "ind-koc-panam",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Kochi",
+    "neighborhood": "Panampilly Nagar",
+    "currency": "INR",
+    "actualRent": 32000,
+    "sliderMin": 10000,
+    "sliderMax": 75000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1180,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "5th Floor (Lift)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "3-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Boutique Cafe Avenue",
+        "glossaryKey": null
+      },
+      {
+        "label": "15 Min to Marine Drive",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Tier-2 Coastal Hub",
+      "metroPop": "2.4M",
+      "density": "Medium",
+      "urbanIndex": 74,
+      "globalTwin": "Tree-lined boutique & cafe avenue — Kerala's answer to Koregaon Park or Penang's George Town.",
+      "transitVibe": "Kochi Metro + Water Metro ferries, lush tropical greenery, fast-growing IT & remote-work hub.",
+      "medianLocalSalary": "₹55,000 / mo"
+    },
+    "realityCheck": "Furnished 1,180 sq ft on Kochi's trendiest avenue for ₹32k—remote workers are quietly moving here.",
+    "images": []
+  },
+  {
+    "id": "ind-goa-assa",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Goa",
+    "neighborhood": "Assagao (North Goa)",
+    "currency": "INR",
+    "actualRent": 78000,
+    "sliderMin": 25000,
+    "sliderMax": 180000,
+    "sliderStep": 2500,
+    "isBoss": true,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1350,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "Boutique Villa Complex",
+      "balcony": true,
+      "facade": "tropical_villa"
+    },
+    "tags": [
+      {
+        "label": "11-Month Lease Only",
+        "glossaryKey": null
+      },
+      {
+        "label": "Shared Plunge Pool",
+        "glossaryKey": null
+      },
+      {
+        "label": "12 Min to Vagator Beach",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Boutique Lifestyle Village",
+      "metroPop": "1.6M",
+      "density": "Low-Medium",
+      "urbanIndex": 62,
+      "globalTwin": "India's Canggu (Bali) or Tulum (Mexico) — boutique restaurants, Portuguese villas & Mumbai weekenders.",
+      "transitVibe": "Scooter or car mandatory; zero public metro; prices spiked 2.5× since the remote-work boom.",
+      "medianLocalSalary": "₹60,000 / mo"
+    },
+    "realityCheck": "Assagao went from sleepy village to ₹78k/month sourdough-and-matcha paradise in five years flat.",
+    "images": []
+  },
+  {
+    "id": "ind-jai-csch",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Jaipur",
+    "neighborhood": "C-Scheme",
+    "currency": "INR",
+    "actualRent": 29000,
+    "sliderMin": 10000,
+    "sliderMax": 70000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1200,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "3rd Floor (Lift)",
+      "balcony": true,
+      "facade": "heritage_terrace"
+    },
+    "tags": [
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Prime Central Jaipur",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Cafes & Parks",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Tier-2 State Capital",
+      "metroPop": "4.3M",
+      "density": "Medium",
+      "urbanIndex": 73,
+      "globalTwin": "Jaipur's poshest central residential & cafe district — comparable to Seville or Austin's Hyde Park.",
+      "transitVibe": "Wide boulevards, easy car/cab mobility, historic Pink City just 10 minutes away.",
+      "medianLocalSalary": "₹52,000 / mo"
+    },
+    "realityCheck": "₹29k puts you in the dead center of Jaipur's wealthiest neighborhood with 1,200 sq ft to spare.",
+    "images": []
+  },
+  {
+    "id": "ind-chd-sec",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Chandigarh",
+    "neighborhood": "Sector 15 / 16 Belt",
+    "currency": "INR",
+    "actualRent": 35000,
+    "sliderMin": 12000,
+    "sliderMax": 80000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1300,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "1st Floor (Kothi Portion)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "Le Corbusier Planned Grid",
+        "glossaryKey": null
+      },
+      {
+        "label": "1-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Huge Front Lawn",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Planned Tier-2 City",
+      "metroPop": "1.3M",
+      "density": "Medium",
+      "urbanIndex": 79,
+      "globalTwin": "Iconic modernist planned grid city — similar feel to Canberra (Australia) or Brasilia (Brazil).",
+      "transitVibe": "Broad tree-lined boulevards, cycling tracks, zero metro needed, cleanest urban planning in India.",
+      "medianLocalSalary": "₹65,000 / mo"
+    },
+    "realityCheck": "An independent floor in Le Corbusier's cleanest Indian city for ₹35k—plus parking for two SUVs.",
+    "images": []
+  },
+  {
+    "id": "ind-navi-vashi",
+    "country": "India",
+    "countryCode": "IN",
+    "region": "South Asia",
+    "city": "Navi Mumbai",
+    "neighborhood": "Seawoods / Palm Beach Road",
+    "currency": "INR",
+    "actualRent": 46000,
+    "sliderMin": 15000,
+    "sliderMax": 105000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2BHK",
+      "typeGlossaryKey": "bhk",
+      "areaSqFt": 1020,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "16th Floor (Creek View)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "3-Month Deposit",
+        "glossaryKey": "high_deposit_india"
+      },
+      {
+        "label": "Planned Wide Roads",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Seawoods Mall",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Planned Satellite Metro",
+      "metroPop": "21.3M",
+      "density": "Medium-High",
+      "urbanIndex": 81,
+      "globalTwin": "Planned waterfront satellite city across the bay — like Jersey City across from Manhattan.",
+      "transitVibe": "Harbour Line rail + Atal Setu sea bridge to South Mumbai; wide sidewalks and flamingo wetlands.",
+      "medianLocalSalary": "₹85,000 / mo"
+    },
+    "realityCheck": "Cross the creek and ₹46k buys wide roads, a creek view, and twice the square footage of Mumbai.",
+    "images": []
+  }
+]

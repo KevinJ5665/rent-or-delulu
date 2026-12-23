@@ -1,0 +1,410 @@
+{
+  "version": "1.0.0",
+  "launchDate": "2026-12-23",
+  "totalListings": 130,
+  "totalCountries": 52,
+  "packs": [
+    {
+      "key": "india",
+      "label": "India & South Asia",
+      "file": "/data/packs/india.json",
+      "count": 28
+    },
+    {
+      "key": "americas",
+      "label": "Americas",
+      "file": "/data/packs/americas.json",
+      "count": 26
+    },
+    {
+      "key": "europe_uk",
+      "label": "Europe & UK",
+      "file": "/data/packs/europe_uk.json",
+      "count": 28
+    },
+    {
+      "key": "asia_mideast",
+      "label": "Asia & Middle East",
+      "file": "/data/packs/asia_mideast.json",
+      "count": 24
+    },
+    {
+      "key": "africa",
+      "label": "Africa",
+      "file": "/data/packs/africa.json",
+      "count": 12
+    },
+    {
+      "key": "oceania_eurasia",
+      "label": "Oceania & Eurasia",
+      "file": "/data/packs/oceania_eurasia.json",
+      "count": 12
+    }
+  ],
+  "countries": [
+    {
+      "country": "India",
+      "countryCode": "IN",
+      "region": "South Asia",
+      "pack": "india",
+      "count": 28
+    },
+    {
+      "country": "United States",
+      "countryCode": "US",
+      "region": "Americas",
+      "pack": "americas",
+      "count": 12
+    },
+    {
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 7
+    },
+    {
+      "country": "Australia",
+      "countryCode": "AU",
+      "region": "Oceania & Eurasia",
+      "pack": "oceania_eurasia",
+      "count": 5
+    },
+    {
+      "country": "Canada",
+      "countryCode": "CA",
+      "region": "Americas",
+      "pack": "americas",
+      "count": 4
+    },
+    {
+      "country": "Japan",
+      "countryCode": "JP",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 4
+    },
+    {
+      "country": "Brazil",
+      "countryCode": "BR",
+      "region": "Americas",
+      "pack": "americas",
+      "count": 3
+    },
+    {
+      "country": "Mexico",
+      "countryCode": "MX",
+      "region": "Americas",
+      "pack": "americas",
+      "count": 3
+    },
+    {
+      "country": "Russia",
+      "countryCode": "RU",
+      "region": "Oceania & Eurasia",
+      "pack": "oceania_eurasia",
+      "count": 3
+    },
+    {
+      "country": "Singapore",
+      "countryCode": "SG",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 3
+    },
+    {
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "region": "Africa",
+      "pack": "africa",
+      "count": 3
+    },
+    {
+      "country": "UAE",
+      "countryCode": "AE",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 3
+    },
+    {
+      "country": "France",
+      "countryCode": "FR",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 2
+    },
+    {
+      "country": "Germany",
+      "countryCode": "DE",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 2
+    },
+    {
+      "country": "Indonesia",
+      "countryCode": "ID",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 2
+    },
+    {
+      "country": "Italy",
+      "countryCode": "IT",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 2
+    },
+    {
+      "country": "Kenya",
+      "countryCode": "KE",
+      "region": "Africa",
+      "pack": "africa",
+      "count": 2
+    },
+    {
+      "country": "Morocco",
+      "countryCode": "MA",
+      "region": "Africa",
+      "pack": "africa",
+      "count": 2
+    },
+    {
+      "country": "New Zealand",
+      "countryCode": "NZ",
+      "region": "Oceania & Eurasia",
+      "pack": "oceania_eurasia",
+      "count": 2
+    },
+    {
+      "country": "Nigeria",
+      "countryCode": "NG",
+      "region": "Africa",
+      "pack": "africa",
+      "count": 2
+    },
+    {
+      "country": "South Korea",
+      "countryCode": "KR",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 2
+    },
+    {
+      "country": "Spain",
+      "countryCode": "ES",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 2
+    },
+    {
+      "country": "Switzerland",
+      "countryCode": "CH",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 2
+    },
+    {
+      "country": "Thailand",
+      "countryCode": "TH",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 2
+    },
+    {
+      "country": "Argentina",
+      "countryCode": "AR",
+      "region": "Americas",
+      "pack": "americas",
+      "count": 1
+    },
+    {
+      "country": "Austria",
+      "countryCode": "AT",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Chile",
+      "countryCode": "CL",
+      "region": "Americas",
+      "pack": "americas",
+      "count": 1
+    },
+    {
+      "country": "Colombia",
+      "countryCode": "CO",
+      "region": "Americas",
+      "pack": "americas",
+      "count": 1
+    },
+    {
+      "country": "Czechia",
+      "countryCode": "CZ",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Denmark",
+      "countryCode": "DK",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Egypt",
+      "countryCode": "EG",
+      "region": "Africa",
+      "pack": "africa",
+      "count": 1
+    },
+    {
+      "country": "Georgia",
+      "countryCode": "GE",
+      "region": "Oceania & Eurasia",
+      "pack": "oceania_eurasia",
+      "count": 1
+    },
+    {
+      "country": "Ghana",
+      "countryCode": "GH",
+      "region": "Africa",
+      "pack": "africa",
+      "count": 1
+    },
+    {
+      "country": "Greece",
+      "countryCode": "GR",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Hong Kong",
+      "countryCode": "HK",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 1
+    },
+    {
+      "country": "Ireland",
+      "countryCode": "IE",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Israel",
+      "countryCode": "IL",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 1
+    },
+    {
+      "country": "Kazakhstan",
+      "countryCode": "KZ",
+      "region": "Oceania & Eurasia",
+      "pack": "oceania_eurasia",
+      "count": 1
+    },
+    {
+      "country": "Malaysia",
+      "countryCode": "MY",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 1
+    },
+    {
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Norway",
+      "countryCode": "NO",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Peru",
+      "countryCode": "PE",
+      "region": "Americas",
+      "pack": "americas",
+      "count": 1
+    },
+    {
+      "country": "Philippines",
+      "countryCode": "PH",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 1
+    },
+    {
+      "country": "Poland",
+      "countryCode": "PL",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Portugal",
+      "countryCode": "PT",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Qatar",
+      "countryCode": "QA",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 1
+    },
+    {
+      "country": "Rwanda",
+      "countryCode": "RW",
+      "region": "Africa",
+      "pack": "africa",
+      "count": 1
+    },
+    {
+      "country": "Saudi Arabia",
+      "countryCode": "SA",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 1
+    },
+    {
+      "country": "Sweden",
+      "countryCode": "SE",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Taiwan",
+      "countryCode": "TW",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 1
+    },
+    {
+      "country": "Turkey",
+      "countryCode": "TR",
+      "region": "Europe & UK",
+      "pack": "europe_uk",
+      "count": 1
+    },
+    {
+      "country": "Vietnam",
+      "countryCode": "VN",
+      "region": "Asia & Middle East",
+      "pack": "asia_mideast",
+      "count": 1
+    }
+  ]
+}

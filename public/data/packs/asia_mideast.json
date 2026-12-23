@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "jpn-tok-shi",
+    "country": "Japan",
+    "countryCode": "JP",
+    "region": "Asia & Middle East",
+    "city": "Tokyo",
+    "neighborhood": "Shibuya (10 Min to Crossing)",
+    "currency": "JPY",
+    "actualRent": 148000,
+    "sliderMin": 65000,
+    "sliderMax": 320000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "1K Micro-Flat",
+      "typeGlossaryKey": "ldk_japan",
+      "areaSqFt": 270,
+      "beds": 0,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "6th Floor (Auto-Lock)",
+      "balcony": true,
+      "facade": "micro_studio"
+    },
+    "tags": [
+      {
+        "label": "1K Compact Layout",
+        "glossaryKey": "ldk_japan"
+      },
+      {
+        "label": "1-Month Reikin Key Money",
+        "glossaryKey": "reikin"
+      },
+      {
+        "label": "Yamanote Line Access",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "World's Largest Megacity",
+      "metroPop": "37.1M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "Neon skyscrapers, alley izakayas & perfectionist transit — global icon of hyper-dense urbanism.",
+      "transitVibe": "World's greatest rail network; pro-building zoning keeps Tokyo shockingly cheaper than NYC/London.",
+      "medianLocalSalary": "¥370,000 / mo"
+    },
+    "realityCheck": "270 sq ft in the heart of Shibuya for ¥148,000 (~$975/month)—proof that actually building housing works.",
+    "images": []
+  },
+  {
+    "id": "jpn-tok-shim",
+    "country": "Japan",
+    "countryCode": "JP",
+    "region": "Asia & Middle East",
+    "city": "Tokyo",
+    "neighborhood": "Shimokitazawa",
+    "currency": "JPY",
+    "actualRent": 175000,
+    "sliderMin": 80000,
+    "sliderMax": 360000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "1LDK",
+      "typeGlossaryKey": "ldk_japan",
+      "areaSqFt": 450,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Modern Concrete)",
+      "balcony": true,
+      "facade": "tokyo_compact"
+    },
+    "tags": [
+      {
+        "label": "1LDK Full Living Room",
+        "glossaryKey": "ldk_japan"
+      },
+      {
+        "label": "Reikin + Guarantor Fee",
+        "glossaryKey": "reikin"
+      },
+      {
+        "label": "7 Min to Shibuya by Rail",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Creative Inner Tokyo",
+      "metroPop": "37.1M",
+      "density": "Very High",
+      "urbanIndex": 94,
+      "globalTwin": "Vintage clothing, vinyl bars & car-free lanes — Tokyo's twin to Silver Lake or Williamsburg.",
+      "transitVibe": "Odakyu & Keio Inokashira lines; ultra-walkable low-rise bohemian vibe.",
+      "medianLocalSalary": "¥370,000 / mo"
+    },
+    "realityCheck": "A spacious (for Tokyo) 1LDK in its coolest indie neighborhood runs ¥175k (~$1,150)—plus Reikin upfront.",
+    "images": []
+  },
+  {
+    "id": "jpn-osa-nam",
+    "country": "Japan",
+    "countryCode": "JP",
+    "region": "Asia & Middle East",
+    "city": "Osaka",
+    "neighborhood": "Namba / Horie",
+    "currency": "JPY",
+    "actualRent": 105000,
+    "sliderMin": 50000,
+    "sliderMax": 240000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "1LDK",
+      "typeGlossaryKey": "ldk_japan",
+      "areaSqFt": 430,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "8th Floor (Lift)",
+      "balcony": true,
+      "facade": "tokyo_compact"
+    },
+    "tags": [
+      {
+        "label": "1LDK Layout",
+        "glossaryKey": "ldk_japan"
+      },
+      {
+        "label": "Zero Key Money Promo",
+        "glossaryKey": "reikin"
+      },
+      {
+        "label": "Midosuji Subway 5 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Kansai Commercial Megacity",
+      "metroPop": "19.0M",
+      "density": "Very High",
+      "urbanIndex": 92,
+      "globalTwin": "Street-food capital & designer boutiques — Japan's warmer, livelier answer to Chicago or Manchester.",
+      "transitVibe": "Crisp subway grid, 30 mins to Kyoto, famously affordable dining and housing.",
+      "medianLocalSalary": "¥320,000 / mo"
+    },
+    "realityCheck": "¥105,000 (~$690/month) for a clean 430 sq ft 1LDK in central Osaka—unreal global value.",
+    "images": []
+  },
+  {
+    "id": "kor-seo-gan",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "region": "Asia & Middle East",
+    "city": "Seoul",
+    "neighborhood": "Gangnam (Yeoksam)",
+    "currency": "KRW",
+    "actualRent": 1650000,
+    "sliderMin": 700000,
+    "sliderMax": 3800000,
+    "sliderStep": 50000,
+    "isBoss": false,
+    "specs": {
+      "type": "Officetel Studio",
+      "typeGlossaryKey": null,
+      "areaSqFt": 380,
+      "beds": 0,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "11th Floor (High-Rise)",
+      "balcony": false,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "₩20M ($14k) Wolse Deposit",
+        "glossaryKey": "wolse_jeonse"
+      },
+      {
+        "label": "Floor Heating (Ondol)",
+        "glossaryKey": null
+      },
+      {
+        "label": "Line 2 Subway 4 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Hyper-Tech Megacity",
+      "metroPop": "26.0M",
+      "density": "Ultra-High",
+      "urbanIndex": 98,
+      "globalTwin": "Gleaming K-pop & corporate boulevards — Seoul's twin to Midtown Manhattan or Dubai DIFC.",
+      "transitVibe": "Spotless Line 2 Metro, 24/7 convenience stores, high upfront Wolse deposits offset monthly rent.",
+      "medianLocalSalary": "₩3,900,000 / mo"
+    },
+    "realityCheck": "₩1.65M/month (~$1,170) looks tame—until the landlord asks for ₩20 Million ($14k) refundable cash upfront.",
+    "images": []
+  },
+  {
+    "id": "kor-seo-hon",
+    "country": "South Korea",
+    "countryCode": "KR",
+    "region": "Asia & Middle East",
+    "city": "Seoul",
+    "neighborhood": "Yeonnam-dong (Hongdae)",
+    "currency": "KRW",
+    "actualRent": 1250000,
+    "sliderMin": 550000,
+    "sliderMax": 2800000,
+    "sliderStep": 50000,
+    "isBoss": false,
+    "specs": {
+      "type": "1.5-Room Villa",
+      "typeGlossaryKey": null,
+      "areaSqFt": 440,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Semi-Furnished",
+      "floor": "3rd Floor (Low-Rise)",
+      "balcony": false,
+      "facade": "tokyo_compact"
+    },
+    "tags": [
+      {
+        "label": "₩15M Wolse Deposit",
+        "glossaryKey": "wolse_jeonse"
+      },
+      {
+        "label": "Walk to Gyeongui Forest Park",
+        "glossaryKey": null
+      },
+      {
+        "label": "Airport Rail AREX Direct",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Youth & Indie Core",
+      "metroPop": "26.0M",
+      "density": "Ultra-High",
+      "urbanIndex": 95,
+      "globalTwin": "Indie cafes, buskers & park promenades — Seoul's answer to Shimokitazawa or Shoreditch.",
+      "transitVibe": "Direct Airport Express + Line 2 Subway; vibrant late-night dining and creative studios.",
+      "medianLocalSalary": "₩3,600,000 / mo"
+    },
+    "realityCheck": "₩1.25M/month (~$885) in Seoul's trendiest cafe quarter, paired with a standard ₩15M deposit.",
+    "images": []
+  },
+  {
+    "id": "sgp-sin-tb",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "region": "Asia & Middle East",
+    "city": "Singapore",
+    "neighborhood": "Tiong Bahru",
+    "currency": "SGD",
+    "actualRent": 3800,
+    "sliderMin": 1800,
+    "sliderMax": 7600,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed HDB / Walk-Up",
+      "typeGlossaryKey": null,
+      "areaSqFt": 780,
+      "beds": 2,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Art Deco Block)",
+      "balcony": true,
+      "facade": "heritage_deco"
+    },
+    "tags": [
+      {
+        "label": "Historic Art Deco HDB",
+        "glossaryKey": "hdb_condo"
+      },
+      {
+        "label": "2-Year Lease Preferred",
+        "glossaryKey": null
+      },
+      {
+        "label": "MRT Station 6 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "City-State Financial Core",
+      "metroPop": "6.0M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "Heritage Streamline Moderne blocks & artisanal bakeries — Asia's twin to Notting Hill or West Village.",
+      "transitVibe": "Spotless MRT rail, tropical walkability, scarce land makes Singapore Asia's priciest expat market.",
+      "medianLocalSalary": "S$5,400 / mo"
+    },
+    "realityCheck": "Even a heritage public-housing walk-up in Tiong Bahru now commands S$3,800 (~$2,835/month).",
+    "images": []
+  },
+  {
+    "id": "sgp-sin-mb",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "region": "Asia & Middle East",
+    "city": "Singapore",
+    "neighborhood": "Marina Bay / River Valley",
+    "currency": "SGD",
+    "actualRent": 4950,
+    "sliderMin": 2400,
+    "sliderMax": 9500,
+    "sliderStep": 150,
+    "isBoss": true,
+    "specs": {
+      "type": "1-Bed Private Condo",
+      "typeGlossaryKey": null,
+      "areaSqFt": 610,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "26th Floor (Infinity Pool)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Private Condo Amenities",
+        "glossaryKey": "hdb_condo"
+      },
+      {
+        "label": "Quarterly A/C Servicing Clause",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to CBD & MRT",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "City-State Financial Core",
+      "metroPop": "6.0M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "Futuristic sky-gardens & banking towers — the global benchmark for luxury Asian high-rise living.",
+      "transitVibe": "Direct Downtown Line MRT, covered rain walkways, tropical luxury with matching rent.",
+      "medianLocalSalary": "S$5,800 / mo"
+    },
+    "realityCheck": "S$4,950/month (~$3,700) for a 610 sq ft 1-bed—Singapore is officially in Manhattan territory.",
+    "images": []
+  },
+  {
+    "id": "are-dxb-mar",
+    "country": "UAE",
+    "countryCode": "AE",
+    "region": "Asia & Middle East",
+    "city": "Dubai",
+    "neighborhood": "Dubai Marina",
+    "currency": "AED",
+    "actualRent": 9500,
+    "sliderMin": 4500,
+    "sliderMax": 20000,
+    "sliderStep": 250,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Tower Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 760,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "24th Floor (Marina View)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Paid in 2–4 Cheques/Year",
+        "glossaryKey": "dubai_cheques"
+      },
+      {
+        "label": "Chiller-Free (AC Included)",
+        "glossaryKey": "chiller_free"
+      },
+      {
+        "label": "Walk to JBR Beach & Tram",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Tax-Free Hub",
+      "metroPop": "3.8M",
+      "density": "High",
+      "urbanIndex": 93,
+      "globalTwin": "Yacht-lined skyscraper canyon — comparable to Miami's Brickell or Gurugram turned up to 11.",
+      "transitVibe": "Dubai Tram + Red Line Metro, 0% income tax, booming global migration surged rents 40%+.",
+      "medianLocalSalary": "AED 16,500 / mo"
+    },
+    "realityCheck": "AED 9,500/month (~$2,590) for Marina skyline views—remember it's billed as AED 114k/year in cheques.",
+    "images": []
+  },
+  {
+    "id": "are-dxb-dt",
+    "country": "UAE",
+    "countryCode": "AE",
+    "region": "Asia & Middle East",
+    "city": "Dubai",
+    "neighborhood": "Downtown Dubai (Burj View)",
+    "currency": "AED",
+    "actualRent": 13500,
+    "sliderMin": 6000,
+    "sliderMax": 28000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Luxury",
+      "typeGlossaryKey": null,
+      "areaSqFt": 840,
+      "beds": 1,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "31st Floor (Burj Khalifa View)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "1–2 Annual Cheques",
+        "glossaryKey": "dubai_cheques"
+      },
+      {
+        "label": "Chiller Extra (+AED 700/mo)",
+        "glossaryKey": "chiller_free"
+      },
+      {
+        "label": "Connected to Dubai Mall",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Luxury Core",
+      "metroPop": "3.8M",
+      "density": "High",
+      "urbanIndex": 95,
+      "globalTwin": "Record-breaking towers & fountain boulevards — unmatched desert-futurism akin to Marina Bay.",
+      "transitVibe": "Air-conditioned walkways to Dubai Mall & Metro; car-centric beyond the downtown ring.",
+      "medianLocalSalary": "AED 18,000 / mo"
+    },
+    "realityCheck": "Waking up to the Burj Khalifa costs AED 13,500/month (~$3,680)—plus district cooling bills in July.",
+    "images": []
+  },
+  {
+    "id": "are-auh-reem",
+    "country": "UAE",
+    "countryCode": "AE",
+    "region": "Asia & Middle East",
+    "city": "Abu Dhabi",
+    "neighborhood": "Al Reem Island",
+    "currency": "AED",
+    "actualRent": 6500,
+    "sliderMin": 3000,
+    "sliderMax": 14000,
+    "sliderStep": 250,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Sea View",
+      "typeGlossaryKey": null,
+      "areaSqFt": 790,
+      "beds": 1,
+      "baths": 2,
+      "furnishing": "Unfurnished",
+      "floor": "19th Floor (Pool + Gym)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "4 Post-Dated Cheques",
+        "glossaryKey": "dubai_cheques"
+      },
+      {
+        "label": "Chiller Extra",
+        "glossaryKey": "chiller_free"
+      },
+      {
+        "label": "10 Min to ADGM Finance Hub",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Planned Capital Island",
+      "metroPop": "1.6M",
+      "density": "Medium-High",
+      "urbanIndex": 85,
+      "globalTwin": "Calmer waterfront towers next to Abu Dhabi's financial core — like a quieter, sleeker Dubai Marina.",
+      "transitVibe": "Car-focused island bridges, spotless parks and waterfront corniche, calmer pace than Dubai.",
+      "medianLocalSalary": "AED 15,500 / mo"
+    },
+    "realityCheck": "Just an hour from Dubai, AED 6,500 (~$1,770) buys a sleek 790 sq ft island flat with sea views.",
+    "images": []
+  },
+  {
+    "id": "tha-bkk-tho",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "region": "Asia & Middle East",
+    "city": "Bangkok",
+    "neighborhood": "Thonglor (Sukhumvit 55)",
+    "currency": "THB",
+    "actualRent": 34000,
+    "sliderMin": 12000,
+    "sliderMax": 78000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Luxury Condo",
+      "typeGlossaryKey": null,
+      "areaSqFt": 540,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "18th Floor (Sky Pool)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Rooftop Infinity Pool + Onsen",
+        "glossaryKey": null
+      },
+      {
+        "label": "BTS Skytrain 7 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "2-Month Deposit Standard",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "SE Asia Megacity Core",
+      "metroPop": "11.2M",
+      "density": "Ultra-High",
+      "urbanIndex": 94,
+      "globalTwin": "Japanese izakayas, rooftop bars & sleek towers — Bangkok's twin to Bandra West or Shibuya.",
+      "transitVibe": "BTS Skytrain + motorbike taxis; absurd condo luxury per dollar compared to Western capitals.",
+      "medianLocalSalary": "฿42,000 / mo"
+    },
+    "realityCheck": "฿34,000 (~$985/month) gets you a rooftop infinity pool, gym, and Japanese onsen in Bangkok's trendiest ward.",
+    "images": []
+  },
+  {
+    "id": "tha-cnx-nim",
+    "country": "Thailand",
+    "countryCode": "TH",
+    "region": "Asia & Middle East",
+    "city": "Chiang Mai",
+    "neighborhood": "Nimmanhaemin",
+    "currency": "THB",
+    "actualRent": 16500,
+    "sliderMin": 6000,
+    "sliderMax": 38000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Modern Condo",
+      "typeGlossaryKey": null,
+      "areaSqFt": 480,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "5th Floor (Pool + Gym)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "Fast Fiber & Co-Working",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Cafes & Maya Mall",
+        "glossaryKey": null
+      },
+      {
+        "label": "Mountain View (Doi Suthep)",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Digital Nomad Capital",
+      "metroPop": "1.2M",
+      "density": "Medium",
+      "urbanIndex": 74,
+      "globalTwin": "Specialty coffee capital beneath misty mountains — global twin to Medellín or Goa's Assagao.",
+      "transitVibe": "Walkable Nimman lanes + cheap Grab rides; ultra-low cost of living, smoky burning season in March.",
+      "medianLocalSalary": "฿24,000 / mo"
+    },
+    "realityCheck": "฿16,500 (~$480/month) for a furnished pool condo—why half of Twitter moved to Chiang Mai.",
+    "images": []
+  },
+  {
+    "id": "vnm-hcm-td",
+    "country": "Vietnam",
+    "countryCode": "VN",
+    "region": "Asia & Middle East",
+    "city": "Ho Chi Minh City",
+    "neighborhood": "Thao Dien (District 2)",
+    "currency": "VND",
+    "actualRent": 21000000,
+    "sliderMin": 8000000,
+    "sliderMax": 48000000,
+    "sliderStep": 1000000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed River Condo",
+      "typeGlossaryKey": null,
+      "areaSqFt": 640,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "16th Floor (Saigon River)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Metro Line 1 Station Nearby",
+        "glossaryKey": null
+      },
+      {
+        "label": "Resort Pool & Riverside Park",
+        "glossaryKey": null
+      },
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Booming SE Asia Metro",
+      "metroPop": "9.6M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "Leafy riverside expat & startup peninsula — comparable to Bangkok's Thonglor or Pune's Koregaon Park.",
+      "transitVibe": "Newly opened Metro Line 1 links straight to District 1; buzzing scooter streets & craft coffee.",
+      "medianLocalSalary": "₫19,000,000 / mo"
+    },
+    "realityCheck": "₫21 Million sounds scary until FX kicks in: ~$825/month for a luxury Saigon River high-rise.",
+    "images": []
+  },
+  {
+    "id": "mys-kul-ban",
+    "country": "Malaysia",
+    "countryCode": "MY",
+    "region": "Asia & Middle East",
+    "city": "Kuala Lumpur",
+    "neighborhood": "Bangsar / KL Sentral",
+    "currency": "MYR",
+    "actualRent": 3400,
+    "sliderMin": 1400,
+    "sliderMax": 7500,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Sky Condo",
+      "typeGlossaryKey": null,
+      "areaSqFt": 720,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "27th Floor (Skyline Pool)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "50m Infinity Pool Included",
+        "glossaryKey": null
+      },
+      {
+        "label": "LRT Rail 6 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "2.5-Month Deposit",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "SE Asia Financial Metro",
+      "metroPop": "8.6M",
+      "density": "High",
+      "urbanIndex": 89,
+      "globalTwin": "Upscale cafes, malls & gleaming towers — Singapore's lifestyle at one-third the price.",
+      "transitVibe": "Connected via LRT/MRT rail + express airport train; arguably the world's #1 luxury-per-dollar city.",
+      "medianLocalSalary": "RM 5,200 / mo"
+    },
+    "realityCheck": "RM 3,400 (~$765/month) for a 27th-floor skyline condo—a quarter of Singapore's rent 1 hour south.",
+    "images": []
+  },
+  {
+    "id": "idn-bal-can",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "region": "Asia & Middle East",
+    "city": "Bali",
+    "neighborhood": "Canggu (Berawa)",
+    "currency": "IDR",
+    "actualRent": 24000000,
+    "sliderMin": 9000000,
+    "sliderMax": 58000000,
+    "sliderStep": 1000000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Pool Villa",
+      "typeGlossaryKey": null,
+      "areaSqFt": 920,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "Private Walled Villa",
+      "balcony": true,
+      "facade": "tropical_villa"
+    },
+    "tags": [
+      {
+        "label": "Private Plunge Pool",
+        "glossaryKey": null
+      },
+      {
+        "label": "Housekeeping 2x/Week",
+        "glossaryKey": null
+      },
+      {
+        "label": "Scooter Mandatory (Traffic)",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Lifestyle Enclave",
+      "metroPop": "4.4M",
+      "density": "Medium",
+      "urbanIndex": 66,
+      "globalTwin": "Rice-field cafes, surf & global founders — direct twin to Goa's Assagao or Playa del Carmen.",
+      "transitVibe": "Narrow scooter lanes with notorious gridlock; fiber Wi-Fi and tropical architecture everywhere.",
+      "medianLocalSalary": "Rp 8,500,000 / mo"
+    },
+    "realityCheck": "Rp 24 Million (~$1,500/month) buys a private pool villa—though Canggu traffic now rivals Mumbai.",
+    "images": []
+  },
+  {
+    "id": "idn-jkt-scbd",
+    "country": "Indonesia",
+    "countryCode": "ID",
+    "region": "Asia & Middle East",
+    "city": "Jakarta",
+    "neighborhood": "SCBD / Senopati",
+    "currency": "IDR",
+    "actualRent": 17500000,
+    "sliderMin": 7000000,
+    "sliderMax": 42000000,
+    "sliderStep": 500000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Tower",
+      "typeGlossaryKey": null,
+      "areaSqFt": 680,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "22nd Floor (Lift)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "6–12 Months Upfront Common",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Jakarta MRT",
+        "glossaryKey": null
+      },
+      {
+        "label": "24/7 Concierge & Gym",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "SE Asia Megacity Core",
+      "metroPop": "32.5M",
+      "density": "Ultra-High",
+      "urbanIndex": 93,
+      "globalTwin": "Sleek financial towers & upscale dining — Indonesia's answer to Mumbai's BKC or Makati.",
+      "transitVibe": "New Jakarta MRT cuts right through SCBD; massive megacity with intense rush-hour traffic.",
+      "medianLocalSalary": "Rp 12,000,000 / mo"
+    },
+    "realityCheck": "Rp 17.5 Million (~$1,095/month) puts you in Jakarta's sharpest skyscraper business district.",
+    "images": []
+  },
+  {
+    "id": "hkg-hk-mid",
+    "country": "Hong Kong",
+    "countryCode": "HK",
+    "region": "Asia & Middle East",
+    "city": "Hong Kong",
+    "neighborhood": "Central / Mid-Levels",
+    "currency": "HKD",
+    "actualRent": 21500,
+    "sliderMin": 10000,
+    "sliderMax": 45000,
+    "sliderStep": 500,
+    "isBoss": true,
+    "specs": {
+      "type": "Nano 1-Bed",
+      "typeGlossaryKey": null,
+      "areaSqFt": 295,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "19th Floor (Escalator Access)",
+      "balcony": false,
+      "facade": "micro_studio"
+    },
+    "tags": [
+      {
+        "label": "Nano-Flat Layout (295 sq ft)",
+        "glossaryKey": "subdivided_hk"
+      },
+      {
+        "label": "Mid-Levels Escalator 3 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Vertical Global Core",
+      "metroPop": "7.5M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "Vertical mountainside towers above finance HQ — unmatched urban density rivaling Manhattan.",
+      "transitVibe": "World's longest outdoor covered escalator + spotless MTR subway; tiny flats, zero wasted inches.",
+      "medianLocalSalary": "HK$28,000 / mo"
+    },
+    "realityCheck": "HK$21,500 (~$2,765/month) for 295 sq ft—where the shower doubles as the entire bathroom.",
+    "images": []
+  },
+  {
+    "id": "twn-tpe-daa",
+    "country": "Taiwan",
+    "countryCode": "TW",
+    "region": "Asia & Middle East",
+    "city": "Taipei",
+    "neighborhood": "Da'an District",
+    "currency": "TWD",
+    "actualRent": 34000,
+    "sliderMin": 14000,
+    "sliderMax": 72000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Elevator Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 520,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "7th Floor (24/7 Guard)",
+      "balcony": true,
+      "facade": "tokyo_compact"
+    },
+    "tags": [
+      {
+        "label": "Walk to Da'an Forest Park",
+        "glossaryKey": null
+      },
+      {
+        "label": "Spotless Taipei MRT 4 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Semiconductor & Tech Core",
+      "metroPop": "7.0M",
+      "density": "Very High",
+      "urbanIndex": 93,
+      "globalTwin": "Night markets, tea houses & leafy avenues — Taipei's refined twin to Tokyo's Daikanyama.",
+      "transitVibe": "Ultra-safe streets, immaculate MRT subway, affordable street food and high living standards.",
+      "medianLocalSalary": "NT$56,000 / mo"
+    },
+    "realityCheck": "NT$34,000 (~$1,045/month) in Taipei's most coveted park-side district—safe, sleek, and effortless.",
+    "images": []
+  },
+  {
+    "id": "phl-mnl-bgc",
+    "country": "Philippines",
+    "countryCode": "PH",
+    "region": "Asia & Middle East",
+    "city": "Manila",
+    "neighborhood": "Bonifacio Global City (BGC)",
+    "currency": "PHP",
+    "actualRent": 52000,
+    "sliderMin": 20000,
+    "sliderMax": 115000,
+    "sliderStep": 2000,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Condo",
+      "typeGlossaryKey": null,
+      "areaSqFt": 560,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "24th Floor (Pool + Gym)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "2 Months Deposit + 1 Advance",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walkable Planned Grid",
+        "glossaryKey": null
+      },
+      {
+        "label": "Association Dues Included",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Planned Corporate Core",
+      "metroPop": "14.9M",
+      "density": "Ultra-High",
+      "urbanIndex": 91,
+      "globalTwin": "Manicured, spotless high-rise bubble inside Metro Manila — exact twin to Powai or Gurugram DLF.",
+      "transitVibe": "Ultra-walkable parks and malls inside BGC; gridlocked highways the second you leave the district.",
+      "medianLocalSalary": "₱48,000 / mo"
+    },
+    "realityCheck": "₱52,000 (~$895/month) buys a polished global-city bubble right inside sprawling Metro Manila.",
+    "images": []
+  },
+  {
+    "id": "sau-ruh-ola",
+    "country": "Saudi Arabia",
+    "countryCode": "SA",
+    "region": "Asia & Middle East",
+    "city": "Riyadh",
+    "neighborhood": "Al Olaya / KAFD Edge",
+    "currency": "SAR",
+    "actualRent": 6800,
+    "sliderMin": 2800,
+    "sliderMax": 15000,
+    "sliderStep": 200,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Modern Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 780,
+      "beds": 1,
+      "baths": 2,
+      "furnishing": "Furnished",
+      "floor": "6th Floor (Compound Style)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Annual / Semi-Annual Payment",
+        "glossaryKey": "dubai_cheques"
+      },
+      {
+        "label": "Riyadh Metro Brand New",
+        "glossaryKey": null
+      },
+      {
+        "label": "Underground Shaded Parking",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Fast-Booming Gulf Capital",
+      "metroPop": "7.8M",
+      "density": "Medium-High",
+      "urbanIndex": 86,
+      "globalTwin": "Rapidly transforming skyline & megaproject hub — Gulf's newest high-growth twin to Dubai.",
+      "transitVibe": "Brand-new Riyadh Metro network + wide highways; booming Vision 2030 expat inflow lifted rents.",
+      "medianLocalSalary": "SAR 12,500 / mo"
+    },
+    "realityCheck": "SAR 6,800 (~$1,810/month) in Riyadh's commercial core—surging fast as global HQs move in.",
+    "images": []
+  },
+  {
+    "id": "qat-doh-prl",
+    "country": "Qatar",
+    "countryCode": "QA",
+    "region": "Asia & Middle East",
+    "city": "Doha",
+    "neighborhood": "The Pearl-Qatar",
+    "currency": "QAR",
+    "actualRent": 8200,
+    "sliderMin": 3500,
+    "sliderMax": 17500,
+    "sliderStep": 200,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Marina Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 960,
+      "beds": 1,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "12th Floor (Pool + Beach)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "Qatar Cool (Chiller) Included",
+        "glossaryKey": "chiller_free"
+      },
+      {
+        "label": "12 Post-Dated Cheques",
+        "glossaryKey": "dubai_cheques"
+      },
+      {
+        "label": "Private Marina Promenade",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Luxury Gulf Peninsula",
+      "metroPop": "2.4M",
+      "density": "Medium-High",
+      "urbanIndex": 87,
+      "globalTwin": "Man-made Mediterranean-style marina islands — comparable to Dubai Marina with fewer crowds.",
+      "transitVibe": "Car + Lusail Tram + spotless Doha Metro nearby; spacious square footage and 0% income tax.",
+      "medianLocalSalary": "QAR 14,500 / mo"
+    },
+    "realityCheck": "QAR 8,200 (~$2,250/month) gets you nearly 1,000 sq ft, beach access, and free A/C on a luxury island.",
+    "images": []
+  },
+  {
+    "id": "isr-tlv-flo",
+    "country": "Israel",
+    "countryCode": "IL",
+    "region": "Asia & Middle East",
+    "city": "Tel Aviv",
+    "neighborhood": "Florentin / Neve Tzedek Edge",
+    "currency": "ILS",
+    "actualRent": 7800,
+    "sliderMin": 3500,
+    "sliderMax": 15500,
+    "sliderStep": 200,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Room (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 540,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Bauhaus/Modern)",
+      "balcony": true,
+      "facade": "mediterranean"
+    },
+    "tags": [
+      {
+        "label": "Arnona Municipal Tax Extra",
+        "glossaryKey": "council_tax"
+      },
+      {
+        "label": "Safe Room (Mamad) Included",
+        "glossaryKey": null
+      },
+      {
+        "label": "12 Min Walk to Beach",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Mediterranean Tech Capital",
+      "metroPop": "4.4M",
+      "density": "Very High",
+      "urbanIndex": 93,
+      "globalTwin": "Bauhaus balconies, startups & golden beaches — Middle East's twin to Barcelona or San Francisco.",
+      "transitVibe": "Walkable bike/scooter grid + new Light Rail; consistently ranks among the world's priciest cities.",
+      "medianLocalSalary": "₪12,500 / mo"
+    },
+    "realityCheck": "₪7,800 (~$2,110/month) before municipal Arnona tax—Tel Aviv charges San Francisco prices by the sea.",
+    "images": []
+  },
+  {
+    "id": "sgp-sin-room",
+    "country": "Singapore",
+    "countryCode": "SG",
+    "region": "Asia & Middle East",
+    "city": "Singapore",
+    "neighborhood": "Orchard / Somerset (Studio)",
+    "currency": "SGD",
+    "actualRent": 3100,
+    "sliderMin": 1500,
+    "sliderMax": 6200,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "Shoebox Studio",
+      "typeGlossaryKey": null,
+      "areaSqFt": 340,
+      "beds": 0,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "11th Floor (Condo)",
+      "balcony": false,
+      "facade": "micro_studio"
+    },
+    "tags": [
+      {
+        "label": "Private Condo Pool + Gym",
+        "glossaryKey": "hdb_condo"
+      },
+      {
+        "label": "Walk to Orchard Road MRT",
+        "glossaryKey": null
+      },
+      {
+        "label": "Compact 340 sq ft",
+        "glossaryKey": "subdivided_hk"
+      }
+    ],
+    "locality": {
+      "urbanTier": "City-State Financial Core",
+      "metroPop": "6.0M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "Asia's luxury shopping boulevard — equivalent to Fifth Avenue (NYC) or Bond Street (London).",
+      "transitVibe": "Unbeatable central MRT connectivity and subterranean air-conditioned malls.",
+      "medianLocalSalary": "S$5,400 / mo"
+    },
+    "realityCheck": "S$3,100 (~$2,315/month) for a 340 sq ft studio right off Orchard Road—welcome to Singapore.",
+    "images": []
+  },
+  {
+    "id": "jpn-kyo-kaw",
+    "country": "Japan",
+    "countryCode": "JP",
+    "region": "Asia & Middle East",
+    "city": "Kyoto",
+    "neighborhood": "Kawaramachi / Nakagyo",
+    "currency": "JPY",
+    "actualRent": 98000,
+    "sliderMin": 45000,
+    "sliderMax": 220000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "1DK",
+      "typeGlossaryKey": "ldk_japan",
+      "areaSqFt": 390,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "4th Floor (Modern)",
+      "balcony": true,
+      "facade": "tokyo_compact"
+    },
+    "tags": [
+      {
+        "label": "1DK Layout",
+        "glossaryKey": "ldk_japan"
+      },
+      {
+        "label": "1-Month Reikin Key Money",
+        "glossaryKey": "reikin"
+      },
+      {
+        "label": "Walk to Kamo River",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Historic Cultural Capital",
+      "metroPop": "1.5M",
+      "density": "High",
+      "urbanIndex": 85,
+      "globalTwin": "Temples, riverbanks & lantern alleys — Japan's timeless cultural twin to Florence or Edinburgh.",
+      "transitVibe": "Flat bike-friendly grid + Hankyu & Subway lines; far calmer and cheaper than Tokyo.",
+      "medianLocalSalary": "¥300,000 / mo"
+    },
+    "realityCheck": "¥98,000 (~$645/month) to live steps from Kyoto's Kamo River—still one of the developed world's best steals.",
+    "images": []
+  }
+]

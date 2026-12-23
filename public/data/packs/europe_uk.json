@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "uk-lon-shor",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "region": "Europe & UK",
+    "city": "London",
+    "neighborhood": "Shoreditch (Zone 1/2 Edge)",
+    "currency": "GBP",
+    "actualRent": 2450,
+    "sliderMin": 1000,
+    "sliderMax": 4800,
+    "sliderStep": 50,
+    "isBoss": true,
+    "specs": {
+      "type": "1-Bed Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 530,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Lift)",
+      "balcony": true,
+      "facade": "brick_loft"
+    },
+    "tags": [
+      {
+        "label": "Council Tax Band D (+£165/mo)",
+        "glossaryKey": "council_tax"
+      },
+      {
+        "label": "EPC Rating C",
+        "glossaryKey": "epc_rating"
+      },
+      {
+        "label": "Zone 1/2 Overground",
+        "glossaryKey": "tube_zone"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Alpha Megacity",
+      "metroPop": "14.8M",
+      "density": "Ultra-High",
+      "urbanIndex": 98,
+      "globalTwin": "Brick warehouses, fintech & street art — London's exact twin to Williamsburg or Indiranagar.",
+      "transitVibe": "Walk to Liverpool Street / Old Street Silicon Roundabout; ruthless bidding wars on rentals.",
+      "medianLocalSalary": "£3,600 / mo"
+    },
+    "realityCheck": "£2,450/month before Council Tax and bills—leaving you roughly £12 for a Pret sandwich.",
+    "images": []
+  },
+  {
+    "id": "uk-lon-ken",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "region": "Europe & UK",
+    "city": "London",
+    "neighborhood": "South Kensington (Zone 1)",
+    "currency": "GBP",
+    "actualRent": 3400,
+    "sliderMin": 1500,
+    "sliderMax": 6800,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Mansion Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 610,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "2nd Floor (Stucco Terrace)",
+      "balcony": false,
+      "facade": "victorian_bay"
+    },
+    "tags": [
+      {
+        "label": "Council Tax Band F (+£220/mo)",
+        "glossaryKey": "council_tax"
+      },
+      {
+        "label": "EPC Rating D (Draughty)",
+        "glossaryKey": "epc_rating"
+      },
+      {
+        "label": "Prime Zone 1 Tube",
+        "glossaryKey": "tube_zone"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Alpha Megacity",
+      "metroPop": "14.8M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "White stucco facades & museums — London's twin to Paris's 7th Arrondissement or Colaba.",
+      "transitVibe": "Piccadilly/District/Circle Tube lines; international wealth hub with some of Europe's priciest flats.",
+      "medianLocalSalary": "£3,800 / mo"
+    },
+    "realityCheck": "£3,400/month gets you a grand stucco facade—and single-glazed windows that hiss in January.",
+    "images": []
+  },
+  {
+    "id": "uk-lon-peck",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "region": "Europe & UK",
+    "city": "London",
+    "neighborhood": "Peckham (Zone 2 South)",
+    "currency": "GBP",
+    "actualRent": 1750,
+    "sliderMin": 800,
+    "sliderMax": 3600,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Conversion",
+      "typeGlossaryKey": null,
+      "areaSqFt": 490,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "1st Floor (Victorian House)",
+      "balcony": false,
+      "facade": "victorian_bay"
+    },
+    "tags": [
+      {
+        "label": "Council Tax Band B",
+        "glossaryKey": "council_tax"
+      },
+      {
+        "label": "EPC Rating E (Cold Winter)",
+        "glossaryKey": "epc_rating"
+      },
+      {
+        "label": "10 Min to Peckham Rye",
+        "glossaryKey": "tube_zone"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Inner Metro Borough",
+      "metroPop": "14.8M",
+      "density": "Very High",
+      "urbanIndex": 92,
+      "globalTwin": "Vibrant rooftop bars, galleries & multicultural high street — like Brooklyn's Bed-Stuy.",
+      "transitVibe": "Overground + National Rail to London Bridge in 10 mins; no Underground Tube station.",
+      "medianLocalSalary": "£3,400 / mo"
+    },
+    "realityCheck": "Even 'affordable South London' now asks £1,750/month for an EPC-E Victorian split.",
+    "images": []
+  },
+  {
+    "id": "uk-man-nq",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "region": "Europe & UK",
+    "city": "Manchester",
+    "neighborhood": "Northern Quarter",
+    "currency": "GBP",
+    "actualRent": 1325,
+    "sliderMin": 600,
+    "sliderMax": 2800,
+    "sliderStep": 25,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Mill Loft",
+      "typeGlossaryKey": null,
+      "areaSqFt": 590,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Converted Mill)",
+      "balcony": false,
+      "facade": "brick_loft"
+    },
+    "tags": [
+      {
+        "label": "Council Tax Band C",
+        "glossaryKey": "council_tax"
+      },
+      {
+        "label": "Exposed Victorian Brick",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Piccadilly Station",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Major Regional Hub",
+      "metroPop": "2.8M",
+      "density": "High",
+      "urbanIndex": 85,
+      "globalTwin": "Red-brick cotton mills turned indie music & tech hub — UK's answer to Chicago or Brooklyn.",
+      "transitVibe": "Metrolink trams + walkable city center; booming tech & media migration out of London.",
+      "medianLocalSalary": "£2,550 / mo"
+    },
+    "realityCheck": "Half London's rent for exposed brick and real square footage—£1,325/month in Manchester's coolest pocket.",
+    "images": []
+  },
+  {
+    "id": "uk-edi-nt",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "region": "Europe & UK",
+    "city": "Edinburgh",
+    "neighborhood": "New Town / Stockbridge",
+    "currency": "GBP",
+    "actualRent": 1450,
+    "sliderMin": 650,
+    "sliderMax": 3000,
+    "sliderStep": 25,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Georgian Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 630,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "2nd Floor (Stone Tenement)",
+      "balcony": false,
+      "facade": "victorian_bay"
+    },
+    "tags": [
+      {
+        "label": "Council Tax Band D",
+        "glossaryKey": "council_tax"
+      },
+      {
+        "label": "EPC Rating D (High Ceilings)",
+        "glossaryKey": "epc_rating"
+      },
+      {
+        "label": "Walkable UNESCO Core",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Historic Capital",
+      "metroPop": "0.56M",
+      "density": "High",
+      "urbanIndex": 86,
+      "globalTwin": "Honey-stone Georgian architecture & cobblestone villages — comparable to Boston's Back Bay or Prague.",
+      "transitVibe": "Ultra-walkable compact center, Lothian buses & trams; Festival August spikes demand all year.",
+      "medianLocalSalary": "£2,650 / mo"
+    },
+    "realityCheck": "Georgian cornicing and a village market down the street for £1,450—just invest in wool socks.",
+    "images": []
+  },
+  {
+    "id": "uk-brs-clif",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "region": "Europe & UK",
+    "city": "Bristol",
+    "neighborhood": "Clifton Village",
+    "currency": "GBP",
+    "actualRent": 1500,
+    "sliderMin": 700,
+    "sliderMax": 3100,
+    "sliderStep": 25,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Georgian",
+      "typeGlossaryKey": null,
+      "areaSqFt": 570,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "1st Floor (Terrace)",
+      "balcony": false,
+      "facade": "victorian_bay"
+    },
+    "tags": [
+      {
+        "label": "Council Tax Band C",
+        "glossaryKey": "council_tax"
+      },
+      {
+        "label": "EPC Rating D",
+        "glossaryKey": "epc_rating"
+      },
+      {
+        "label": "Walk to Suspension Bridge",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Creative Regional Hub",
+      "metroPop": "0.72M",
+      "density": "Medium-High",
+      "urbanIndex": 82,
+      "globalTwin": "Pastel terraces, indie spirit & aerospace/tech — Britain's answer to Portland or Seattle.",
+      "transitVibe": "Walkable hilly neighborhoods, patchy bus transit, intense rental competition from London movers.",
+      "medianLocalSalary": "£2,600 / mo"
+    },
+    "realityCheck": "Bristol's steep rental climb means Clifton's pastel terraces now fetch £1,500/month unfurnished.",
+    "images": []
+  },
+  {
+    "id": "irl-dub-rat",
+    "country": "Ireland",
+    "countryCode": "IE",
+    "region": "Europe & UK",
+    "city": "Dublin",
+    "neighborhood": "Rathmines (Dublin 6)",
+    "currency": "EUR",
+    "actualRent": 2250,
+    "sliderMin": 1000,
+    "sliderMax": 4400,
+    "sliderStep": 50,
+    "isBoss": true,
+    "specs": {
+      "type": "1-Bed Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 510,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "2nd Floor (Red Brick)",
+      "balcony": false,
+      "facade": "victorian_bay"
+    },
+    "tags": [
+      {
+        "label": "Severe Housing Shortage",
+        "glossaryKey": null
+      },
+      {
+        "label": "BER Energy Rating D",
+        "glossaryKey": "epc_rating"
+      },
+      {
+        "label": "20 Min Walk to St Stephen's",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "European Tech Hub",
+      "metroPop": "1.5M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "Red-brick literary suburb packed with Big Tech workers — like London's Islington meets Boston.",
+      "transitVibe": "Walkable village high street + Luas tram nearby; one of Europe's sharpest housing supply crunches.",
+      "medianLocalSalary": "€3,650 / mo"
+    },
+    "realityCheck": "Dublin's chronic low-rise supply crunch makes a tiny 510 sq ft flat cost €2,250—with 80 applicants in line.",
+    "images": []
+  },
+  {
+    "id": "fra-par-mar",
+    "country": "France",
+    "countryCode": "FR",
+    "region": "Europe & UK",
+    "city": "Paris",
+    "neighborhood": "Le Marais (3rd Arr.)",
+    "currency": "EUR",
+    "actualRent": 1950,
+    "sliderMin": 900,
+    "sliderMax": 4000,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "T2 (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 430,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "4th Floor (No Lift)",
+      "balcony": false,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "Paris Rent Cap (Encadrement)",
+        "glossaryKey": null
+      },
+      {
+        "label": "DPE Energy Grade D",
+        "glossaryKey": "dpe_france"
+      },
+      {
+        "label": "Walk-Up Historic Stairs",
+        "glossaryKey": "walk_up"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Alpha Megacity",
+      "metroPop": "11.2M",
+      "density": "Ultra-High",
+      "urbanIndex": 98,
+      "globalTwin": "17th-century courtyards, galleries & bakeries — the global blueprint for West Village & Palermo.",
+      "transitVibe": "Dense Metro grid (stations every 400m), world-class walkability, strict tenant dossier paperwork.",
+      "medianLocalSalary": "€3,100 / mo"
+    },
+    "realityCheck": "€1,950 for 430 sq ft up four spiral staircases—and you still need a French guarantor earning 3× the rent.",
+    "images": []
+  },
+  {
+    "id": "fra-lyo-cr",
+    "country": "France",
+    "countryCode": "FR",
+    "region": "Europe & UK",
+    "city": "Lyon",
+    "neighborhood": "Croix-Rousse",
+    "currency": "EUR",
+    "actualRent": 980,
+    "sliderMin": 450,
+    "sliderMax": 2200,
+    "sliderStep": 25,
+    "isBoss": false,
+    "specs": {
+      "type": "T2 (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 540,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Canut Ceilings)",
+      "balcony": false,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "3.8m Silk-Weaver Ceilings",
+        "glossaryKey": null
+      },
+      {
+        "label": "DPE Grade C",
+        "glossaryKey": "dpe_france"
+      },
+      {
+        "label": "Metro Line C Access",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Gastronomic Regional Hub",
+      "metroPop": "1.8M",
+      "density": "High",
+      "urbanIndex": 85,
+      "globalTwin": "Hilltop village above two rivers — France's calmer, food-obsessed answer to Montreal or Lisbon.",
+      "transitVibe": "Reliable Metro/tram network, vibrant daily street markets, 2 hours to Paris by TGV.",
+      "medianLocalSalary": "€2,500 / mo"
+    },
+    "realityCheck": "Half of Paris's rent for loft-like 3.8m ceilings and France's undisputed food capital at €980/month.",
+    "images": []
+  },
+  {
+    "id": "ger-ber-krz",
+    "country": "Germany",
+    "countryCode": "DE",
+    "region": "Europe & UK",
+    "city": "Berlin",
+    "neighborhood": "Kreuzberg (Bergmannkiez)",
+    "currency": "EUR",
+    "actualRent": 1450,
+    "sliderMin": 600,
+    "sliderMax": 3200,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Zimmer (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 645,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Altbau)",
+      "balcony": true,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "Warmmiete (Heating Included)",
+        "glossaryKey": "kalt_warm"
+      },
+      {
+        "label": "No Fitted Kitchen (Ohne EBK)",
+        "glossaryKey": "no_kitchen_de"
+      },
+      {
+        "label": "Anmeldung Included",
+        "glossaryKey": "anmeldung"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Creative European Capital",
+      "metroPop": "4.6M",
+      "density": "High",
+      "urbanIndex": 92,
+      "globalTwin": "Stucco Altbau flats, startups & techno — Europe's twin to Brooklyn's Bushwick or Shoreditch.",
+      "transitVibe": "S-Bahn, U-Bahn & bike paradise; Berlin's cheap-rent myth died years ago for new contracts.",
+      "medianLocalSalary": "€3,050 / mo"
+    },
+    "realityCheck": "€1,450 warm—plus you have to buy your own stove, sink, and cabinets before making pasta.",
+    "images": []
+  },
+  {
+    "id": "ger-mun-sch",
+    "country": "Germany",
+    "countryCode": "DE",
+    "region": "Europe & UK",
+    "city": "Munich",
+    "neighborhood": "Schwabing",
+    "currency": "EUR",
+    "actualRent": 1850,
+    "sliderMin": 800,
+    "sliderMax": 3800,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Zimmer (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 625,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (Altbau)",
+      "balcony": true,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "Warmmiete Included",
+        "glossaryKey": "kalt_warm"
+      },
+      {
+        "label": "Walk to Englischer Garten",
+        "glossaryKey": null
+      },
+      {
+        "label": "Anmeldung Included",
+        "glossaryKey": "anmeldung"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Affluent Tech & Auto Hub",
+      "metroPop": "2.9M",
+      "density": "High",
+      "urbanIndex": 89,
+      "globalTwin": "Spotless boulevards, beer gardens & Alps proximity — Germany's closest twin to Zurich or Boston.",
+      "transitVibe": "Crisp U-Bahn/S-Bahn network, ultra-safe streets, Germany's single most expensive rental market.",
+      "medianLocalSalary": "€3,600 / mo"
+    },
+    "realityCheck": "Munich's pristine quality of life comes with €1,850 rent and 150 suit-wearing applicants per viewing.",
+    "images": []
+  },
+  {
+    "id": "nld-ams-jor",
+    "country": "Netherlands",
+    "countryCode": "NL",
+    "region": "Europe & UK",
+    "city": "Amsterdam",
+    "neighborhood": "Jordaan (Canal Edge)",
+    "currency": "EUR",
+    "actualRent": 2350,
+    "sliderMin": 1000,
+    "sliderMax": 4600,
+    "sliderStep": 50,
+    "isBoss": true,
+    "specs": {
+      "type": "1-Bed Canal Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 560,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "2nd Floor (Steep Stairs)",
+      "balcony": false,
+      "facade": "canal_house"
+    },
+    "tags": [
+      {
+        "label": "Free Sector (No Rent Cap)",
+        "glossaryKey": "points_nl"
+      },
+      {
+        "label": "Energy Label C",
+        "glossaryKey": "epc_rating"
+      },
+      {
+        "label": "Bike-First Canal Core",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Trade & Tech Core",
+      "metroPop": "2.5M",
+      "density": "Very High",
+      "urbanIndex": 94,
+      "globalTwin": "17th-century narrow canal houses & bicycles — iconic European gem rivaling Paris & Copenhagen.",
+      "transitVibe": "World's best cycling infrastructure + trams; severe Dutch housing crisis keeps rents stratospheric.",
+      "medianLocalSalary": "€3,450 / mo"
+    },
+    "realityCheck": "€2,350/month for canal views and stairs so steep they require hoisting your sofa through the window.",
+    "images": []
+  },
+  {
+    "id": "che-zur-see",
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "region": "Europe & UK",
+    "city": "Zurich",
+    "neighborhood": "Seefeld (Lake Zurich)",
+    "currency": "CHF",
+    "actualRent": 2850,
+    "sliderMin": 1200,
+    "sliderMax": 5600,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "2.5-Room (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 690,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Lift)",
+      "balcony": true,
+      "facade": "alpine_modern"
+    },
+    "tags": [
+      {
+        "label": "Debt Register + 3x Income Rule",
+        "glossaryKey": "swiss_betreibung"
+      },
+      {
+        "label": "3-Min Walk to Lake Zurich",
+        "glossaryKey": null
+      },
+      {
+        "label": "Shared Laundry Schedule",
+        "glossaryKey": "in_unit_laundry"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Alpine Financial Hub",
+      "metroPop": "1.4M",
+      "density": "High",
+      "urbanIndex": 91,
+      "globalTwin": "Clockwork trams, lake swims & private banking — global peak of urban wealth & efficiency.",
+      "transitVibe": "Swiss rail/tram perfection, ultra-clean lakefront, world's highest local salaries offset steep rents.",
+      "medianLocalSalary": "CHF 6,600 / mo"
+    },
+    "realityCheck": "CHF 2,850 (~$3,240) sounds wild—until you realize Swiss salaries make it feel gentler than London.",
+    "images": []
+  },
+  {
+    "id": "che-gva-eau",
+    "country": "Switzerland",
+    "countryCode": "CH",
+    "region": "Europe & UK",
+    "city": "Geneva",
+    "neighborhood": "Eaux-Vives",
+    "currency": "CHF",
+    "actualRent": 2700,
+    "sliderMin": 1200,
+    "sliderMax": 5400,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "3-Piece (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 650,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "4th Floor (Lift)",
+      "balcony": true,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "Strict 3x Salary Dossier",
+        "glossaryKey": "swiss_betreibung"
+      },
+      {
+        "label": "Walk to Jet d'Eau Lake",
+        "glossaryKey": null
+      },
+      {
+        "label": "0.4% City Vacancy Rate",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Diplomatic Global Hub",
+      "metroPop": "0.62M",
+      "density": "High",
+      "urbanIndex": 89,
+      "globalTwin": "UN diplomats, lakeside promenades & French-Swiss bistros — comparable to Washington DC meets Zurich.",
+      "transitVibe": "Compact walkable city with Léman Express rail; near-zero vacancy rate forces many into France.",
+      "medianLocalSalary": "CHF 6,400 / mo"
+    },
+    "realityCheck": "With a 0.4% vacancy rate, landing a CHF 2,700 flat near Lake Geneva is harder than getting into MIT.",
+    "images": []
+  },
+  {
+    "id": "esp-bcn-eix",
+    "country": "Spain",
+    "countryCode": "ES",
+    "region": "Europe & UK",
+    "city": "Barcelona",
+    "neighborhood": "Eixample (Dreta)",
+    "currency": "EUR",
+    "actualRent": 1650,
+    "sliderMin": 700,
+    "sliderMax": 3400,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed Modernista",
+      "typeGlossaryKey": null,
+      "areaSqFt": 780,
+      "beds": 2,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Lift)",
+      "balcony": true,
+      "facade": "mediterranean"
+    },
+    "tags": [
+      {
+        "label": "Catalan Rent Index Area",
+        "glossaryKey": null
+      },
+      {
+        "label": "Hydraulic Mosaic Tiles",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Passeig de Gràcia",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Mediterranean Metro",
+      "metroPop": "5.6M",
+      "density": "Ultra-High",
+      "urbanIndex": 95,
+      "globalTwin": "Octagonal Gaudí blocks, sun & sea — Europe's favorite twin to Tel Aviv or San Francisco.",
+      "transitVibe": "Walkable grid, extensive Metro, fierce tension between remote-worker demand and local salaries.",
+      "medianLocalSalary": "€2,100 / mo"
+    },
+    "realityCheck": "€1,650 for modernist tiles sounds mild to a New Yorker—until you see Spain's €2,100 median take-home.",
+    "images": []
+  },
+  {
+    "id": "esp-mad-sal",
+    "country": "Spain",
+    "countryCode": "ES",
+    "region": "Europe & UK",
+    "city": "Madrid",
+    "neighborhood": "Salamanca / Retiro Edge",
+    "currency": "EUR",
+    "actualRent": 1850,
+    "sliderMin": 800,
+    "sliderMax": 3800,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Exterior",
+      "typeGlossaryKey": null,
+      "areaSqFt": 660,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "4th Floor (Doorman)",
+      "balcony": true,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "Walk to Retiro Park",
+        "glossaryKey": null
+      },
+      {
+        "label": "Central A/C Included",
+        "glossaryKey": null
+      },
+      {
+        "label": "Metro Serrano 4 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "European Capital Metro",
+      "metroPop": "6.8M",
+      "density": "Very High",
+      "urbanIndex": 93,
+      "globalTwin": "Grand sun-drenched boulevards & late dinners — Madrid's twin to Upper East Side or Milan's Brera.",
+      "transitVibe": "World-class Metro, vibrant street life until 2 AM, fast-rising LatAm & European capital inflows.",
+      "medianLocalSalary": "€2,150 / mo"
+    },
+    "realityCheck": "Madrid's poshest zip code now hits €1,850 for a 1-bed—rapidly closing the gap with Paris.",
+    "images": []
+  },
+  {
+    "id": "prt-lis-pr",
+    "country": "Portugal",
+    "countryCode": "PT",
+    "region": "Europe & UK",
+    "city": "Lisbon",
+    "neighborhood": "Príncipe Real",
+    "currency": "EUR",
+    "actualRent": 1600,
+    "sliderMin": 650,
+    "sliderMax": 3400,
+    "sliderStep": 50,
+    "isBoss": true,
+    "specs": {
+      "type": "T1 (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 610,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "2nd Floor (Tiled Facade)",
+      "balcony": true,
+      "facade": "mediterranean"
+    },
+    "tags": [
+      {
+        "label": "No Central Heating (Damp Winter)",
+        "glossaryKey": "epc_rating"
+      },
+      {
+        "label": "2-Month Deposit + Guarantor",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walkable Hills & Trams",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Atlantic Digital Nomad Capital",
+      "metroPop": "2.9M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "Pastel tiled hills & ocean bridges — Europe's literal twin to San Francisco at half the size.",
+      "transitVibe": "Trams, Metro, steep cobbled hills; one of Europe's sharpest rent-to-local-income crises.",
+      "medianLocalSalary": "€1,450 / mo"
+    },
+    "realityCheck": "A Lisbon T1 now costs €1,600/month—more than the entire monthly salary of most Portuguese locals.",
+    "images": []
+  },
+  {
+    "id": "ita-mil-bre",
+    "country": "Italy",
+    "countryCode": "IT",
+    "region": "Europe & UK",
+    "city": "Milan",
+    "neighborhood": "Brera / Porta Nuova",
+    "currency": "EUR",
+    "actualRent": 1750,
+    "sliderMin": 750,
+    "sliderMax": 3600,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "Bilocale (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 600,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Courtyard)",
+      "balcony": true,
+      "facade": "mediterranean"
+    },
+    "tags": [
+      {
+        "label": "Spese Condominiali Extra (+€180)",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "Walk to Duomo & Design Hub",
+        "glossaryKey": null
+      },
+      {
+        "label": "Metro M2 Lanza",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Fashion & Finance Capital",
+      "metroPop": "4.3M",
+      "density": "Very High",
+      "urbanIndex": 91,
+      "globalTwin": "Cobblestone fashion courtyards & sleek skyline — Italy's answer to SoHo or Munich.",
+      "transitVibe": "Dense tram + Metro network; Italy's highest salaries and steepest apartment prices by far.",
+      "medianLocalSalary": "€2,250 / mo"
+    },
+    "realityCheck": "Milan's design district charges €1,750 plus €180 building fees for a classic courtyard bilocale.",
+    "images": []
+  },
+  {
+    "id": "ita-rom-tra",
+    "country": "Italy",
+    "countryCode": "IT",
+    "region": "Europe & UK",
+    "city": "Rome",
+    "neighborhood": "Trastevere",
+    "currency": "EUR",
+    "actualRent": 1400,
+    "sliderMin": 600,
+    "sliderMax": 3000,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Historic",
+      "typeGlossaryKey": null,
+      "areaSqFt": 580,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "2nd Floor (No Lift)",
+      "balcony": false,
+      "facade": "mediterranean"
+    },
+    "tags": [
+      {
+        "label": "Timber-Beam Ceilings",
+        "glossaryKey": null
+      },
+      {
+        "label": "No Elevator Walk-Up",
+        "glossaryKey": "walk_up"
+      },
+      {
+        "label": "Tram 8 to Historic Center",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Historic Capital Metro",
+      "metroPop": "4.3M",
+      "density": "High",
+      "urbanIndex": 89,
+      "globalTwin": "Ochre ivy alleys, trattorias & scooters — timeless Mediterranean charm with ancient bones.",
+      "transitVibe": "Walkable cobblestones, notorious bus delays, heavy tourism pressure on long-term rentals.",
+      "medianLocalSalary": "€1,850 / mo"
+    },
+    "realityCheck": "€1,400/month puts you above cobblestone trattorias—just brace for midnight Vespa soundtracks.",
+    "images": []
+  },
+  {
+    "id": "swe-sto-sod",
+    "country": "Sweden",
+    "countryCode": "SE",
+    "region": "Europe & UK",
+    "city": "Stockholm",
+    "neighborhood": "Södermalm",
+    "currency": "SEK",
+    "actualRent": 17500,
+    "sliderMin": 7500,
+    "sliderMax": 36000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Rok (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 580,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Sublet)",
+      "balcony": true,
+      "facade": "nordic_minimal"
+    },
+    "tags": [
+      {
+        "label": "Second-Hand (Andrahand) Sublet",
+        "glossaryKey": null
+      },
+      {
+        "label": "Heating & Fiber Included",
+        "glossaryKey": null
+      },
+      {
+        "label": "Tunnelbana Metro 4 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Nordic Tech Capital",
+      "metroPop": "2.4M",
+      "density": "High",
+      "urbanIndex": 90,
+      "globalTwin": "Design-forward island of cafes & Spotify engineers — Scandinavia's answer to Williamsburg or Shoreditch.",
+      "transitVibe": "Pristine archipelago ferries & T-Bana subway; 10-year queue for first-hand rent-controlled flats.",
+      "medianLocalSalary": "kr 34,000 / mo"
+    },
+    "realityCheck": "Skip Stockholm's 12-year rent-control queue and a second-hand Södermalm flat runs kr 17,500 (~$1,620).",
+    "images": []
+  },
+  {
+    "id": "dnk-cph-ves",
+    "country": "Denmark",
+    "countryCode": "DK",
+    "region": "Europe & UK",
+    "city": "Copenhagen",
+    "neighborhood": "Vesterbro",
+    "currency": "DKK",
+    "actualRent": 14500,
+    "sliderMin": 6500,
+    "sliderMax": 29000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Vær (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 660,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Courtyard)",
+      "balcony": true,
+      "facade": "nordic_minimal"
+    },
+    "tags": [
+      {
+        "label": "3-Month Deposit + Prepaid Rent",
+        "glossaryKey": null
+      },
+      {
+        "label": "Bike Lanes Everywhere",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Meatpacking District",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Nordic Design Capital",
+      "metroPop": "1.4M",
+      "density": "High",
+      "urbanIndex": 91,
+      "globalTwin": "Former industrial quarter turned New Nordic food & cycling heaven — twin to Amsterdam's De Pijp.",
+      "transitVibe": "Automated 24/7 Metro + world-leading bike highways; steep upfront move-in costs (up to 6 months).",
+      "medianLocalSalary": "kr 29,000 / mo"
+    },
+    "realityCheck": "Copenhagen's DKK 14,500 (~$2,070) rent is sharp, and moving in requires nearly 5–6 months upfront.",
+    "images": []
+  },
+  {
+    "id": "nor-osl-gru",
+    "country": "Norway",
+    "countryCode": "NO",
+    "region": "Europe & UK",
+    "city": "Oslo",
+    "neighborhood": "Grünerløkka",
+    "currency": "NOK",
+    "actualRent": 17500,
+    "sliderMin": 8000,
+    "sliderMax": 34000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Roms (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 570,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Semi-Furnished",
+      "floor": "3rd Floor (Brick Block)",
+      "balcony": true,
+      "facade": "nordic_minimal"
+    },
+    "tags": [
+      {
+        "label": "3-Month Escrow Deposit",
+        "glossaryKey": null
+      },
+      {
+        "label": "Electric Heating Extra",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "Tram & River Park Walk",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Fjord Capital Hub",
+      "metroPop": "1.1M",
+      "density": "Medium-High",
+      "urbanIndex": 86,
+      "globalTwin": "Indie coffee, riverside parks & vintage shops — Norway's creative twin to Portland or Södermalm.",
+      "transitVibe": "Ultra-clean electric trams & T-Bane, 20 minutes from ski forests, high Norwegian wages.",
+      "medianLocalSalary": "kr 38,000 / mo"
+    },
+    "realityCheck": "NOK 17,500 (~$1,590) buys Nordic hygge by the river—surprisingly tame once converted from weak Krone.",
+    "images": []
+  },
+  {
+    "id": "pol-waw-mok",
+    "country": "Poland",
+    "countryCode": "PL",
+    "region": "Europe & UK",
+    "city": "Warsaw",
+    "neighborhood": "Mokotów",
+    "currency": "PLN",
+    "actualRent": 4600,
+    "sliderMin": 2000,
+    "sliderMax": 9500,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Pokojowe (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 560,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "4th Floor (Modern)",
+      "balcony": true,
+      "facade": "nordic_minimal"
+    },
+    "tags": [
+      {
+        "label": "Czynsz Admin Fee Extra (+750 zł)",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "Metro Line M1 6 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "Fast-Growing EU Tech Hub",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Central EU Boom Capital",
+      "metroPop": "3.1M",
+      "density": "High",
+      "urbanIndex": 87,
+      "globalTwin": "Leafy, ultra-modern European tech powerhouse — like Berlin 10 years ago with shinier towers.",
+      "transitVibe": "Spotless Metro & trams, booming banking/engineering hub, rents surged rapidly post-2022.",
+      "medianLocalSalary": "zł 7,800 / mo"
+    },
+    "realityCheck": "Warsaw isn't dirt cheap anymore: zł 4,600 plus czynsz clears ~$1,300/month for a sleek Mokotów 1-bed.",
+    "images": []
+  },
+  {
+    "id": "cze-prg-vin",
+    "country": "Czechia",
+    "countryCode": "CZ",
+    "region": "Europe & UK",
+    "city": "Prague",
+    "neighborhood": "Vinohrady",
+    "currency": "CZK",
+    "actualRent": 29000,
+    "sliderMin": 13000,
+    "sliderMax": 62000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2+kk (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 620,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Art Nouveau)",
+      "balcony": true,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "Poplatky Utilities Extra (+4.5k)",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "Green Line Metro & Trams",
+        "glossaryKey": null
+      },
+      {
+        "label": "Parks & Beer Gardens",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Historic Central EU Core",
+      "metroPop": "1.4M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "Pastel Art Nouveau avenues & expat cafes — Central Europe's twin to Vienna or Paris's 11th.",
+      "transitVibe": "Phenomenal 24/7 tram & metro network; tightest affordability crunch in Central Europe.",
+      "medianLocalSalary": "Kč 45,000 / mo"
+    },
+    "realityCheck": "Kč 29,000 (~$1,220) for Vinohrady's Art Nouveau charm eats over 65% of an average Prague salary.",
+    "images": []
+  },
+  {
+    "id": "aut-vie-neu",
+    "country": "Austria",
+    "countryCode": "AT",
+    "region": "Europe & UK",
+    "city": "Vienna",
+    "neighborhood": "Neubau (7th District)",
+    "currency": "EUR",
+    "actualRent": 1250,
+    "sliderMin": 550,
+    "sliderMax": 2800,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Zimmer (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 660,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Altbau)",
+      "balcony": false,
+      "facade": "haussmann"
+    },
+    "tags": [
+      {
+        "label": "Public Housing Keeps Rents Low",
+        "glossaryKey": null
+      },
+      {
+        "label": "Kalt + Betriebskosten",
+        "glossaryKey": "kalt_warm"
+      },
+      {
+        "label": "U-Bahn & MuseumsQuartier",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Imperial Livability Capital",
+      "metroPop": "2.1M",
+      "density": "High",
+      "urbanIndex": 91,
+      "globalTwin": "Grand cafes, indie boutiques & imperial grandeur — globally ranked #1 most livable city.",
+      "transitVibe": "€1/day annual public transit pass; massive municipal social housing keeps private rents grounded.",
+      "medianLocalSalary": "€2,950 / mo"
+    },
+    "realityCheck": "Vienna's secret superpower: €1,250 for 660 sq ft in its trendiest district—less than half of London.",
+    "images": []
+  },
+  {
+    "id": "grc-ath-kol",
+    "country": "Greece",
+    "countryCode": "GR",
+    "region": "Europe & UK",
+    "city": "Athens",
+    "neighborhood": "Kolonaki",
+    "currency": "EUR",
+    "actualRent": 1050,
+    "sliderMin": 450,
+    "sliderMax": 2400,
+    "sliderStep": 25,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Renovated",
+      "typeGlossaryKey": null,
+      "areaSqFt": 640,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Lift)",
+      "balcony": true,
+      "facade": "mediterranean"
+    },
+    "tags": [
+      {
+        "label": "Walk to Syntagma & Lycabettus",
+        "glossaryKey": null
+      },
+      {
+        "label": "Air-Con Heat Pump",
+        "glossaryKey": null
+      },
+      {
+        "label": "Golden Visa Price Surge",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Mediterranean Capital",
+      "metroPop": "3.6M",
+      "density": "Very High",
+      "urbanIndex": 86,
+      "globalTwin": "Upscale hillside cafes & marble balconies — Greece's answer to Rome's Parioli or Madrid.",
+      "transitVibe": "Walkable hilly downtown with Metro Line 3; Airbnb and Golden Visas sharply squeezed local stock.",
+      "medianLocalSalary": "€1,350 / mo"
+    },
+    "realityCheck": "€1,050/month for marble balconies in Athens's poshest zone—affordable to expats, brutal on Greek wages.",
+    "images": []
+  },
+  {
+    "id": "tur-ist-kar",
+    "country": "Turkey",
+    "countryCode": "TR",
+    "region": "Europe & UK",
+    "city": "Istanbul",
+    "neighborhood": "Cihangir / Karaköy",
+    "currency": "TRY",
+    "actualRent": 48000,
+    "sliderMin": 18000,
+    "sliderMax": 110000,
+    "sliderStep": 2000,
+    "isBoss": false,
+    "specs": {
+      "type": "1+1 (1-Bed)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 700,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Bosphorus Peek)",
+      "balcony": true,
+      "facade": "mediterranean"
+    },
+    "tags": [
+      {
+        "label": "Aidat (Building Fee) Extra",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "Cats & Cafes on Every Step",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Tram & Ferries",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Transcontinental Megacity",
+      "metroPop": "15.9M",
+      "density": "Ultra-High",
+      "urbanIndex": 94,
+      "globalTwin": "Bohemian hillside overlooking the Bosphorus — comparable to Lisbon's Alfama meets Brooklyn.",
+      "transitVibe": "Bosphorus ferries, funiculars & trams; fierce inflation pushed central rents up 4× in 3 years.",
+      "medianLocalSalary": "₺45,000 / mo"
+    },
+    "realityCheck": "₺48,000 (~$1,330) in bohemian Cihangir now exceeds the monthly paycheck of many white-collar locals.",
+    "images": []
+  },
+  {
+    "id": "uk-lon-box",
+    "country": "United Kingdom",
+    "countryCode": "GB",
+    "region": "Europe & UK",
+    "city": "London",
+    "neighborhood": "Bayswater (Zone 1 Micro-Studio)",
+    "currency": "GBP",
+    "actualRent": 1550,
+    "sliderMin": 700,
+    "sliderMax": 3200,
+    "sliderStep": 50,
+    "isBoss": true,
+    "specs": {
+      "type": "Micro-Studio",
+      "typeGlossaryKey": null,
+      "areaSqFt": 185,
+      "beds": 0,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "Lower Ground Floor",
+      "balcony": false,
+      "facade": "micro_studio"
+    },
+    "tags": [
+      {
+        "label": "Kitchenette 2ft From Bed",
+        "glossaryKey": null
+      },
+      {
+        "label": "Council Tax Band B Extra",
+        "glossaryKey": "council_tax"
+      },
+      {
+        "label": "5 Min to Hyde Park",
+        "glossaryKey": "tube_zone"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Alpha Megacity",
+      "metroPop": "14.8M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "Prime Central London fringe next to Hyde Park — ultra-dense Victorian townhouse conversions.",
+      "transitVibe": "Direct Central & Circle Line Tube; legendary for 'bed inside the kitchen' London rental memes.",
+      "medianLocalSalary": "£3,600 / mo"
+    },
+    "realityCheck": "£1,550/month for a 185 sq ft basement room where you can flip pancakes from bed. Pure Zone 1 chaos.",
+    "images": []
+  }
+]

@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom architectural range slider */
+input[type='range'].rod-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 6px;
+  border-radius: 999px;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type='range'].rod-slider:focus {
+  outline: none;
+}
+
+input[type='range'].rod-slider::-webkit-slider-runnable-track {
+  height: 6px;
+  border-radius: 999px;
+}
+
+input[type='range'].rod-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 24px;
+  width: 24px;
+  border-radius: 999px;
+  background: #C84B31;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(20, 20, 19, 0.25);
+  margin-top: -9px;
+  transition: transform 0.12s ease, background-color 0.12s ease;
+}
+
+.dark input[type='range'].rod-slider::-webkit-slider-thumb {
+  background: #E06244;
+  border: 3px solid #17191D;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.55);
+}
+
+input[type='range'].rod-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type='range'].rod-slider::-moz-range-thumb {
+  height: 24px;
+  width: 24px;
+  border-radius: 999px;
+  background: #C84B31;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 8px rgba(20, 20, 19, 0.25);
+  transition: transform 0.12s ease;
+}
+
+.dark input[type='range'].rod-slider::-moz-range-thumb {
+  background: #E06244;
+  border: 3px solid #17191D;
+}
+
+.blueprint-grid {
+  background-size: 20px 20px;
+  background-image:
+    linear-gradient(to right, rgba(20, 20, 19, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(20, 20, 19, 0.045) 1px, transparent 1px);
+}
+
+.dark .blueprint-grid {
+  background-image:
+    linear-gradient(to right, rgba(242, 239, 233, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(242, 239, 233, 0.045) 1px, transparent 1px);
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.24s ease-out forwards;
+}

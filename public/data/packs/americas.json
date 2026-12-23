@@ -1,0 +1,1302 @@
+[
+  {
+    "id": "usa-nyc-wv",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "New York City",
+    "neighborhood": "West Village (Manhattan)",
+    "currency": "USD",
+    "actualRent": 4650,
+    "sliderMin": 1800,
+    "sliderMax": 8500,
+    "sliderStep": 100,
+    "isBoss": true,
+    "specs": {
+      "type": "Studio",
+      "typeGlossaryKey": null,
+      "areaSqFt": 410,
+      "beds": 0,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "4th Floor Walk-Up",
+      "balcony": false,
+      "facade": "brownstone"
+    },
+    "tags": [
+      {
+        "label": "5th-Floor Style Walk-Up",
+        "glossaryKey": "walk_up"
+      },
+      {
+        "label": "15% Annual Broker Fee",
+        "glossaryKey": "nyc_broker_fee"
+      },
+      {
+        "label": "No In-Unit Laundry",
+        "glossaryKey": "in_unit_laundry"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Alpha Megacity",
+      "metroPop": "19.6M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "Cobblestone townhouse icons — the exact US twin to Chelsea (London) or Bandra Pali Hill.",
+      "transitVibe": "Multiple Subway lines within 4 mins, ultra-walkable, among the tightest rental markets on Earth.",
+      "medianLocalSalary": "$6,400 / mo"
+    },
+    "realityCheck": "$4,650/month for 410 sq ft, four flights of stairs, and carrying laundry down the street—pure Manhattan.",
+    "images": []
+  },
+  {
+    "id": "usa-nyc-bk",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "New York City",
+    "neighborhood": "Williamsburg (Brooklyn)",
+    "currency": "USD",
+    "actualRent": 3950,
+    "sliderMin": 1500,
+    "sliderMax": 7500,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 640,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Elevator)",
+      "balcony": true,
+      "facade": "brick_loft"
+    },
+    "tags": [
+      {
+        "label": "No In-Unit Laundry",
+        "glossaryKey": "in_unit_laundry"
+      },
+      {
+        "label": "1 Stop to Manhattan (L Train)",
+        "glossaryKey": null
+      },
+      {
+        "label": "Utilities Extra",
+        "glossaryKey": "hoa_utilities"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Alpha Megacity",
+      "metroPop": "19.6M",
+      "density": "Ultra-High",
+      "urbanIndex": 96,
+      "globalTwin": "Former warehouses turned indie-luxury hub — direct twin to Shoreditch (London) or Indiranagar.",
+      "transitVibe": "L Train to Manhattan in 8 mins, dense nightlife, specialty coffee every 50 meters.",
+      "medianLocalSalary": "$6,200 / mo"
+    },
+    "realityCheck": "Williamsburg stopped being 'cheap artist Brooklyn' in 2011; a 1BR now clears nearly $4,000/month.",
+    "images": []
+  },
+  {
+    "id": "usa-sf-mis",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "San Francisco",
+    "neighborhood": "Mission District",
+    "currency": "USD",
+    "actualRent": 3350,
+    "sliderMin": 1400,
+    "sliderMax": 6800,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 680,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (Edwardian)",
+      "balcony": false,
+      "facade": "victorian_bay"
+    },
+    "tags": [
+      {
+        "label": "Rent-Controlled 1912 Flat",
+        "glossaryKey": null
+      },
+      {
+        "label": "Shared Coin Laundry",
+        "glossaryKey": "in_unit_laundry"
+      },
+      {
+        "label": "BART Station 6 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Tech Capital",
+      "metroPop": "4.6M",
+      "density": "Very High",
+      "urbanIndex": 92,
+      "globalTwin": "Sunniest tech-meets-tacos neighborhood in SF — similar vibe to Koramangala or Kreuzberg (Berlin).",
+      "transitVibe": "BART rapid transit + bike lanes, strict zoning keeps housing supply chronically constrained.",
+      "medianLocalSalary": "$7,800 / mo"
+    },
+    "realityCheck": "Even with a 110-year-old radiator and coin laundry, SF's Mission District still prints $3,350/month.",
+    "images": []
+  },
+  {
+    "id": "usa-la-sl",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "Los Angeles",
+    "neighborhood": "Silver Lake",
+    "currency": "USD",
+    "actualRent": 2950,
+    "sliderMin": 1200,
+    "sliderMax": 6000,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 740,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "Ground Floor (Courtyard)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "1 Assigned Carport Spot",
+        "glossaryKey": null
+      },
+      {
+        "label": "Utilities Extra",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "Walk to Sunset Junction",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Sprawling Megacity",
+      "metroPop": "12.8M",
+      "density": "Medium-High",
+      "urbanIndex": 86,
+      "globalTwin": "Creative film, indie music & matcha enclave — comparable to Versova (Mumbai) or Fitzroy (Melbourne).",
+      "transitVibe": "Car is near-essential despite walkable Sunset Strip pockets; hilltop bungalow character.",
+      "medianLocalSalary": "$5,500 / mo"
+    },
+    "realityCheck": "In LA, getting a designated parking spot and a courtyard at $2,950/month is considered a win.",
+    "images": []
+  },
+  {
+    "id": "usa-aus-dt",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "Austin",
+    "neighborhood": "East Austin / Downtown Edge",
+    "currency": "USD",
+    "actualRent": 2150,
+    "sliderMin": 900,
+    "sliderMax": 4500,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 760,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "5th Floor (Pool + Gym)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Resort Pool & Co-Working",
+        "glossaryKey": null
+      },
+      {
+        "label": "Utilities & Trash Extra",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "In-Unit Washer/Dryer",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Booming Tech Sunbelt",
+      "metroPop": "2.5M",
+      "density": "Medium",
+      "urbanIndex": 78,
+      "globalTwin": "Fast-growing startup & live-music hub — comparable to Bengaluru's HSR Layout or Lisbon's tech scene.",
+      "transitVibe": "Car-dependent with growing bike paths; huge apartment construction wave cooled rents from 2022 peaks.",
+      "medianLocalSalary": "$5,400 / mo"
+    },
+    "realityCheck": "Austin built so many new apartments that $2,150 actually gets you a pool, gym, and in-unit laundry.",
+    "images": []
+  },
+  {
+    "id": "usa-mia-brk",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "Miami",
+    "neighborhood": "Brickell",
+    "currency": "USD",
+    "actualRent": 3100,
+    "sliderMin": 1300,
+    "sliderMax": 6200,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 780,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "28th Floor (Bay View)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Valet + Rooftop Pool",
+        "glossaryKey": null
+      },
+      {
+        "label": "1st + Last + Security Upfront",
+        "glossaryKey": null
+      },
+      {
+        "label": "Hurricane Impact Glass",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Coastal Financial Hub",
+      "metroPop": "6.2M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "LatAm finance & crypto high-rises by the bay — Miami's twin to Dubai Marina or Lower Parel.",
+      "transitVibe": "Free Metromover loop inside Brickell, walkable tower canyons, intense humidity and beach access.",
+      "medianLocalSalary": "$4,900 / mo"
+    },
+    "realityCheck": "Brickell's skyline feels like Manhattan with palm trees—at $3,100/month plus $150/month parking.",
+    "images": []
+  },
+  {
+    "id": "usa-chi-lp",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "Chicago",
+    "neighborhood": "Lincoln Park",
+    "currency": "USD",
+    "actualRent": 2350,
+    "sliderMin": 1000,
+    "sliderMax": 4800,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 790,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor (Vintage Brick)",
+      "balcony": false,
+      "facade": "brownstone"
+    },
+    "tags": [
+      {
+        "label": "Radiator Heat Included",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Lake Michigan",
+        "glossaryKey": null
+      },
+      {
+        "label": "Brown Line L 5 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Major Midwest Metro",
+      "metroPop": "9.4M",
+      "density": "High",
+      "urbanIndex": 89,
+      "globalTwin": "Big-city transit & architecture without coastal pricing — like Manchester meets classic New York.",
+      "transitVibe": "Strong elevated 'L' train & bus network, walkable lakefront trails, brutally freezing winters.",
+      "medianLocalSalary": "$5,200 / mo"
+    },
+    "realityCheck": "Chicago remains America's best big-city rent bargain: $2,350 near the lake in a real transit city.",
+    "images": []
+  },
+  {
+    "id": "usa-sea-ch",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "Seattle",
+    "neighborhood": "Capitol Hill",
+    "currency": "USD",
+    "actualRent": 2450,
+    "sliderMin": 1000,
+    "sliderMax": 5000,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 690,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "4th Floor (Modern)",
+      "balcony": true,
+      "facade": "urban_midrise"
+    },
+    "tags": [
+      {
+        "label": "Light Rail 4 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "No Central A/C",
+        "glossaryKey": null
+      },
+      {
+        "label": "Utilities Extra",
+        "glossaryKey": "hoa_utilities"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Pacific Tech Metro",
+      "metroPop": "4.0M",
+      "density": "High",
+      "urbanIndex": 87,
+      "globalTwin": "Coffee, indie bars & Big Tech engineers — comparable to Vancouver's Mount Pleasant or Melbourne.",
+      "transitVibe": "Walkable hilly core with Link Light Rail to Amazon/Downtown; famously grey drizzly winters.",
+      "medianLocalSalary": "$6,500 / mo"
+    },
+    "realityCheck": "At $2,450/month you get mountain glimpses and walkability—just buy a portable A/C for August.",
+    "images": []
+  },
+  {
+    "id": "usa-bos-bb",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "Boston",
+    "neighborhood": "Back Bay",
+    "currency": "USD",
+    "actualRent": 3400,
+    "sliderMin": 1400,
+    "sliderMax": 6500,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 660,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "3rd Floor Brownstone",
+      "balcony": false,
+      "facade": "brownstone"
+    },
+    "tags": [
+      {
+        "label": "1-Month Broker Fee",
+        "glossaryKey": "nyc_broker_fee"
+      },
+      {
+        "label": "Historic Bay Window",
+        "glossaryKey": null
+      },
+      {
+        "label": "Green Line T 3 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Historic Academic Hub",
+      "metroPop": "4.9M",
+      "density": "High",
+      "urbanIndex": 91,
+      "globalTwin": "Red-brick Victorian avenues & Ivy League energy — America's closest twin to Edinburgh or Kensington.",
+      "transitVibe": "Very walkable historic core, America's oldest subway ('The T'), intense September 1 student rush.",
+      "medianLocalSalary": "$6,100 / mo"
+    },
+    "realityCheck": "Boston quietly rivals NYC on rent pain: $3,400 for a 660 sq ft brownstone plus a full broker fee.",
+    "images": []
+  },
+  {
+    "id": "can-tor-lv",
+    "country": "Canada",
+    "countryCode": "CA",
+    "region": "Americas",
+    "city": "Toronto",
+    "neighborhood": "Liberty Village / King West",
+    "currency": "CAD",
+    "actualRent": 2550,
+    "sliderMin": 1200,
+    "sliderMax": 4800,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 575,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "18th Floor (Glass Condo)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "In-Unit Washer/Dryer",
+        "glossaryKey": null
+      },
+      {
+        "label": "Hydro (Electric) Extra",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "Streetcar + GO Train",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Major Global Metro",
+      "metroPop": "6.7M",
+      "density": "High",
+      "urbanIndex": 91,
+      "globalTwin": "Glass-condo young-professional district — comparable to Canary Wharf or Powai's high-rises.",
+      "transitVibe": "TTC streetcars and GO rail; high immigration and tight supply made Toronto rents skyrocket.",
+      "medianLocalSalary": "CA$4,800 / mo"
+    },
+    "realityCheck": "Over half a young Torontonian's paycheck vanishes into a 575 sq ft glass box at CA$2,550/month.",
+    "images": []
+  },
+  {
+    "id": "can-van-yt",
+    "country": "Canada",
+    "countryCode": "CA",
+    "region": "Americas",
+    "city": "Vancouver",
+    "neighborhood": "Yaletown",
+    "currency": "CAD",
+    "actualRent": 2950,
+    "sliderMin": 1300,
+    "sliderMax": 5500,
+    "sliderStep": 50,
+    "isBoss": true,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 610,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "22nd Floor (Seawall)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Mountain & False Creek View",
+        "glossaryKey": null
+      },
+      {
+        "label": "SkyTrain 3 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "Move-In Strata Fee",
+        "glossaryKey": "hoa_utilities"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Pacific Gateway Metro",
+      "metroPop": "2.8M",
+      "density": "High",
+      "urbanIndex": 90,
+      "globalTwin": "Ultra-scenic glass towers trapped between ocean and mountains — twin to Sydney or Hong Kong lite.",
+      "transitVibe": "Walkable seawall, automated SkyTrain, among the worst income-to-housing ratios in North America.",
+      "medianLocalSalary": "CA$4,700 / mo"
+    },
+    "realityCheck": "Ocean + snow-capped mountains from your balcony—for CA$2,950/month on Canadian local salaries.",
+    "images": []
+  },
+  {
+    "id": "can-mtl-pl",
+    "country": "Canada",
+    "countryCode": "CA",
+    "region": "Americas",
+    "city": "Montreal",
+    "neighborhood": "Plateau-Mont-Royal",
+    "currency": "CAD",
+    "actualRent": 1750,
+    "sliderMin": 800,
+    "sliderMax": 3500,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "3½ (1BR)",
+      "typeGlossaryKey": null,
+      "areaSqFt": 680,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (Exterior Stairs)",
+      "balcony": true,
+      "facade": "brownstone"
+    },
+    "tags": [
+      {
+        "label": "Iconic Spiral Steel Stairs",
+        "glossaryKey": null
+      },
+      {
+        "label": "Strong Rent Control",
+        "glossaryKey": null
+      },
+      {
+        "label": "Orange Line Metro",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Bilingual Cultural Metro",
+      "metroPop": "4.3M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "European-style walk-ups, bagels & arts — North America's closest twin to Paris or Lyon.",
+      "transitVibe": "Excellent Metro + bike lanes; Quebec's tenant protections keep rents far below Toronto/Vancouver.",
+      "medianLocalSalary": "CA$4,100 / mo"
+    },
+    "realityCheck": "CA$1,750 for Parisian vibes and a charming 1BR—the last big North American city that feels sane.",
+    "images": []
+  },
+  {
+    "id": "bra-sp-pin",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "region": "Americas",
+    "city": "São Paulo",
+    "neighborhood": "Pinheiros",
+    "currency": "BRL",
+    "actualRent": 5600,
+    "sliderMin": 2000,
+    "sliderMax": 13000,
+    "sliderStep": 200,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 560,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Semi-Furnished",
+      "floor": "9th Floor (24/7 Doorman)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "Condomínio + IPTU Extra (+R$1.1k)",
+        "glossaryKey": "condominio_br"
+      },
+      {
+        "label": "Yellow Line Metro 5 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "24/7 Portaria Security",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "LatAm Financial Megacity",
+      "metroPop": "22.6M",
+      "density": "Ultra-High",
+      "urbanIndex": 94,
+      "globalTwin": "Design studios, craft coffee & nightlife — São Paulo's twin to Bandra West or Williamsburg.",
+      "transitVibe": "Strong Metro & bus corridors, walkable hilly streets, massive vertical skyline.",
+      "medianLocalSalary": "R$7,500 / mo"
+    },
+    "realityCheck": "R$5,600 base rent looks okay until Condomínio + IPTU quietly push your actual monthly bill near R$6,800.",
+    "images": []
+  },
+  {
+    "id": "bra-rio-ipa",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "region": "Americas",
+    "city": "Rio de Janeiro",
+    "neighborhood": "Ipanema (3 Blocks to Beach)",
+    "currency": "BRL",
+    "actualRent": 6800,
+    "sliderMin": 2400,
+    "sliderMax": 16000,
+    "sliderStep": 200,
+    "isBoss": false,
+    "specs": {
+      "type": "2BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 840,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Furnished",
+      "floor": "5th Floor (Doorman)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "Condomínio + IPTU Extra",
+        "glossaryKey": "condominio_br"
+      },
+      {
+        "label": "3-Min Walk to Ipanema Beach",
+        "glossaryKey": null
+      },
+      {
+        "label": "Metro Nossa Sra. da Paz",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Iconic Coastal Megacity",
+      "metroPop": "13.7M",
+      "density": "High",
+      "urbanIndex": 89,
+      "globalTwin": "Beachfront glamour framed by mountains — comparable to Bondi Beach (Sydney) or Camps Bay.",
+      "transitVibe": "Compact, ultra-walkable Zona Sul strip wedged between lagoon, mountains, and Atlantic Ocean.",
+      "medianLocalSalary": "R$6,200 / mo"
+    },
+    "realityCheck": "Living 3 blocks from Ipanema Beach costs R$6,800/month—almost double Rio's typical professional income.",
+    "images": []
+  },
+  {
+    "id": "bra-fln-lag",
+    "country": "Brazil",
+    "countryCode": "BR",
+    "region": "Americas",
+    "city": "Florianópolis",
+    "neighborhood": "Lagoa da Conceição",
+    "currency": "BRL",
+    "actualRent": 3900,
+    "sliderMin": 1500,
+    "sliderMax": 9500,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "2BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 880,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Furnished",
+      "floor": "2nd Floor (Boutique)",
+      "balcony": true,
+      "facade": "tropical_villa"
+    },
+    "tags": [
+      {
+        "label": "Condomínio Included",
+        "glossaryKey": "condominio_br"
+      },
+      {
+        "label": "Surf & Tech Island Hub",
+        "glossaryKey": null
+      },
+      {
+        "label": "Car Recommended",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Island Tech & Surf Hub",
+      "metroPop": "1.2M",
+      "density": "Medium",
+      "urbanIndex": 70,
+      "globalTwin": "Brazil's Silicon Island — comparable to Goa's Assagao or Santa Barbara (CA) with lagoon views.",
+      "transitVibe": "Scenic island roads that bottleneck in summer; booming Brazilian tech & digital nomad enclave.",
+      "medianLocalSalary": "R$5,800 / mo"
+    },
+    "realityCheck": "R$3,900/month gets you beaches, tech meetups, and lagoon breezes on southern Brazil's favorite island.",
+    "images": []
+  },
+  {
+    "id": "mex-cdmx-rm",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "region": "Americas",
+    "city": "Mexico City",
+    "neighborhood": "Roma Norte",
+    "currency": "MXN",
+    "actualRent": 29500,
+    "sliderMin": 10000,
+    "sliderMax": 65000,
+    "sliderStep": 500,
+    "isBoss": true,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 720,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Art Deco)",
+      "balcony": true,
+      "facade": "heritage_deco"
+    },
+    "tags": [
+      {
+        "label": "Aval / Póliza Required",
+        "glossaryKey": "fiador_mx"
+      },
+      {
+        "label": "Tree-Lined Plazas & Cafes",
+        "glossaryKey": null
+      },
+      {
+        "label": "24/7 Building Guard",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "High-Altitude Megacity",
+      "metroPop": "22.3M",
+      "density": "Ultra-High",
+      "urbanIndex": 94,
+      "globalTwin": "Art Deco buildings, mezcal bars & leafy parks — comparable to Palermo (Buenos Aires) or Le Marais.",
+      "transitVibe": "Ultra-walkable central district with Metrobus & Ecobici bikes; remote-worker influx surged prices.",
+      "medianLocalSalary": "MX$26,000 / mo"
+    },
+    "realityCheck": "Roma Norte rents jumped so fast that MX$29,500 now exceeds the average local professional's entire salary.",
+    "images": []
+  },
+  {
+    "id": "mex-gdl-am",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "region": "Americas",
+    "city": "Guadalajara",
+    "neighborhood": "Colonia Americana",
+    "currency": "MXN",
+    "actualRent": 18500,
+    "sliderMin": 7000,
+    "sliderMax": 42000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "2BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 940,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "2nd Floor (Modern)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "Aval Co-Signer Required",
+        "glossaryKey": "fiador_mx"
+      },
+      {
+        "label": "Walkable Cafe District",
+        "glossaryKey": null
+      },
+      {
+        "label": "Underground Parking",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Tech & Cultural Metro",
+      "metroPop": "5.4M",
+      "density": "High",
+      "urbanIndex": 83,
+      "globalTwin": "Mexico's 'Silicon Valley' creative quarter — similar feel to Pune's Koregaon Park or Austin.",
+      "transitVibe": "Tree-lined historic mansions turned cafes, light rail access, year-round spring weather.",
+      "medianLocalSalary": "MX$22,000 / mo"
+    },
+    "realityCheck": "Nearly 950 sq ft in Mexico's coolest neighborhood for MX$18,500—40% cheaper than Mexico City.",
+    "images": []
+  },
+  {
+    "id": "mex-pdc-ctr",
+    "country": "Mexico",
+    "countryCode": "MX",
+    "region": "Americas",
+    "city": "Playa del Carmen",
+    "neighborhood": "Zazil-Ha (Near 5th Ave)",
+    "currency": "MXN",
+    "actualRent": 22000,
+    "sliderMin": 8000,
+    "sliderMax": 50000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 640,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "4th Floor (Rooftop Pool)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "Rooftop Infinity Pool",
+        "glossaryKey": null
+      },
+      {
+        "label": "High Electric Bills (A/C)",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "5 Min to Caribbean Beach",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Coastal Resort Town",
+      "metroPop": "0.35M",
+      "density": "Medium",
+      "urbanIndex": 68,
+      "globalTwin": "Riviera Maya beach town packed with condos — comparable to Canggu (Bali) or Tulum lite.",
+      "transitVibe": "Walkable central grid, fiber internet everywhere, tourist-driven seasonal pricing.",
+      "medianLocalSalary": "MX$18,000 / mo"
+    },
+    "realityCheck": "MX$22,000 buys a rooftop pool 5 minutes from Caribbean turquoise water—just watch the A/C bill.",
+    "images": []
+  },
+  {
+    "id": "arg-ba-pal",
+    "country": "Argentina",
+    "countryCode": "AR",
+    "region": "Americas",
+    "city": "Buenos Aires",
+    "neighborhood": "Palermo Soho",
+    "currency": "ARS",
+    "actualRent": 950,
+    "sliderMin": 350,
+    "sliderMax": 2400,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 620,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "4th Floor (Balcony Parrilla)",
+      "balcony": true,
+      "facade": "heritage_deco"
+    },
+    "tags": [
+      {
+        "label": "Priced in USD (Local Norm)",
+        "glossaryKey": null
+      },
+      {
+        "label": "Expensas (Building Fee) Extra",
+        "glossaryKey": "condominio_br"
+      },
+      {
+        "label": "Subte Line D 7 Mins",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "European-Style Megacity",
+      "metroPop": "15.5M",
+      "density": "Very High",
+      "urbanIndex": 92,
+      "globalTwin": "Cobblestone boutiques, bookstores & steak — South America's twin to Paris or Barcelona.",
+      "transitVibe": "Walkable 24/7 avenues, Subte subway, leases for furnished flats almost universally priced in USD.",
+      "medianLocalSalary": "$1,050 / mo"
+    },
+    "realityCheck": "Buenos Aires is no longer ultra-cheap: a furnished Palermo 1BR with a balcony grill runs ~$950/month.",
+    "images": []
+  },
+  {
+    "id": "col-med-pob",
+    "country": "Colombia",
+    "countryCode": "CO",
+    "region": "Americas",
+    "city": "Medellín",
+    "neighborhood": "El Poblado (Manila)",
+    "currency": "COP",
+    "actualRent": 4600000,
+    "sliderMin": 1600000,
+    "sliderMax": 10500000,
+    "sliderStep": 100000,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 710,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "6th Floor (Mountain View)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "Administración Included",
+        "glossaryKey": "condominio_br"
+      },
+      {
+        "label": "Eternal Spring 22°C Climate",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Metro Poblado",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Andean Valley Metro",
+      "metroPop": "4.1M",
+      "density": "High",
+      "urbanIndex": 85,
+      "globalTwin": "Lush brick towers tucked into green Andean hills — comparable to Chiang Mai meets Lisbon.",
+      "transitVibe": "Clean elevated Metro & cable cars, hilly walkable pockets, hugely popular with remote workers.",
+      "medianLocalSalary": "COP 3,800,000 / mo"
+    },
+    "realityCheck": "COP 4.6M/month (~$1,050) for eternal spring weather—and double what it cost four years ago.",
+    "images": []
+  },
+  {
+    "id": "chl-scl-pro",
+    "country": "Chile",
+    "countryCode": "CL",
+    "region": "Americas",
+    "city": "Santiago",
+    "neighborhood": "Providencia",
+    "currency": "CLP",
+    "actualRent": 720000,
+    "sliderMin": 300000,
+    "sliderMax": 1650000,
+    "sliderStep": 20000,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 580,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "11th Floor (Andes View)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Gastos Comunes Extra (+18%)",
+        "glossaryKey": "condominio_br"
+      },
+      {
+        "label": "Metro Line 1 (3 Mins)",
+        "glossaryKey": null
+      },
+      {
+        "label": "24/7 Concierge",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Andean Capital Metro",
+      "metroPop": "6.9M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "Orderly, leafy cosmopolitan district with snow-capped Andes backdrop — like Madrid meets Denver.",
+      "transitVibe": "Latin America's most extensive Metro system, clean parks, high local living standards.",
+      "medianLocalSalary": "CLP 1,250,000 / mo"
+    },
+    "realityCheck": "CLP 720k (~$750) puts you on Santiago's best Metro line with snow-capped Andes right outside.",
+    "images": []
+  },
+  {
+    "id": "per-lim-mir",
+    "country": "Peru",
+    "countryCode": "PE",
+    "region": "Americas",
+    "city": "Lima",
+    "neighborhood": "Miraflores (Malecón Edge)",
+    "currency": "PEN",
+    "actualRent": 3100,
+    "sliderMin": 1200,
+    "sliderMax": 7000,
+    "sliderStep": 100,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 680,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "8th Floor (Pacific Cliffs)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "Mantenimiento Extra",
+        "glossaryKey": "condominio_br"
+      },
+      {
+        "label": "Walk to Cliffside Parks",
+        "glossaryKey": null
+      },
+      {
+        "label": "World-Class Food Scene",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Coastal Capital Megacity",
+      "metroPop": "11.2M",
+      "density": "High",
+      "urbanIndex": 86,
+      "globalTwin": "Clifftop coastal promenades & paragliders — comparable to Santa Monica or Cape Town's Sea Point.",
+      "transitVibe": "Walkable safe oceanfront district; city-wide traffic is intense, Metropolitano BRT nearby.",
+      "medianLocalSalary": "S/ 3,600 / mo"
+    },
+    "realityCheck": "S/ 3,100 (~$825) for ocean-cliff walks and the best ceviche on Earth—one of LatAm's top values.",
+    "images": []
+  },
+  {
+    "id": "usa-nyc-micro",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "New York City",
+    "neighborhood": "East Village (Micro-Studio)",
+    "currency": "USD",
+    "actualRent": 2850,
+    "sliderMin": 1000,
+    "sliderMax": 5500,
+    "sliderStep": 50,
+    "isBoss": true,
+    "specs": {
+      "type": "Micro-Studio",
+      "typeGlossaryKey": null,
+      "areaSqFt": 215,
+      "beds": 0,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "5th Floor Walk-Up",
+      "balcony": false,
+      "facade": "micro_studio"
+    },
+    "tags": [
+      {
+        "label": "Mini-Fridge / No Oven",
+        "glossaryKey": null
+      },
+      {
+        "label": "5th-Floor Walk-Up",
+        "glossaryKey": "walk_up"
+      },
+      {
+        "label": "15% Annual Broker Fee",
+        "glossaryKey": "nyc_broker_fee"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Alpha Megacity",
+      "metroPop": "19.6M",
+      "density": "Ultra-High",
+      "urbanIndex": 99,
+      "globalTwin": "Iconic nightlife & ramen blocks — dense downtown energy akin to Shibuya or Soho (London).",
+      "transitVibe": "Unbeatable food, transit, and 24/7 energy; zero square footage included.",
+      "medianLocalSalary": "$6,400 / mo"
+    },
+    "realityCheck": "$2,850/month for 215 sq ft, a hot plate instead of an oven, and five flights of stairs. Peak NYC delulu.",
+    "images": []
+  },
+  {
+    "id": "usa-den-rino",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "Denver",
+    "neighborhood": "RiNo (River North)",
+    "currency": "USD",
+    "actualRent": 2100,
+    "sliderMin": 900,
+    "sliderMax": 4200,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 730,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "4th Floor (Industrial Loft)",
+      "balcony": true,
+      "facade": "brick_loft"
+    },
+    "tags": [
+      {
+        "label": "A-Line Rail to Airport",
+        "glossaryKey": null
+      },
+      {
+        "label": "Rooftop Mountain Deck",
+        "glossaryKey": null
+      },
+      {
+        "label": "Utilities Extra",
+        "glossaryKey": "hoa_utilities"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Mountain Tech Metro",
+      "metroPop": "3.0M",
+      "density": "Medium",
+      "urbanIndex": 79,
+      "globalTwin": "Mural-covered brewery warehouses — similar to Portland or Manchester's Northern Quarter.",
+      "transitVibe": "Bike-friendly grid + commuter rail, 45 mins to Rocky Mountain trails, 300 days of sun.",
+      "medianLocalSalary": "$5,400 / mo"
+    },
+    "realityCheck": "High-ceiling loft living in Denver's arts district comes in at $2,100—surprisingly below coastal US.",
+    "images": []
+  },
+  {
+    "id": "usa-atl-mid",
+    "country": "United States",
+    "countryCode": "US",
+    "region": "Americas",
+    "city": "Atlanta",
+    "neighborhood": "Midtown (Piedmont Park)",
+    "currency": "USD",
+    "actualRent": 2050,
+    "sliderMin": 900,
+    "sliderMax": 4200,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 785,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "14th Floor (Skyline Pool)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Walk to Piedmont Park",
+        "glossaryKey": null
+      },
+      {
+        "label": "MARTA Rail 5 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "Utilities Extra",
+        "glossaryKey": "hoa_utilities"
+      }
+    ],
+    "locality": {
+      "urbanTier": "Southeast Business Hub",
+      "metroPop": "6.3M",
+      "density": "Medium",
+      "urbanIndex": 80,
+      "globalTwin": "Tree-canopy high-rises & BeltLine trails — similar to Austin or Hyderabad's Jubilee Hills.",
+      "transitVibe": "Midtown is Atlanta's most walkable pocket with MARTA rail; wider metro is highway-heavy.",
+      "medianLocalSalary": "$5,100 / mo"
+    },
+    "realityCheck": "785 sq ft in a glass tower next to Atlanta's Central Park for $2,050/month.",
+    "images": []
+  },
+  {
+    "id": "can-cal-belt",
+    "country": "Canada",
+    "countryCode": "CA",
+    "region": "Americas",
+    "city": "Calgary",
+    "neighborhood": "Beltline",
+    "currency": "CAD",
+    "actualRent": 1850,
+    "sliderMin": 850,
+    "sliderMax": 3600,
+    "sliderStep": 50,
+    "isBoss": false,
+    "specs": {
+      "type": "1BR",
+      "typeGlossaryKey": null,
+      "areaSqFt": 640,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Unfurnished",
+      "floor": "11th Floor (Modern)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Heated Underground Parking",
+        "glossaryKey": null
+      },
+      {
+        "label": "1 Hr to Banff Rockies",
+        "glossaryKey": null
+      },
+      {
+        "label": "No Provincial Sales Tax",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Energy & Tech Metro",
+      "metroPop": "1.6M",
+      "density": "Medium",
+      "urbanIndex": 77,
+      "globalTwin": "Sunny prairie skyline facing the Rockies — Canada's answer to Denver.",
+      "transitVibe": "Walkable downtown core + CTrain LRT; booming inter-provincial migration from pricey Toronto.",
+      "medianLocalSalary": "CA$4,900 / mo"
+    },
+    "realityCheck": "Higher salaries than Toronto and CA$1,850 rent—explaining why half of Ontario moved to Calgary.",
+    "images": []
+  }
+]

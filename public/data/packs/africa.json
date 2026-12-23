@@ -1,0 +1,602 @@
+[
+  {
+    "id": "zaf-cpt-sp",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "region": "Africa",
+    "city": "Cape Town",
+    "neighborhood": "Sea Point (Atlantic Seaboard)",
+    "currency": "ZAR",
+    "actualRent": 23500,
+    "sliderMin": 9000,
+    "sliderMax": 52000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Ocean Edge",
+      "typeGlossaryKey": null,
+      "areaSqFt": 620,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "4th Floor (Lift)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "Inverter Power Backup",
+        "glossaryKey": "load_shedding"
+      },
+      {
+        "label": "2 Min to Ocean Promenade",
+        "glossaryKey": null
+      },
+      {
+        "label": "2-Month Deposit",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Global Coastal Hub",
+      "metroPop": "4.9M",
+      "density": "High",
+      "urbanIndex": 86,
+      "globalTwin": "Oceanfront promenade beneath Signal Hill — Africa's twin to Santa Monica or Rio's Ipanema.",
+      "transitVibe": "Walkable Atlantic Seaboard + MyCiTi buses; European winter semigration drove steep rent jumps.",
+      "medianLocalSalary": "R 28,000 / mo"
+    },
+    "realityCheck": "R 23,500 (~$1,290/month) puts you between Lion's Head and the Atlantic—pricey for locals, heaven for nomads.",
+    "images": []
+  },
+  {
+    "id": "zaf-cpt-cb",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "region": "Africa",
+    "city": "Cape Town",
+    "neighborhood": "Camps Bay (Twelve Apostles)",
+    "currency": "ZAR",
+    "actualRent": 42000,
+    "sliderMin": 16000,
+    "sliderMax": 90000,
+    "sliderStep": 1000,
+    "isBoss": true,
+    "specs": {
+      "type": "2-Bed Sea Terrace",
+      "typeGlossaryKey": null,
+      "areaSqFt": 1080,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "Elevated Hillside",
+      "balcony": true,
+      "facade": "tropical_villa"
+    },
+    "tags": [
+      {
+        "label": "Full Solar & Battery Backup",
+        "glossaryKey": "load_shedding"
+      },
+      {
+        "label": "Panoramic Atlantic Sunset",
+        "glossaryKey": null
+      },
+      {
+        "label": "5 Min to White-Sand Beach",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Ultra-Prime Coastal Enclave",
+      "metroPop": "4.9M",
+      "density": "Medium",
+      "urbanIndex": 81,
+      "globalTwin": "Palm-lined bay backed by granite cliffs — comparable to Malibu (LA) or Amalfi Coast.",
+      "transitVibe": "Car or Uber essential over Kloof Nek pass; Cape Town's crown-jewel luxury postcode.",
+      "medianLocalSalary": "R 30,000 / mo"
+    },
+    "realityCheck": "R 42,000 (~$2,310/month) for Malibu-grade ocean terraces under the Twelve Apostles peaks.",
+    "images": []
+  },
+  {
+    "id": "zaf-jnb-san",
+    "country": "South Africa",
+    "countryCode": "ZA",
+    "region": "Africa",
+    "city": "Johannesburg",
+    "neighborhood": "Sandton (Morningside)",
+    "currency": "ZAR",
+    "actualRent": 14500,
+    "sliderMin": 6000,
+    "sliderMax": 34000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed Gated Complex",
+      "typeGlossaryKey": null,
+      "areaSqFt": 980,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "2nd Floor (24/7 Guard)",
+      "balcony": true,
+      "facade": "urban_midrise"
+    },
+    "tags": [
+      {
+        "label": "Backup Generator + Borehole",
+        "glossaryKey": "load_shedding"
+      },
+      {
+        "label": "Gautrain Station 6 Mins",
+        "glossaryKey": null
+      },
+      {
+        "label": "Pool + Two Carports",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Africa's Financial Capital",
+      "metroPop": "6.3M",
+      "density": "Medium-High",
+      "urbanIndex": 85,
+      "globalTwin": "Richest square mile in Africa — gleaming corporate towers & leafy gated suburbs like Dallas/Gurugram.",
+      "transitVibe": "Car-oriented with high-speed Gautrain rail to airport; huge space for half of Cape Town's cost.",
+      "medianLocalSalary": "R 29,000 / mo"
+    },
+    "realityCheck": "R 14,500 (~$795/month) gets you a spacious 2-bed with 24/7 security in Africa's banking HQ.",
+    "images": []
+  },
+  {
+    "id": "nga-los-vi",
+    "country": "Nigeria",
+    "countryCode": "NG",
+    "region": "Africa",
+    "city": "Lagos",
+    "neighborhood": "Victoria Island",
+    "currency": "NGN",
+    "actualRent": 1350000,
+    "sliderMin": 450000,
+    "sliderMax": 3200000,
+    "sliderStep": 50000,
+    "isBoss": true,
+    "specs": {
+      "type": "2-Bed Serviced Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 1180,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Semi-Furnished",
+      "floor": "4th Floor (24/7 Power)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "1-Year Rent Upfront Standard",
+        "glossaryKey": "annual_upfront_ng"
+      },
+      {
+        "label": "Estate Service + Diesel Extra",
+        "glossaryKey": "service_charge_ng"
+      },
+      {
+        "label": "Corporate & Fintech Core",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "West Africa Megacity Core",
+      "metroPop": "16.5M",
+      "density": "Ultra-High",
+      "urbanIndex": 92,
+      "globalTwin": "High-energy commercial island of banks, fintechs & nightlife — West Africa's twin to Mumbai's Nariman Point.",
+      "transitVibe": "Dense commercial island with legendary bridge traffic; rents paid annually (shown here per month).",
+      "medianLocalSalary": "₦650,000 / mo"
+    },
+    "realityCheck": "₦1.35M/month (~$845/mo, paid ~₦16M upfront for the year) plus diesel charges—Lagos Island doesn't blink.",
+    "images": []
+  },
+  {
+    "id": "nga-los-lek",
+    "country": "Nigeria",
+    "countryCode": "NG",
+    "region": "Africa",
+    "city": "Lagos",
+    "neighborhood": "Lekki Phase 1",
+    "currency": "NGN",
+    "actualRent": 850000,
+    "sliderMin": 300000,
+    "sliderMax": 2100000,
+    "sliderStep": 25000,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed Modern Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 1050,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Unfurnished",
+      "floor": "2nd Floor (Gated Estate)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "1-Year Upfront + 20% Fees",
+        "glossaryKey": "annual_upfront_ng"
+      },
+      {
+        "label": "Service Charge Extra",
+        "glossaryKey": "service_charge_ng"
+      },
+      {
+        "label": "Vibrant Cafe & Tech Hub",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Fast-Growing Metro Hub",
+      "metroPop": "16.5M",
+      "density": "High",
+      "urbanIndex": 84,
+      "globalTwin": "Lagos's booming young-professional & creative hub — comparable to Bengaluru's Koramangala.",
+      "transitVibe": "Master-planned gated streets just across the Lekki-Ikoyi Link Bridge; lively restaurants and gyms.",
+      "medianLocalSalary": "₦550,000 / mo"
+    },
+    "realityCheck": "₦850k/month equivalent (~$530/mo) in Lekki Phase 1—where agency, legal & caution fees add another 30%.",
+    "images": []
+  },
+  {
+    "id": "ken-nbo-kil",
+    "country": "Kenya",
+    "countryCode": "KE",
+    "region": "Africa",
+    "city": "Nairobi",
+    "neighborhood": "Kilimani",
+    "currency": "KES",
+    "actualRent": 88000,
+    "sliderMin": 35000,
+    "sliderMax": 210000,
+    "sliderStep": 2000,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed Modern Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 1100,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Unfurnished",
+      "floor": "7th Floor (Lift + Borehole)",
+      "balcony": true,
+      "facade": "urban_midrise"
+    },
+    "tags": [
+      {
+        "label": "Backup Generator + Borehole",
+        "glossaryKey": "load_shedding"
+      },
+      {
+        "label": "East Africa Startup Belt",
+        "glossaryKey": null
+      },
+      {
+        "label": "24/7 Manned Gate",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "East Africa Tech Capital",
+      "metroPop": "5.5M",
+      "density": "High",
+      "urbanIndex": 85,
+      "globalTwin": "Green, fast-verticalizing 'Silicon Savannah' district — comparable to HSR Layout or Medellín.",
+      "transitVibe": "Central Nairobi location, Uber/Boda accessible, crisp year-round 22°C highland weather.",
+      "medianLocalSalary": "KSh 115,000 / mo"
+    },
+    "realityCheck": "KSh 88,000 (~$680/month) buys a modern 1,100 sq ft 2-bed in East Africa's startup capital.",
+    "images": []
+  },
+  {
+    "id": "ken-nbo-wst",
+    "country": "Kenya",
+    "countryCode": "KE",
+    "region": "Africa",
+    "city": "Nairobi",
+    "neighborhood": "Westlands",
+    "currency": "KES",
+    "actualRent": 135000,
+    "sliderMin": 55000,
+    "sliderMax": 310000,
+    "sliderStep": 5000,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed Furnished",
+      "typeGlossaryKey": null,
+      "areaSqFt": 1250,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "10th Floor (Rooftop Pool)",
+      "balcony": true,
+      "facade": "glass_tower"
+    },
+    "tags": [
+      {
+        "label": "Full Backup Power + Gym",
+        "glossaryKey": "load_shedding"
+      },
+      {
+        "label": "Walk to Malls & Global NGOs",
+        "glossaryKey": null
+      },
+      {
+        "label": "Expressway Access to Airport",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Corporate & Expat Hub",
+      "metroPop": "5.5M",
+      "density": "High",
+      "urbanIndex": 88,
+      "globalTwin": "Glass offices, rooftops & UN/tech expats — Nairobi's answer to Sandton or Bangkok's Thonglor.",
+      "transitVibe": "Direct Nairobi Expressway access; bustling cosmopolitan dining and nightlife district.",
+      "medianLocalSalary": "KSh 130,000 / mo"
+    },
+    "realityCheck": "KSh 135,000 (~$1,045/month) gets you skyline pool living and cool highland air in Westlands.",
+    "images": []
+  },
+  {
+    "id": "mar-rak-gue",
+    "country": "Morocco",
+    "countryCode": "MA",
+    "region": "Africa",
+    "city": "Marrakech",
+    "neighborhood": "Gueliz (New Town)",
+    "currency": "MAD",
+    "actualRent": 7800,
+    "sliderMin": 3000,
+    "sliderMax": 18500,
+    "sliderStep": 200,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Modern Terrace",
+      "typeGlossaryKey": null,
+      "areaSqFt": 720,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Furnished",
+      "floor": "3rd Floor (Lift + Pool)",
+      "balcony": true,
+      "facade": "mediterranean"
+    },
+    "tags": [
+      {
+        "label": "Syndic Building Fee Included",
+        "glossaryKey": "hoa_utilities"
+      },
+      {
+        "label": "Walk to Cafes & Train Station",
+        "glossaryKey": null
+      },
+      {
+        "label": "10 Min to Historic Medina",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Cultural & Tourism Hub",
+      "metroPop": "1.4M",
+      "density": "Medium-High",
+      "urbanIndex": 78,
+      "globalTwin": "Art Deco boulevards next to ancient red walls — North Africa's twin to Seville or Jaipur.",
+      "transitVibe": "Walkable modern avenues, high-speed rail links to Casablanca, sunny dry climate.",
+      "medianLocalSalary": "MAD 8,500 / mo"
+    },
+    "realityCheck": "MAD 7,800 (~$780/month) for a sunlit terrace apartment with a shared pool in Marrakech's modern heart.",
+    "images": []
+  },
+  {
+    "id": "mar-cas-anf",
+    "country": "Morocco",
+    "countryCode": "MA",
+    "region": "Africa",
+    "city": "Casablanca",
+    "neighborhood": "Anfa / Racine",
+    "currency": "MAD",
+    "actualRent": 9500,
+    "sliderMin": 4000,
+    "sliderMax": 22000,
+    "sliderStep": 250,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed Modern",
+      "typeGlossaryKey": null,
+      "areaSqFt": 960,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Furnished",
+      "floor": "4th Floor (Concierge)",
+      "balcony": true,
+      "facade": "coastal_modern"
+    },
+    "tags": [
+      {
+        "label": "Underground Parking Included",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to Tramway & Corniche",
+        "glossaryKey": null
+      },
+      {
+        "label": "North Africa Business Core",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Commercial Coastal Metro",
+      "metroPop": "4.3M",
+      "density": "High",
+      "urbanIndex": 85,
+      "globalTwin": "Atlantic finance boulevards & French-Moroccan cafes — comparable to Marseille or Lisbon.",
+      "transitVibe": "Modern Casa Tramway + high-speed Al Boraq rail to Tangier; Morocco's economic powerhouse.",
+      "medianLocalSalary": "MAD 10,500 / mo"
+    },
+    "realityCheck": "MAD 9,500 (~$950/month) for nearly 1,000 sq ft in Casablanca's upscale Racine district.",
+    "images": []
+  },
+  {
+    "id": "egy-cai-zam",
+    "country": "Egypt",
+    "countryCode": "EG",
+    "region": "Africa",
+    "city": "Cairo",
+    "neighborhood": "Zamalek (Nile Island)",
+    "currency": "EGP",
+    "actualRent": 38000,
+    "sliderMin": 14000,
+    "sliderMax": 90000,
+    "sliderStep": 1000,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed Heritage Flat",
+      "typeGlossaryKey": null,
+      "areaSqFt": 1250,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Furnished",
+      "floor": "5th Floor (Lift)",
+      "balcony": true,
+      "facade": "heritage_deco"
+    },
+    "tags": [
+      {
+        "label": "Leafy Nile Island Enclave",
+        "glossaryKey": null
+      },
+      {
+        "label": "High Ceilings & Wood Floors",
+        "glossaryKey": null
+      },
+      {
+        "label": "Cairo Metro Line 3 Access",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Historic Megacity Core",
+      "metroPop": "22.6M",
+      "density": "Ultra-High",
+      "urbanIndex": 94,
+      "globalTwin": "Embassy mansions, galleries & banyan trees on a Nile island — Cairo's oasis akin to Colaba.",
+      "transitVibe": "Walkable leafy island in the middle of the Nile; newly linked by Cairo Metro Line 3.",
+      "medianLocalSalary": "E£22,000 / mo"
+    },
+    "realityCheck": "E£38,000 (~$770/month) for a huge heritage Nile-island flat—steep in local pounds, bargain in USD.",
+    "images": []
+  },
+  {
+    "id": "gha-acc-el",
+    "country": "Ghana",
+    "countryCode": "GH",
+    "region": "Africa",
+    "city": "Accra",
+    "neighborhood": "East Legon / Cantonments",
+    "currency": "GHS",
+    "actualRent": 16500,
+    "sliderMin": 6000,
+    "sliderMax": 38000,
+    "sliderStep": 500,
+    "isBoss": false,
+    "specs": {
+      "type": "1-Bed Serviced",
+      "typeGlossaryKey": null,
+      "areaSqFt": 760,
+      "beds": 1,
+      "baths": 1,
+      "furnishing": "Fully Furnished",
+      "floor": "3rd Floor (Pool + Backup)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "6–12 Months Advance Common",
+        "glossaryKey": "annual_upfront_ng"
+      },
+      {
+        "label": "Backup Generator Included",
+        "glossaryKey": "load_shedding"
+      },
+      {
+        "label": "15 Min to Kotoka Airport",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "West African Gateway Hub",
+      "metroPop": "4.4M",
+      "density": "High",
+      "urbanIndex": 82,
+      "globalTwin": "Upscale diaspora & diplomatic hub — comparable to Nairobi's Westlands or Lekki.",
+      "transitVibe": "Car-centric avenues, vibrant December diaspora culture, rapid condo development.",
+      "medianLocalSalary": "GH₵8,500 / mo"
+    },
+    "realityCheck": "GH₵16,500 (~$1,045/month) in Accra's premier expat belt—often quoted directly in USD.",
+    "images": []
+  },
+  {
+    "id": "rwa-kig-kiy",
+    "country": "Rwanda",
+    "countryCode": "RW",
+    "region": "Africa",
+    "city": "Kigali",
+    "neighborhood": "Kiyovu",
+    "currency": "RWF",
+    "actualRent": 1250000,
+    "sliderMin": 450000,
+    "sliderMax": 2900000,
+    "sliderStep": 50000,
+    "isBoss": false,
+    "specs": {
+      "type": "2-Bed Hilltop View",
+      "typeGlossaryKey": null,
+      "areaSqFt": 1120,
+      "beds": 2,
+      "baths": 2,
+      "furnishing": "Fully Furnished",
+      "floor": "2nd Floor (Terrace)",
+      "balcony": true,
+      "facade": "tropical_modern"
+    },
+    "tags": [
+      {
+        "label": "Africa's Cleanest City",
+        "glossaryKey": null
+      },
+      {
+        "label": "Fiber Internet + Garden",
+        "glossaryKey": null
+      },
+      {
+        "label": "Walk to CBD & Cafes",
+        "glossaryKey": null
+      }
+    ],
+    "locality": {
+      "urbanTier": "Rising Green Tech Capital",
+      "metroPop": "1.7M",
+      "density": "Medium",
+      "urbanIndex": 77,
+      "globalTwin": "Spotless green hills & orderly boulevards — nicknamed the 'Singapore of Africa' in ambition.",
+      "transitVibe": "Safe walkable hills, electric moto-taxis, growing pan-African conference and startup hub.",
+      "medianLocalSalary": "RWF 750,000 / mo"
+    },
+    "realityCheck": "RWF 1.25M (~$905/month) gets you lush hillside views in Africa's cleanest, safest capital.",
+    "images": []
+  }
+]
